@@ -1,15 +1,14 @@
 # Vidovich Vineyards
 
-[Nancy Freire](Nancy-Freire)2004-Present
 | Owners | Vidovich Family |
 | --- | --- |
-| Winemaker |
+| Winemaker | Barry Timmins |
 | Address | 18101 Montebello Road, Cupertino |
-| Phone | (408) 738-4444 (DeAnza Properties) |
-| Web Site | None |
-| Email | None |
+| Phone | (408) 642-0555  |
+| Web Site | [vidovichvineyards.com](https://vidovichvineyards.com) |
+| Email | info@vidovichvineyards.com |
 | First Vintage | 2000 |
-| Current production | 500-800 cases |
+| Current production | 800-1200 cases |
 
 ## History
 
