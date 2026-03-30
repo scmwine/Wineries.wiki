@@ -1,6 +1,6 @@
 La Honda![LaHonda.gif](images/LaHonda.gif)
 
-[http://www.lahondawinery.com/](http://www.lahondawinery.com/)[cynthia@lahondawinery.com](mailto:cynthia@lahondawinery.com)
+[http://www.lahondawinery.com/](http://www.lahondawinery.com/) [cynthia@lahondawinery.com](mailto:cynthia@lahondawinery.com)
 | Owners | Ken Wornick |
 | --- | --- |
 | Winemaker | Ken Wornick |
@@ -11,4 +11,4 @@ La Honda![LaHonda.gif](images/LaHonda.gif)
 | First Vintage |
 | Current production | 3,000 cases |
 
-History
+## History

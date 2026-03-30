@@ -12,9 +12,9 @@ Lionheart Wines
 | Current production |
 | Location |
 
-History
+## History
 
 Lionheart is an established label based out of Crushpad in San Francisco that is seeking fruit from Santa Cruz Mountains.
-Wines
+## Wines
 
 No SCM/SCV wines currently

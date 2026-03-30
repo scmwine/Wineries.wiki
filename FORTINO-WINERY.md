@@ -11,7 +11,7 @@ Fortino Winery
 | First Vintage |
 | Current Production | 15,000 cases (see text) |
 
-History
+## History
 
 Fortino Winery was established in 1970 by Ernest Fortino.
 
@@ -19,6 +19,6 @@ He was succeeded by son Gino (who claims to have been working in the winery sinc
 
 The winery appears to put a greater emphasis on corporate events and entertainment than on wine.
 
-Wines
+## Wines
 
-The website claims that the production is 15,000 though it's likely that this figure is the maximum capacity and the actual case production is probably significantly less. Fortino produces several wines, mostly from their estate vineyard. They also sell an[Almond Champagne](Almond-Champagne).
+The website claims that the production is 15,000 though it's likely that this figure is the maximum capacity and the actual case production is probably significantly less. Fortino produces several wines, mostly from their estate vineyard. They also sell an [Almond Champagne](Almond-Champagne).

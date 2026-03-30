@@ -1,6 +1,6 @@
 An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Valley
 
-Jump to[A](Vineyards.html#A)-[B](Vineyards.html#B)-[C](Vineyards.html#C)-[D](Vineyards.html#D)-[E](Vineyards.html#E)-[F](Vineyards.html#F)-[G](Vineyards.html#G)-[H](Vineyards.html#H)-[I](Vineyards.html#I)-[J](Vineyards.html#J)-[K](Vineyards.html#K)-[L](Vineyards.html#L)-[M](Vineyards.html#M)-[N](Vineyards.html#N)-[O](Vineyards.html#O)-[P](Vineyards.html#P)-[Q](Vineyards.html#Q)-[R](Vineyards.html#R)-[S](Vineyards.html#S)-[T](Vineyards.html#T)-[U](Vineyards.html#U)-[V](Vineyards.html#V)-[W](Vineyards.html#W)-[X](Vineyards.html#X)-[Y](Vineyards.html#Y)-[Z](Vineyards.html#Z)
+Jump to [A](Vineyards.html#A)-[B](Vineyards.html#B)-[C](Vineyards.html#C)-[D](Vineyards.html#D)-[E](Vineyards.html#E)-[F](Vineyards.html#F)-[G](Vineyards.html#G)-[H](Vineyards.html#H)-[I](Vineyards.html#I)-[J](Vineyards.html#J)-[K](Vineyards.html#K)-[L](Vineyards.html#L)-[M](Vineyards.html#M)-[N](Vineyards.html#N)-[O](Vineyards.html#O)-[P](Vineyards.html#P)-[Q](Vineyards.html#Q)-[R](Vineyards.html#R)-[S](Vineyards.html#S)-[T](Vineyards.html#T)-[U](Vineyards.html#U)-[V](Vineyards.html#V)-[W](Vineyards.html#W)-[X](Vineyards.html#X)-[Y](Vineyards.html#Y)-[Z](Vineyards.html#Z)
 
 [Ahlgren Vineyard](Ahlgren-Estate-Vineyard), Santa Cruz Mountains AVA
 [Alfaro Family Vineyard](Alfaro-Family-Vineyard), Santa Cruz Mountains AVA
@@ -40,7 +40,7 @@ Jump to[A](Vineyards.html#A)-[B](Vineyards.html#B)-[C](Vineyards.html#C)-[D](Vin
 [Chestnut Hill Vineyard](Chestnut-Hill-Vineyard), Santa Cruz Mountains AVA
 [Chipper Hill](Chipper-Hill)
 [Christie Vineyard](Christie-Vineyard), Pleasant Valley, Santa Cruz Mountains AVA
-Ciardella Vineyard, Corralitos, Santa Cruz Mountains AVA - see[Woodruff Vineyard](Woodruff-Vineyard)
+Ciardella Vineyard, Corralitos, Santa Cruz Mountains AVA - see [Woodruff Vineyard](Woodruff-Vineyard)
 [Cielo Vineyard](Cielo-Vineyard), Santa Clara Valley AVA
 [Cinnabar Vineyards](Cinnabar-Vineyards)
 [Circle H Vineyards](Circle-H-Vineyards)
@@ -133,7 +133,7 @@ Ciardella Vineyard, Corralitos, Santa Cruz Mountains AVA - see[Woodruff Vineyard
 [Maridon Ranch](Maridon-Ranch)
 [Maridon Vineyard](Maridon-Vineyard)
 [Martin Ranch](Martin-Ranch)
-Matteson Vineyard, Corralitos, Santa Cruz Mountains AVA - see[Woodruff Vineyard](Woodruff-Vineyard)
+Matteson Vineyard, Corralitos, Santa Cruz Mountains AVA - see [Woodruff Vineyard](Woodruff-Vineyard)
 [Meyley Vineyard](Meyley-Vineyard), Bonny Doon, Ben Lomond Mountain AVA
 [Miller Hill Vineyard](Miller-Hill-Vineyard)
 [Mistral Vineyard](Mistral-Vineyard), San Ysidro District AVA
@@ -200,7 +200,7 @@ Matteson Vineyard, Corralitos, Santa Cruz Mountains AVA - see[Woodruff Vineyard]
 [Terpstra Vineyard](Terpstra-Vineyard)
 [Terra Bella Vineyard](Terra-Bella-Vineyard)
 [Terra Bonny Vineyards](Terra-Bonny-Vineyards)
-[Terra Serena Vineyard](Terra-Serena-Vineyard), Corralitos, Santa Cruz Mountains AVA - see[Woodruff Vineyard](Woodruff-Vineyard)
+[Terra Serena Vineyard](Terra-Serena-Vineyard), Corralitos, Santa Cruz Mountains AVA - see [Woodruff Vineyard](Woodruff-Vineyard)
 [Thibodeau Vineyard](Thibodeau-Vineyard)
 [Thomas Fogarty Estate Vineyards](Thomas-Fogarty-Estate-Vineyards)
 [Three Dog Vineyards](Three-Dog-Estate-Vineyards), Portola Valley, Santa Cruz Mountains AVA
@@ -237,4 +237,4 @@ Matteson Vineyard, Corralitos, Santa Cruz Mountains AVA - see[Woodruff Vineyard]
 [Zanger Vineyard](Zanger-Estate-Vineyard)
 [Zayante Vineyard](Zayante-Estate-Vineyard), Zayante/Felton, Santa Cruz Mountains AVA
 
-Jump to[A](Vineyards.html#A)-[B](Vineyards.html#B)-[C](Vineyards.html#C)-[D](Vineyards.html#D)-[E](Vineyards.html#E)-[F](Vineyards.html#F)-[G](Vineyards.html#G)-[H](Vineyards.html#H)-[I](Vineyards.html#I)-[J](Vineyards.html#J)-[K](Vineyards.html#K)-[L](Vineyards.html#L)-[M](Vineyards.html#M)-[N](Vineyards.html#N)-[O](Vineyards.html#O)-[P](Vineyards.html#P)-[Q](Vineyards.html#Q)-[R](Vineyards.html#R)-[S](Vineyards.html#S)-[T](Vineyards.html#T)-[U](Vineyards.html#U)-[V](Vineyards.html#V)-[W](Vineyards.html#W)-[X](Vineyards.html#X)-[Y](Vineyards.html#Y)-[Z](Vineyards.html#Z)
+Jump to [A](Vineyards.html#A)-[B](Vineyards.html#B)-[C](Vineyards.html#C)-[D](Vineyards.html#D)-[E](Vineyards.html#E)-[F](Vineyards.html#F)-[G](Vineyards.html#G)-[H](Vineyards.html#H)-[I](Vineyards.html#I)-[J](Vineyards.html#J)-[K](Vineyards.html#K)-[L](Vineyards.html#L)-[M](Vineyards.html#M)-[N](Vineyards.html#N)-[O](Vineyards.html#O)-[P](Vineyards.html#P)-[Q](Vineyards.html#Q)-[R](Vineyards.html#R)-[S](Vineyards.html#S)-[T](Vineyards.html#T)-[U](Vineyards.html#U)-[V](Vineyards.html#V)-[W](Vineyards.html#W)-[X](Vineyards.html#X)-[Y](Vineyards.html#Y)-[Z](Vineyards.html#Z)

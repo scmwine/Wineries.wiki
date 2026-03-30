@@ -4,7 +4,7 @@ Monte Verde
 | Todd Johnson |
 | --- |
 
-[Todd Johnson](Todd-Johnson)[http://www.monteverdevineyards.com](http://www.monteverdevineyards.com)[monteverde99@verizon.net](mailto:monteverde99@verizon.net)
+[Todd Johnson](Todd-Johnson) [http://www.monteverdevineyards.com](http://www.monteverdevineyards.com) [monteverde99@verizon.net](mailto:monteverde99@verizon.net)
 | Owners | Todd & Alexia Johnson |
 | --- | --- |
 | Winemaker |
@@ -16,9 +16,9 @@ Monte Verde
 | Current Production |
 | Location |
 
-History
+## History
 
-Wines
+## Wines
 
 Estate Merlot
 Villa Palma Vineyard Merlot

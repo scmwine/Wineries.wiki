@@ -7,7 +7,7 @@ Location: Allendale Avenue in Saratoga
 Size:
 Varietals:[Zinfandel](Zinfandel)
 
-History
+## History
 
 Grapes from this vineyard are used by
 

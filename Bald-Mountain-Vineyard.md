@@ -6,7 +6,7 @@ Owner:[Beauregard](BEAUREGARD-VINEYARDS)
 Size: 38 acres
 Varietals: Chardonnay 29 acres, Pinot Noir 9 acres.
 
-From the[Beauregard Vineyards website](http://www.beauregardvineyards.com/vineyards/vine-bald.php):
+From the [Beauregard Vineyards website](http://www.beauregardvineyards.com/vineyards/vine-bald.php):
 This is the largest vineyard in our collection. At 38 acres, it is the largest vineyard in the Santa Cruz Mountains. It is predominantly Chardonnay (UC Davis Clone 4). In the spring of 2005 the Beauregards grafted in Pinot Noir. This 9 acre area of the vineyard now has 3 acres of Clone 777, 3 acres of Pommard, and 3 acres of Mt. Eden Clone. The Mt. Eden and the Pommard Clone came from Hirsch Vineyard on the Sonoma Coast. Hirsch got these same clones from Jim Beauregard who set him up with them over 30 years ago:
 
 (from Wine Enthusiast, 2003)

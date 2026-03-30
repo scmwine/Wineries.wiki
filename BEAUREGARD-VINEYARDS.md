@@ -1,1 +1,1 @@
-See[Beauregard](Beauregard)
+See [Beauregard](Beauregard)

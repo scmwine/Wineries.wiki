@@ -12,9 +12,9 @@ Fernwood Cellars
 | Current production | 3,000 cases |
 | Location |
 
-History
+## History
 
-A second generation wine maker and Davis graduate, Matt Oetinger is also a former vineyard manager at[Clos LaChance](CLOS-LA-CHANCE-WINES).
+A second generation wine maker and Davis graduate, Matt Oetinger is also a former vineyard manager at [Clos LaChance](CLOS-LA-CHANCE-WINES).
 All the fruit comes from vineyards that they own or manage, mostly within the Santa Cruz Mountains AVA, apart from a Zinfandel vineyard owned by his father in the El Dorado foothills.
 
 External Links

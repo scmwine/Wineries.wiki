@@ -1,6 +1,6 @@
 Winery
 
-[http://www.lightheartcellars.com](http://www.lightheartcellars.com)[sdforge@gmail.com](mailto:sdforge@gmail.com)(temporary)[Map](http://is.gd/1L4jH)
+[http://www.lightheartcellars.com](http://www.lightheartcellars.com) [sdforge@gmail.com](mailto:sdforge@gmail.com)(temporary)[Map](http://is.gd/1L4jH)
 | Owners | Sheldon Haynie and Jane Mika-Haynie |
 | --- | --- |
 | Winemaker | Sheldon Haynie |
@@ -12,7 +12,7 @@ Winery
 | Current production | N/A |
 | Location |
 
-History
+## History
 
 A small winery located in San Martin, due to launch in 2011. They currently have test plantings of Chardonnay, Pinot Gris, Zinfandel and Cabernet Sauvignon on a one acre parcel.
-Wines
+## Wines

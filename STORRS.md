@@ -1,6 +1,6 @@
 Storrs![Pam_Storrs.jpg](images/Pam_Storrs.jpg)
 
-[Pamela Bianchini-Storrs](Pamela-Bianchini-Storrs)[Pamela Bianchini-Storrs](Pamela-Bianchini-Storrs)[http://www.storrswine.com](http://www.storrswine.com/)
+[Pamela Bianchini-Storrs](Pamela-Bianchini-Storrs) [Pamela Bianchini-Storrs](Pamela-Bianchini-Storrs) [http://www.storrswine.com](http://www.storrswine.com/)
 | Owners | Stephen Storrs and |
 | --- | --- |
 | Winemaker |
@@ -11,9 +11,9 @@ Storrs![Pam_Storrs.jpg](images/Pam_Storrs.jpg)
 | First Vintage | 1988 |
 | Current production | 12,000 |
 
-History
+## History
 
-Wines
+## Wines
 
 Storrs make a lot of wines, many but not all from the SCM/SCV AVAs.
 BXR, San Francisco Bay

@@ -11,11 +11,11 @@ Odonata
 | First Vintage | 2005 |
 | Current Production |
 
-History
+## History
 
-After graduating from UCSC with a business degree, Denis Hoey became assistant winemaker at[Santa Cruz Mountain Vineyard](SANTA-CRUZ-MOUNTAIN-VINEYARD).
+After graduating from UCSC with a business degree, Denis Hoey became assistant winemaker at [Santa Cruz Mountain Vineyard](SANTA-CRUZ-MOUNTAIN-VINEYARD).
 Originally called Dragonfly Cellars.
 
-Wines
+## Wines
 
 2005 Durif, McDonnell Vineyard

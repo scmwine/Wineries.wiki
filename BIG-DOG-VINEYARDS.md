@@ -1,7 +1,7 @@
 Big Dog Vineyards
 
 ![BigDogCab.jpg](images/BigDogCab.jpg)
-[http://www.bigdogvineyards.com](http://www.bigdogvineyards.com)[winemaker@bigdogvineyards.com](mailto:winemaker@bigdogvineyards.com)
+[http://www.bigdogvineyards.com](http://www.bigdogvineyards.com) [winemaker@bigdogvineyards.com](mailto:winemaker@bigdogvineyards.com)
 | Owners | Mark & Sandy Capalongan |
 | --- | --- |
 | Winemaker | Mark Capalongan |
@@ -14,7 +14,7 @@ Big Dog Vineyards
 | Current production | <1000 cases |
 | Location |
 
-History
+## History
 
 The Winery and Vineyards sit atop a hill 3 miles east of San Jose at an altitude of 1200 feet.
 The vineyards were planted in 1997and the first vintage was made privately in 2002.

@@ -1,7 +1,7 @@
 Sarah's Vineyard
 
 ![Sarahs_Sign.jpg](images/Sarahs_Sign.jpg)
-[37.016,-121.6445](http://maps.google.com/maps?f=q&hl=en&q=4005+Hecker+Pass+Rd,+Gilroy,+Santa+Clara,+California+95020&sll=37.0625,-95.677068&sspn=59.249168,107.226563&ie=UTF8&cd=1&geocode=FQjINAIdrNu_-A&ll=37.01626,-121.645198&spn=0.001853,0.003272&t=h&z=19)[http://www.sarahsvineyard.com/](http://www.sarahs-vineyard.com/)[sales@sarahsvineyard.com](mailto:sales@sarahsvineyard.com)
+[37.016,-121.6445](http://maps.google.com/maps?f=q&hl=en&q=4005+Hecker+Pass+Rd,+Gilroy,+Santa+Clara,+California+95020&sll=37.0625,-95.677068&sspn=59.249168,107.226563&ie=UTF8&cd=1&geocode=FQjINAIdrNu_-A&ll=37.01626,-121.645198&spn=0.001853,0.003272&t=h&z=19) [http://www.sarahsvineyard.com/](http://www.sarahs-vineyard.com/) [sales@sarahsvineyard.com](mailto:sales@sarahsvineyard.com)
 | Owners | Marilyn Clark (1978-2000) | Tim Slater (2001-present) |
 | --- | --- | --- |
 | Winemakers | Marilyn Clark (1978-2000) | Dave Heiber (2001-2005) | Matt Oettinger (2006) | Robert Henson (2007-present) |
@@ -14,7 +14,7 @@ Sarah's Vineyard
 | Current production | 5000 cases (growing) |
 | Tasting | Tasting room open daily 11-5, $5 |
 
-History
+## History
 
 ![Sarahs_Jennifer.jpg](images/Sarahs_Jennifer.jpg)
 | Jennifer pouring in the tasting room |
@@ -26,9 +26,9 @@ The winery has continued to focus on estate grown Burgundian varietals. It has g
 
 The winery won two Best In Class awards at the 2009 San Francisco Chronicle, for the 2007 Santa Cruz Mountains Pinot Noir and the 2005 Besson Vineyard Syrah.
 
-Do not confuse this winery with its namesake in[Cuyahoga Falls, Ohio](http://www.sarahsvineyardwinery.com)
+Do not confuse this winery with its namesake in [Cuyahoga Falls, Ohio](http://www.sarahsvineyardwinery.com)
 
-Wines
+## Wines
 
 Estate Chardonnay, Santa Clara Valley
 Reserve Chardonnay, Santa Cruz Mountains

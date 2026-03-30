@@ -12,9 +12,9 @@ Winery
 | Current production |
 | Location |
 
-History
+## History
 
-Wines
+## Wines
 
 2010 Left Bend Winery Syrah Black Ridge Vineyard: 66 cases produced
 

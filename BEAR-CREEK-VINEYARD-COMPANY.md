@@ -10,7 +10,7 @@ Bear Creek Vineyard Company
 | First Vintage | 1991 |
 | Last Vintage |
 
-History
+## History
 
 Bear Creek Vineyard Company was a family operated winery and vineyard producing Chardonnay, Carignane, Petite Sirah and, Zinfandel. The winery produced around 1,000 cases a year. However the numbers listed for the company are both disconnected so the winery is believed to be closed. Last recorded vintage that I have so far found was 1996.
 

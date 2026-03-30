@@ -11,9 +11,9 @@ Silver Mountain
 | First Vintage |
 | Current production |
 
-History
+## History
 
-Wines
+## Wines
 
 Oscar's Wild, Red Bordeaux Blend
 Alloy, Red Bordeaux Blend

@@ -1,6 +1,6 @@
 Winery
 
-[http://fortystump.com/](http://fortystump.com/)[Map](http://maps.google.com)
+[http://fortystump.com/](http://fortystump.com/) [Map](http://maps.google.com)
 | Owners | Thomas Muir Gallie |
 | --- | --- |
 | Winemaker |
@@ -12,6 +12,6 @@ Winery
 | Current production |
 | Location |
 
-History
+## History
 
-Wines
+## Wines

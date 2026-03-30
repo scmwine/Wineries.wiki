@@ -1,6 +1,6 @@
 Rhys
 
-[http://www.rhysvineyards.com](http://www.rhysvineyards.com)[info@rhysvineyards.com](mailto:info@rhysvineyards.com)
+[http://www.rhysvineyards.com](http://www.rhysvineyards.com) [info@rhysvineyards.com](mailto:info@rhysvineyards.com)
 | Owners | Kevin Harvey |
 | --- | --- |
 | Winemaker | Jeff Brinkman |
@@ -11,4 +11,4 @@ Rhys
 | First Vintage | 2004 |
 | Current production |
 
-History
+## History

@@ -1,6 +1,6 @@
 Santa Cruz Mountain Vineyard
 
-[Ken Burnap](Ken-Burnap)(1975-2003)[Jeff Emery](Jeff-Emery)[Jeff Emery](Jeff-Emery)[http://www.santacruzmountainvineyard.com](http://www.santacruzmountainvineyard.com)[info@santacruzmountainvineyard.com](mailto:info@santacruzmountainvineyard.com)
+[Ken Burnap](Ken-Burnap)(1975-2003)[Jeff Emery](Jeff-Emery) [Jeff Emery](Jeff-Emery) [http://www.santacruzmountainvineyard.com](http://www.santacruzmountainvineyard.com) [info@santacruzmountainvineyard.com](mailto:info@santacruzmountainvineyard.com)
 | Owners |
 | --- |
 | Winemaker |
@@ -11,7 +11,7 @@ Santa Cruz Mountain Vineyard
 | First Vintage | 1975 |
 | Current production |
 
-History
+## History
 
 In 1863 John and George Jarvis bought 300 acres in the Santa Cruz Mountains and planted vineyards. The area became known as Vine Hill; within a decade the brothers were making 33,000 gallons of wine annually and nine of the county's 16 winemakers were located in the area. The combination of good soil, climate and the mists from the Pacific provided an ideal climate for growing premium grapes.
 
@@ -19,13 +19,13 @@ In 1964[David Bruce](David-Bruce)began making wine in the mountains. He purchase
 
 The buyer was Ken Burnap, a businessman from Orange County with a passion for Pinot Noir. Ken founded theSanta Cruz Mountains Wineryin 1974 and his first vintage was the acclaimed 1975. He was joined in 1981 by Jeff Emery, a graduate of UCSC who had been helping out and working part time since 1979.
 
-In 2003 Ken decided to retire from the business and sell the winery. Jeff was able to purchase the name, inventory and equipment; the Jarvis vineyard and the winery were sold to[GATOS LOCOS OF VINE HILL](GATOS-LOCOS-OF-VINE-HILL)
+In 2003 Ken decided to retire from the business and sell the winery. Jeff was able to purchase the name, inventory and equipment; the Jarvis vineyard and the winery were sold to [GATOS LOCOS OF VINE HILL](GATOS-LOCOS-OF-VINE-HILL)
 
 A far more detailed history, with photos, appears on the winery's web site.
 
 In 2009 the winery launched a second label, Quinta Cruz, focusing on Iberian varietals.
 
-Wines
+## Wines
 
 Cabernet Sauvignon Bates Ranch
 Cabernet Sauvignon Harvest Moon Vineyard

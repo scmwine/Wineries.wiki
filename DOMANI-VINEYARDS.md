@@ -12,9 +12,9 @@ Location: Summit Road
 Web Site:[http://www.domanivineyards.com](http://www.domanivineyards.com)
 Email:[pinot@domanivineyards.com](mailto:pinot@domanivineyards.com)
 
-History
+## History
 
-Now retired, Howard Hickok worked at Ridge for over 10 years. In early 2003, with encouragement from his colleagues, the family planted 600 Pinot Noir vines. Much of the fruit is sold to[Santa Cruz Mountain Vineyard](SANTA-CRUZ-MOUNTAIN-VINEYARD)or to[Odonata](Odonata), with some retained for personal use. Howard has won several medals for his home made wines at the Santa Cruz County Fair. Howard's wines are not yet commercially available; the family plan to become bonded in the near future.
+Now retired, Howard Hickok worked at Ridge for over 10 years. In early 2003, with encouragement from his colleagues, the family planted 600 Pinot Noir vines. Much of the fruit is sold to [Santa Cruz Mountain Vineyard](SANTA-CRUZ-MOUNTAIN-VINEYARD)or to [Odonata](Odonata), with some retained for personal use. Howard has won several medals for his home made wines at the Santa Cruz County Fair. Howard's wines are not yet commercially available; the family plan to become bonded in the near future.
 
 Grapes from this vineyard are used by
 

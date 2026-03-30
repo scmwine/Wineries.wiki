@@ -1,6 +1,6 @@
 Aver Family
 
-[http://www.averfamilyvineyards.com](http://www.averfamilyvineyards.com)[john@averfamilyvineyards.com](mailto:john@averfamilyvineyards.com)
+[http://www.averfamilyvineyards.com](http://www.averfamilyvineyards.com) [john@averfamilyvineyards.com](mailto:john@averfamilyvineyards.com)
 | Owners | John & Carolyn Aver |
 | --- | --- |
 | Winemaker |

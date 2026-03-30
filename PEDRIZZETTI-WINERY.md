@@ -1,6 +1,6 @@
 Pedrizzetti/Morgan Hill Cellars
 
-[http://www.pedrizzetti.com](http://www.pedrizzetti.com)[wines@pedwines.net](mailto:wines@pedwines.net)
+[http://www.pedrizzetti.com](http://www.pedrizzetti.com) [wines@pedwines.net](mailto:wines@pedwines.net)
 | Owners | ? 1913-1945 |
 | --- | --- |
 | John and Eda Pedrizetti 1945-1949 |
@@ -14,7 +14,7 @@ Pedrizzetti/Morgan Hill Cellars
 | First Vintage | 1913 |
 | Current production | 2,000 cases |
 
-History
+## History
 
 The early history is unclear. The winery was founded in 1913 in Morgan Hill, with 80 acres of vines.
 

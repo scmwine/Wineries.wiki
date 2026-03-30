@@ -13,10 +13,10 @@ Domenico
 
 Background
 
-From the winery's[website](http://www.domenicowines.com/pages/story):
+From the winery's [website](http://www.domenicowines.com/pages/story):
 Dominick’s passion for winemaking took him from amateur competitions, while he lived on the East Coast, to commercial status after moving to Northern California. Moving to California has enabled Dominick to choose his grapes hands-on from selected vineyards in Napa Valley, Sonoma’s Central Coast, Alexander Valley, Russian River Valley, Amador County and the Lodi District. Not to mention he is a member of the Santa Cruz Mountains Winegrowers Association, where he sources Chardonnay and Pinot Noir grapes.
 
-Wines
+## Wines
 
 As stated above, Domenico make several wines from a variety of appellations. The only Santa Cruz Mountains AVA wines are:
 

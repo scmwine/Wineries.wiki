@@ -1,7 +1,7 @@
 4![external image img_chardonnay.jpg](http://dancingcreekwinery.com/images/img_chardonnay.jpg)
 Dancing Creek
 
-[http://dancingcreekwinery.com](http://dancingcreekwinery.com)[jboyle@dancingcreekwinery.com](mailto:jboyle@dancingcreekwinery.com)
+[http://dancingcreekwinery.com](http://dancingcreekwinery.com) [jboyle@dancingcreekwinery.com](mailto:jboyle@dancingcreekwinery.com)
 | Owners | Jim and Robin Boyle |
 | --- | --- |
 | Winemaker | Jim Boyle |
@@ -13,12 +13,12 @@ Dancing Creek
 | Current production | 400 cases |
 | Location |
 
-History
+## History
 
 Home brewer Jim Boyle launched his Dancing Creek Winery in 2009.
 The winery aims to secure contracts for around 10 tons of Santa Cruz Mountains fruit, giving an estimated yield somewhere in the 500-750 case range.
 They also have a half-acre vineyard planted with Chardonnay.
 
-Wines
+## Wines
 
 Syrah, Zinfindel, Merlot, Pinot Noir and Chardonnay

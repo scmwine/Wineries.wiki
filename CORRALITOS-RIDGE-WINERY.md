@@ -1,6 +1,6 @@
 Corralitos Ridge Winery
 
-[info@corralitosridgevineyards.com](mailto:info@corralitosridgevineyards.com)[Map](http://maps.google.com/)
+[info@corralitosridgevineyards.com](mailto:info@corralitosridgevineyards.com) [Map](http://maps.google.com/)
 | Owners | William Kellerman |
 | --- | --- |
 | Winemaker | William Kellerman |
@@ -14,8 +14,8 @@ Corralitos Ridge Winery
 
 ABC License issued March 2009[http://www.abc.ca.gov/datport/LQSData.asp?ID=2030762234](http://www.abc.ca.gov/datport/LQSData.asp?ID=2030762234)
 
-History
+## History
 
 Property for Corralitos Ridge Vineyards is owned by Anthony and Patricia Agnello.
 
-Wines
+## Wines

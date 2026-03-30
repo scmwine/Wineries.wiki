@@ -7,11 +7,11 @@ Santa Clara Valley AVA
 | --- |
 
 Owner:
-Location: Hecker Pass Road[37.014,-121.637](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.014,-121.637&sll=37.013999,-121.635003&sspn=0.00741,0.013089&g=37.014,-121.637&ie=UTF8&ll=37.013999,-121.636999&spn=0.00741,0.013089&t=h&z=17&iwloc=addr)
+Location: Hecker Pass Road [37.014,-121.637](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.014,-121.637&sll=37.013999,-121.635003&sspn=0.00741,0.013089&g=37.014,-121.637&ie=UTF8&ll=37.013999,-121.636999&spn=0.00741,0.013089&t=h&z=17&iwloc=addr)
 Size:
 Varietals:Pinot Noir, Chardonnay, Roussanne, Cabernet Sauvignon, Merlot, Zinfandel, Syrah.
 
-History
+## History
 
 Grapes from this vineyard are used by
 

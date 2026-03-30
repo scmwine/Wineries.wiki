@@ -1,6 +1,6 @@
 Bonny Doon
 
-[http://www.bonnydoonvineyard.com](http://www.bonnydoonvineyard.com)[tastingroom@bonnydoonvineyard.com](mailto:tastingroom@bonnydoonvineyard.com)
+[http://www.bonnydoonvineyard.com](http://www.bonnydoonvineyard.com) [tastingroom@bonnydoonvineyard.com](mailto:tastingroom@bonnydoonvineyard.com)
 | Owners | Randall Grahm |
 | --- | --- |
 | Winemaker | Randall Grahm |
@@ -12,15 +12,15 @@ Bonny Doon
 | Current production | 35,000 |
 | Location |
 
-History
+## History
 
 For many year, Randall Grahm has been promoting Rhone varietals in California. He's got a highly irreverent view of the wine world, doing things and making wines simply because they are fun things to do. His sense of humour is evident in the labels of the wines and it was worth being on his mailing list just for the hilarious newsletters.
 
-In 1990 the winery launched their "Big House" brand. An inexpensive blend of various grapes, it was available in red, white and rose. In 2006 the Big House brand, together with the Cardinal Zin label, were[sold to The Wine Group](http://winecountry.com/business/pressrelease/2006/aug/Bonny_Doon_Sells).
+In 1990 the winery launched their "Big House" brand. An inexpensive blend of various grapes, it was available in red, white and rose. In 2006 the Big House brand, together with the Cardinal Zin label, were [sold to The Wine Group](http://winecountry.com/business/pressrelease/2006/aug/Bonny_Doon_Sells).
 
 At its peak the winery produced over 450,000 cases a year, but is currently refocusing and many labels have been sold off or dropped. The tasting room in Bonny Doon was sold and a new one opened on Ingalls Street in Santa Cruz.
 
-Wines
+## Wines
 
 Recently the winery has scaled back from 30-40 different labels to less than a dozen. The Ca' del Solo range comes from a vineyard outside Soledad.
 The wines are mostly biodynamic, and bottled under screw cap.

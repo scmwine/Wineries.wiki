@@ -11,4 +11,4 @@ Six Strings
 | First Vintage |
 | Current Production |
 
-Six Strings makes Pinot Noir and Chardonnay sourced from various vineyards. They crush at[Hallcrest](Hallcrest).
+Six Strings makes Pinot Noir and Chardonnay sourced from various vineyards. They crush at [Hallcrest](Hallcrest).

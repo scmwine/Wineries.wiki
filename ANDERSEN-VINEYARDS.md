@@ -1,7 +1,7 @@
 Andersen Vineyards
 
 ![Andersen.jpg](images/Andersen.jpg)
-[http://www.andersenvineyards.com](http://www.andersenvineyards.com/)[alan@andersenvineyards.com](mailto:alan@andersenvineyards.com)
+[http://www.andersenvineyards.com](http://www.andersenvineyards.com/) [alan@andersenvineyards.com](mailto:alan@andersenvineyards.com)
 | Owners | Alan Andersen |
 | --- | --- |
 | Winemaker | Alan Andersen |
@@ -12,11 +12,11 @@ Andersen Vineyards
 | First Vintage | 2000 |
 | Current production | 250 Cases |
 
-History
+## History
 
 A small winery making around 250 cases of an organic Cabernet Sauvignon based wine. In some years the blend contains a greater percentage of Merlot and is named "Romantic Red".
 
-Wines
+## Wines
 
 2000 Romantic Red, Santa Cruz Mountains
 2001 Romantic Red, Santa Cruz Mountains

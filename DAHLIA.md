@@ -1,6 +1,6 @@
 Dahlia
 
-[Bargetto](Bargetto),[Testarossa](Testarossa)[http://www.bevmo.com/](http://www.bevmo.com/)
+[Bargetto](Bargetto),[Testarossa](Testarossa) [http://www.bevmo.com/](http://www.bevmo.com/)
 | Owners | Beverages & More |
 | --- | --- |
 | Winemaker |
@@ -11,12 +11,12 @@ Dahlia
 | First Vintage |
 | Current production |
 
-History
+## History
 
 Dahlia is a brand owned by the Concord, CA based retailer, Beverages & More.
-The wine has been made by a number of local producers, including[Bargetto](Bargetto)and[Testarossa](Testarossa)
+The wine has been made by a number of local producers, including [Bargetto](Bargetto)and [Testarossa](Testarossa)
 
-Wines
+## Wines
 
 Monterey County Chardonnay
 Monterey County Pinot Noir

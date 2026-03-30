@@ -1,6 +1,6 @@
 Soquel Vineyards
 
-[http://www.soquelvineyards.com/](http://www.soquelvineyards.com/)[peterbargetto@sbcglobal.net](mailto:peterbargetto@sbcglobal.net)
+[http://www.soquelvineyards.com/](http://www.soquelvineyards.com/) [peterbargetto@sbcglobal.net](mailto:peterbargetto@sbcglobal.net)
 | Owners | Peter Bargetto, Paul Bargetto, Jon Morgan |
 | --- | --- |
 | Winemakers | Peter Bargetto, Paul Bargetto, Jon Morgan |
@@ -11,12 +11,12 @@ Soquel Vineyards
 | First Vintage | 1987 |
 | Current production | 4500 cases |
 
-History
+## History
 
-Part of the Bargetto family, owners of the nearby[Bargetto Winery](Bargetto-Winery), twins Peter and Paul Bargetto left the family business to start up their own.
+Part of the Bargetto family, owners of the nearby [Bargetto Winery](Bargetto-Winery), twins Peter and Paul Bargetto left the family business to start up their own.
 
 They produce Cabernet Sauvignon, Chardonnay, Merlot and Pinot Noir with grapes mainly sourced from local vineyards, as well as Zinfandel from Lodi.
 
 There is also a four acre estate vineyard.
 
-Wines
+## Wines

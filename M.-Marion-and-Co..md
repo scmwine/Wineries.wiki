@@ -10,6 +10,6 @@ M. Marion & Co.
 | First Vintage |
 | Last Vintage |
 
-History
+## History
 
-M. Marion & Co. was a firm of vintners based in Saratoga. In 1986 they took over the historic[Novitiate winery](NOVITIATE-WINERY). They have since sold it and are now based in Santa Rosa.
+M. Marion & Co. was a firm of vintners based in Saratoga. In 1986 they took over the historic [Novitiate winery](NOVITIATE-WINERY). They have since sold it and are now based in Santa Rosa.

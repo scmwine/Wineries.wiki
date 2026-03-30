@@ -11,7 +11,7 @@ Varner
 | First Vintage |
 | Current production | 2,000 cases |
 
-In 1980, twin brothers Jim and Bob Varner began their labor of love when they planted[Spring Ridge Vineyard](Spring-Ridge-Vineyard)in Portola Valley in the northern part of the Santa Cruz Mountain Appellation. Spring Ridge is made up of several separate blocks of vines, each with its own microclimate and soil difference. The vineyard has been dry farmed since 1988. Insecticides have never been used. The grapes are hand-harvested only in the morning into small lug boxes to allow natural cooling of the juice.
+In 1980, twin brothers Jim and Bob Varner began their labor of love when they planted [Spring Ridge Vineyard](Spring-Ridge-Vineyard)in Portola Valley in the northern part of the Santa Cruz Mountain Appellation. Spring Ridge is made up of several separate blocks of vines, each with its own microclimate and soil difference. The vineyard has been dry farmed since 1988. Insecticides have never been used. The grapes are hand-harvested only in the morning into small lug boxes to allow natural cooling of the juice.
 
 Bob works in the rows during each harvest, ensuring that sorting is done at the vine rather than at the winery. The wine is treated as naturally as possible, using indigenous yeast and malolactic bacteria from the vineyard. Rather than fining and filtering, the barrels are hand-racked and a hand-cranked barrel lifting device is used. With this method, the lees are not disturbed and the wine is clarified without filtration
 
@@ -23,7 +23,7 @@ With the 2005 vintage they have expanded production to include a new label calle
 
 Recently the winery has attracted the attention of Robert Parker who has frequently rated the wines 90+, with the 2004 Neely and Home Vineyard each receiving 95 points.
 
-Wines
+## Wines
 
 Varner Bee Block Chardonnay, Santa Cruz Mountain AVA
 Varner Ampitheater Block Chardonnay , Santa Cruz Mountain AVA

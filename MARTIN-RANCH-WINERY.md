@@ -13,9 +13,9 @@ Martin Ranch
 
 Background
 
-Martin Ranch makes Cabernet Sauvignon and Syrah from their 17 acre Thérèse Vineyard, formerly known as the[Harvest Moon vineyard](Harvest-Moon-vineyard), in the southern tip of the Santa Cruz Mountains AVA. There are two distinct labels since both husband and wife are winemakers; hers isThérèse Vineyardswhile his isJ.D. Hurley.
+Martin Ranch makes Cabernet Sauvignon and Syrah from their 17 acre Thérèse Vineyard, formerly known as the [Harvest Moon vineyard](Harvest-Moon-vineyard), in the southern tip of the Santa Cruz Mountains AVA. There are two distinct labels since both husband and wife are winemakers; hers isThérèse Vineyardswhile his isJ.D. Hurley.
 
-Wines
+## Wines
 
 2004 Martin Ranch Winery Syrah Thérèse Vineyards
 

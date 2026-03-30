@@ -1,6 +1,6 @@
 Winery
 
-[http://walterswine.com/](http://walterswine.com/)[info@walterswine.com](mailto:info@walterswine.com)[Map](http://maps.google.com)
+[http://walterswine.com/](http://walterswine.com/) [info@walterswine.com](mailto:info@walterswine.com) [Map](http://maps.google.com)
 | Owners |
 | --- |
 | Winemaker |
@@ -12,9 +12,9 @@ Winery
 | Current production |
 | Location |
 
-History
+## History
 
-Wines
+## Wines
 
 '05 Chardonnay, Santa Cruz Mountains
 '05 Pinot Noir, Veranda Vineyard, Santa Cruz Mountains

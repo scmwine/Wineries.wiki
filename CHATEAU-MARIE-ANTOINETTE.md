@@ -1,6 +1,6 @@
 Chateau Marie Antoinette
 
-[http://cmawines.com](http://cmawines.com)[marie@cmawines.com](mailto:marie@cmawines.com)
+[http://cmawines.com](http://cmawines.com) [marie@cmawines.com](mailto:marie@cmawines.com)
 | Owners | Marie and Bill Temple |
 | --- | --- |
 | Winemaker | Marie and Bill Temple |
@@ -12,7 +12,7 @@ Chateau Marie Antoinette
 | Current production |
 | Location |
 
-History
+## History
 
 Marie Temple comes from a family of grape growers in Washington's Yakima Valley. In 1977 she and her husband Bill began growing Pinot Noir, Cabernet Sauvignon and Chardonnay in their vineyard in Monterey County, sharing the wine with friends. Following Bill's retirement as an insurance broker in 2005 they decided to pursue their dream of becoming professional vintners.
 

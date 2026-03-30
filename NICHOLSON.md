@@ -13,4 +13,4 @@ Nicholson
 
 Located in Pleasant Valley, Nicholson Vineyards is a small family owned wine and olive estate. The vineyards were planted with Chardonnay and Pinot Noir in 1996 and the olive grove with with five Italian varieties in 2005. Total case production is around 425 cases.
 
-Winemaker Ian Brand joined in 2008. He was formerly the assistant winemaker at[Big Basin](BIG-BASIN-VINEYARDS).
+Winemaker Ian Brand joined in 2008. He was formerly the assistant winemaker at [Big Basin](BIG-BASIN-VINEYARDS).

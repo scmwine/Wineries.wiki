@@ -1,6 +1,6 @@
 Winery
 
-[http://jdowdcellars.com](http://jdowdcellars.com)[lois.dowd@charter.net](mailto:lois.dowd@charter.net)[Map](http://maps.google.com)
+[http://jdowdcellars.com](http://jdowdcellars.com) [lois.dowd@charter.net](mailto:lois.dowd@charter.net) [Map](http://maps.google.com)
 | Owners | Dowd Family |
 | --- | --- |
 | Winemaker |
@@ -12,9 +12,9 @@ Winery
 | Current production |
 | Location |
 
-History
+## History
 
-Wines
+## Wines
 
 2008 Estate Carmenere
 2008 Estate Chardonnay

@@ -1,6 +1,6 @@
 Clos de la Tech
 
-[http://www.closdelatech.com](http://www.closdelatech.com)[vm@cypress.com](mailto:vm@cypress.com)[Domaine de Docteur Rodgers Vineyard](http://maps.google.com/maps?ll=37.458689,-122.278218&t=h&z=19)on Eastview Way[Domaine Lois Louise Vineyard](http://maps.google.com/maps?ll=37.33412,-122.24711&t=h&z=18)on Langley Hill Road
+[http://www.closdelatech.com](http://www.closdelatech.com) [vm@cypress.com](mailto:vm@cypress.com) [Domaine de Docteur Rodgers Vineyard](http://maps.google.com/maps?ll=37.458689,-122.278218&t=h&z=19)on Eastview Way [Domaine Lois Louise Vineyard](http://maps.google.com/maps?ll=37.33412,-122.24711&t=h&z=18)on Langley Hill Road
 | Owners | Dr. TJ Rodgers and Valeta Massey |
 | --- | --- |
 | Winemaker | Dr. TJ Rodgers |
@@ -20,7 +20,7 @@ The vineyard boasts the steepest slopes in California and takes advantage of the
 
 The first vintage was priced at over $100 a bottle, making it one of the most expensive of all Santa Cruz Mountains wines (only Kathryn Kennedy Estate Cabernet Sauvignon and Ridge Monte Bello are higher). And while a number of high profile Napa wineries have commanded triple-digit pricetags on their inaugural vintages these have tended to be Cabernet based wines, often from people with established reputations and accompanied with similarly high scores from influential critics such as Robert Parker. Domestic Pinot Noir on the other hand has resisted price inflation quite well and only a handful command such lofty prices; indeed while there are several that can fetch huge sums on the auction market most of those are priced under $100 on release (and have long waiting lists). It will be very interesting to see whether the winery can live up to its own hype and produce truly world class wines.
 
-Wines
+## Wines
 
 Domaine du Docteur Rodgers
 First vintage 1996, first commercial vintage 2000.
@@ -32,4 +32,4 @@ Domaine Lois Louise
 First Vintage TBA
 External Links
 
-Article on[SFgate](http://sfgate.com/cgi-bin/article.cgi?file=/c/a/2005/04/26/MNGI0CFDV61.DTL&type=printable)with details of the vineyard.
+Article on [SFgate](http://sfgate.com/cgi-bin/article.cgi?file=/c/a/2005/04/26/MNGI0CFDV61.DTL&type=printable)with details of the vineyard.

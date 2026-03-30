@@ -8,7 +8,7 @@ Anselmo Conrotto Winery
 | Last Vintage | 2000 |
 | Location |
 
-History
+## History
 
 Anselmo Conrotto was one of several wineries on Hecker Pass Road in Gilroy. According to the California Department of Alcoholic Beverage Control, a licence was first granted in 1983. That licence expired in 2001.
 

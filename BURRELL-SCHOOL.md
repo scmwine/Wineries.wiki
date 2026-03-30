@@ -12,13 +12,13 @@ Burrell School
 | First Vintage |
 | Current production |
 
-History
+## History
 
 In 1854 Lyman Burrell established a thousand acre ranch in what was then the Rancho Soquel Augmentation. He later donated one acre to establish the school that bears his name. The Burrell School District was formed in 1877 with just one teacher: Mary Beattie Smith. As is documented in the links below, it operated as a school until 1951 and was subsequently bought back at auction by descendents of the Burrell family. In 1973 Anne and Dave Moulton purchased ten acres and established the Burrell School Vineyard and Winery.
 
 Several wines are produced, mostly from Estate and other local grapes. Zinfandel is purchased from Amador County.
 
-Wines
+## Wines
 
 Estate Chardonnay - Santa Cruz Mountains
 Reserve Pinot Noir - Santa Cruz Mountains
