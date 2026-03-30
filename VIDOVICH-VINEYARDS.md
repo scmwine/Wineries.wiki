@@ -2,7 +2,7 @@
 
 | Owners | Vidovich Family |
 | --- | --- |
-| Winemaker | Barry Timmins |
+| Winemaker | Nancy Freire (2004-2020), Bobby Graviano (2021-2022), Barry Timmins (2023-Present) |
 | Address | 18101 Montebello Road, Cupertino |
 | Phone | (408) 642-0555  |
 | Web Site | [vidovichvineyards.com](https://vidovichvineyards.com) |
