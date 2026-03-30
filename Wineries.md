@@ -18,7 +18,7 @@ The list of closed, "status unknown" and other wineries with connections to the 
 
 I have created a number of [Google maps](http://maps.google.com/maps/ms?hl=en&msa=0&msid=104973984184650558457.0004487cb796953dd023d&z=10) featuring many of the wineries here.
 
-Any errors, omissions or updates: Please email [scmwine@sbcglobal.net](mailto:scmwine@sbcglobal.net)
+Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@me.com)
 
 ---
 
