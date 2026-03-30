@@ -2,7 +2,7 @@
 
 This list includes all known wineries registered in the San Benito, San Francisco, San Mateo, Santa Cruz and Santa Clara counties.
 
-Wineries marked with ✅ have active CA ABC licenses as of 2026.
+Wineries marked with ✅ have active CA ABC licenses as of 2026 according to https://www.abc.ca.gov/licensing/licensing-reports/licenses-by-county/
 
 The list of closed, "status unknown" and other wineries with connections to the AVAs can be found [here](historical-wineries).
 
