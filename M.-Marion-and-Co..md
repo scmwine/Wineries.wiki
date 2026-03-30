@@ -1,14 +1,15 @@
-M. Marion & Co.
+# M. Marion & Co.
 
-| Owners |
-| --- |
-| Winemaker |
+| Field | Details |
+| --- | --- |
+| Owners | |
+| Winemaker | |
 | Address | 422 Larkfield Center, Suite 253, Santa Rosa, CA |
 | Phone | 707 836-0551 |
 | Web Site | N/A |
 | Email | N/A |
-| First Vintage |
-| Last Vintage |
+| First Vintage | |
+| Last Vintage | |
 
 ## History
 

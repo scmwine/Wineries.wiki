@@ -1,4 +1,4 @@
-Dave Tong
+# Dave Tong
 
 What the hell, may as well have a vanity page. In case you're wondering, I am not Chinese. I'm actually British - from Bolton, near Manchester. To the North East of the town there's a small township called [Tonge](http://maps.google.com/?ie=UTF8&ll=53.597637,-2.411027&spn=0.009334,0.020084&z=16&om=1)- that's where the name comes from. It refers to a long strip of land between two rivers.
 

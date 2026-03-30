@@ -1,4 +1,4 @@
-Almond Champagne
+# Almond Champagne
 
 There are several wineries in the area that sell Almond Champagne. It's all made by the same company:[Weibel](Weibel). Until about 20 years ago they were based in the east bay, in one of Leland Stanford's old wineries, but they have since relocated to Hopland, in Mendocino County.
 

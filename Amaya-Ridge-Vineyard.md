@@ -1,4 +1,4 @@
-Amaya Ridge Vineyard
+# Amaya Ridge Vineyard
 
 Santa Cruz Mountains AVA
 

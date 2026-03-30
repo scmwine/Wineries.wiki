@@ -1,4 +1,4 @@
-Three Dog Vineyards
+# Three Dog Vineyards
 
 Owners:
 Winemaker: Nancy and Eddy Szyjewicz

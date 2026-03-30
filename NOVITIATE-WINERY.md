@@ -1,4 +1,4 @@
-Novitiate
+# Novitiate
 
 The Jesuit brothers of the Sacred Heart Novitiate began making sacramental wine in 1888 in the Los Gatos foothills. Jesuits from Turin brought grape vines with them to the New World and planted them, largely as a way to pay for operating the Novitiate. At its peak they produced around 100,000 cases a year, and was best known for its famous fortified Black Muscat dessert wine (similar to a tawny port), which was a perennial gold medal winner at the annual California State Fair. The ecclesiastical connection ensured that the winery survived prohibition - the demand for Church altar wine production skyrocketed and the winery and adjoining vineyards more than doubled in size - and may also explain how it avoided being destroyed by the 1906 earthquake and a devastating fire in Los Gatos in 1934.
 

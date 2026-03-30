@@ -1,4 +1,4 @@
-Half Moon Bay
+# Half Moon Bay
 
 | Owners | Joe & Victoria Cotchett, Don & Diane Thornton, and Bev Cunha Ashcraft, |
 | --- | --- |

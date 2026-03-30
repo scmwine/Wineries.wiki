@@ -1,14 +1,15 @@
-Jason/Stephens![Jason-Stephens.gif](images/Jason-Stephens.gif)
+# Jason/Stephens![Jason-Stephens.gif](images/Jason-Stephens.gif)
 
-| Owners |
-| --- |
-| Winemakers |
+| Field | Details |
+| --- | --- |
+| Owners | |
+| Winemakers | |
 | Address | 11775 Watsonville Road, Gilroy |
 | Phone | (408) 846-8463 |
 | Web Site | [http://www.jstephens.com](http://www.jstephens.com) 
 | Email | [jason@jstephens.com](mailto:jason@jstephens.com) 
-| First Vintage |
-| Current production |
+| First Vintage | |
+| Current production | |
 
 ## History
 

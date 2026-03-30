@@ -1,14 +1,15 @@
-Santa Cruz Mountain Vineyard
+# Santa Cruz Mountain Vineyard
 
-| Owners |
-| --- |
-| Winemaker |
+| Field | Details |
+| --- | --- |
+| Owners | |
+| Winemaker | |
 | Address | 334-A Ingalls, Santa Cruz, CA 95060 |
 | Phone | (831) 335-4242 |
 | Web Site | [http://www.santacruzmountainvineyard.com](http://www.santacruzmountainvineyard.com) 
 | Email | [info@santacruzmountainvineyard.com](mailto:info@santacruzmountainvineyard.com) 
 | First Vintage | 1975 |
-| Current production |
+| Current production | |
 
 ## History
 

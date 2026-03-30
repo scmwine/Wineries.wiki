@@ -1,4 +1,4 @@
-Martin "Rusty" Ray
+# Martin "Rusty" Ray
 
 Martin Ray was born in Saratoga in 1904. He was nicknamed "Rusty", due to his red hair.
 

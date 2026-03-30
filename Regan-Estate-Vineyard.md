@@ -1,4 +1,4 @@
-Regan Estate Vineyard
+# Regan Estate Vineyard
 Corralitos
 Santa Cruz Mountains AVA
 50 acres, with 36 acres planted: Merlot 14, Chardonnay 11, Pinot Noir 5.5, Pinot Grigio 2.5, Dolcetto 1.5, Nebbiolo 1, Refosco 0.5

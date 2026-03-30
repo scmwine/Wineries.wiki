@@ -1,4 +1,4 @@
-Sycamore Creek Vineyards
+# Sycamore Creek Vineyards
 
 | Owners | Terry and Mary Kay Parks (1975-1989) | Morita Kazuaki (1989-2005) | Bill and Carolyn Holt (2005-present) |
 | --- | --- | --- | --- |

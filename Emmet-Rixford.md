@@ -1,4 +1,4 @@
-Emmet Rixford
+# Emmet Rixford
 
 Emmet Hawkins Rixford (1841 (some sources state 1846)-1928) was an attorney in San Francisco. In 1884 he began planting his La Questa Vineyard near Woodside, with budwood reputedly sourced from Chateau Margaux.In 1915 his cabernet won the Gold Medal at the Panama-Pacific International Exposition.
 

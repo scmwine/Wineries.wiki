@@ -1,4 +1,4 @@
-[Vineyards](Vineyards)
+# [Vineyards](Vineyards)
 [Wineries (Current)](Wineries)
 [Wineries (Closed)](Historical-Wineries)
 [Wineries using local fruit](Wineries-using-local-fruit)

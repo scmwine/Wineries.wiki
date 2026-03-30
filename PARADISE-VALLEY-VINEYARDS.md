@@ -1,4 +1,4 @@
-Paradise Valley Vineyards
+# Paradise Valley Vineyards
 
 | Owners | Claude and Evelyn Solanas |
 | --- | --- |

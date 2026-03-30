@@ -1,4 +1,4 @@
-Petite Sirah
+# Petite Sirah
 
 Parts adapted from discussions on the Wine Spectator forums, mostly by [Paul Romero](Paul-Romero), and from Wikipedia.
 

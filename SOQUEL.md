@@ -1,4 +1,4 @@
-Soquel Vineyards
+# Soquel Vineyards
 
 | Owners | Peter Bargetto, Paul Bargetto, Jon Morgan |
 | --- | --- |

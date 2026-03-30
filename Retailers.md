@@ -1,4 +1,4 @@
-Retailers that carry a good stock of SCM/SCV wines (in alphabetical order)
+# Retailers that carry a good stock of SCM/SCV wines (in alphabetical order)
 
 [Beltramos](http://www.beltramos.com), Menlo Park - Used to have a reputation for high prices, but in recent years they have become very competitive. Poor on-line presence. Occasional tastings.
 [K&L Wines](http://www.klwines.com), Redwood City and San Francisco - Excellent web site, friendly staff. Good source for older vintages. Regular weekend tastings.

@@ -1,4 +1,4 @@
-Martin Ray Winery
+# Martin Ray Winery
 
 The origins of the Martin Ray winery go back to 1852 when Charlers LeFranc founded the Almaden Winery. Paul Masson married LeFranc's daughter and ran both the Almaden Winery and his Mountain Winery. He changed the company name to the Paul Masson Champagne Company, before finally trading the Almaden Winery for a 26,500 acre ranch near Gilroy and selling the remainder of the company to [Martin "Rusty" Ray](Rusty-Ray)in 1936.
 

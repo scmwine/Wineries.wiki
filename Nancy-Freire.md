@@ -1,4 +1,4 @@
-Nancy Freire
+# Nancy Freire
 
 Nancy is a winemaker who specialises in small estate wineries. In 2004 she became the winemaker at [Vidovich](Vidovich-Vineyards); she is also a consulting winemaker at [Fortino](Fortino-Winery),[Pedrizzetti](Pedrizzetti-Winery)and occasionally at [Kirigin](Kirigin-Cellars).
 

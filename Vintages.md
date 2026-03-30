@@ -1,4 +1,4 @@
-Vintage Information
+# Vintage Information
 
 Since the main wine critics tend to gloss over the SCM/SCV area and rate Northern California as a whole, there isn't really any definitive guide to the region. So here is a rough guide to past vintages based on reports from various sources.
 

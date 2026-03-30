@@ -1,4 +1,4 @@
-Araldi Vineyard
+# Araldi Vineyard
 
 Santa Cruz Mountains AVA
 

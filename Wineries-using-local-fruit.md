@@ -1,4 +1,4 @@
-Wineries using local fruit
+# Wineries using local fruit
 
 Many wineries located around the state source - or have sourced - fruit from the region.
 These are wineries or other labels known to have done so in the past which are not located within the area covered by the guide.

@@ -1,4 +1,4 @@
-Black Ridge Vineyards
+# Black Ridge Vineyards
 
 ![BlackRidge.jpg](images/BlackRidge.jpg)
 [Bill Brosseau](Bill-Brosseau) [http://www.blackridgevineyards.com](http://www.blackridgevineyards.com)

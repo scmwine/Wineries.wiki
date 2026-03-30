@@ -1,4 +1,4 @@
-Spring Ridge Vineyard
+# Spring Ridge Vineyard
 
 Santa Cruz Mountains AVA
 

@@ -1,4 +1,4 @@
-Sensorium Wines![Sensorium.jpg](images/Sensorium.jpg)
+# Sensorium Wines![Sensorium.jpg](images/Sensorium.jpg)
 
 [http://www.sensoriumwines.com](http://www.sensoriumwines.com)
 | Owners | Lee Ritchey and John Zasio |

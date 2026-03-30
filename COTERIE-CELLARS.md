@@ -1,5 +1,5 @@
 ![external image coterie.png](http://coteriecellars.com/images/coterie.png)
-Coterie Cellars
+# Coterie Cellars
 
 | Owners | Kyle Loudon & others |
 | --- | --- |

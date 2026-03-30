@@ -1,4 +1,4 @@
-Dettamanti Vineyards![Dettamanti1.JPG](images/Dettamanti1.JPG)
+# Dettamanti Vineyards![Dettamanti1.JPG](images/Dettamanti1.JPG)
 
 [Eddy Szyjewicz](Eddy-Szyjewicz)
 | Owners | Dante Dettamanti |

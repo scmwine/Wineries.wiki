@@ -1,4 +1,4 @@
-Rabbit's Foot Meadery
+# Rabbit's Foot Meadery
 
 Owners:
 Meadmaker:

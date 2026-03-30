@@ -1,4 +1,4 @@
-Varieties: Cabernet Sauvignon
+# Varieties: Cabernet Sauvignon
 Planted: 1997
 Location: Montebello ridge, appox. 2000 ft. elev.
 

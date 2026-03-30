@@ -1,4 +1,4 @@
-Byington![Byington.jpg](images/Byington.jpg)
+# Byington![Byington.jpg](images/Byington.jpg)
 
 [Andrew Brenkwitz](Andrew-Brenkwitz) [http://www.byington.com](http://www.byington.com)
 | Owners | Bill and Mary Byington |

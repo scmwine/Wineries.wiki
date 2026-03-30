@@ -1,4 +1,4 @@
-Paradise Ridge
+# Paradise Ridge
 
 [http://www.paradiseridgewinery.com](http://www.paradiseridgewinery.com)
 | Owners | The Byck Family |

@@ -1,4 +1,4 @@
-Thomas Kruse Winery
+# Thomas Kruse Winery
 
 | Owners | Thomas and Karen Kruse |
 | --- | --- |

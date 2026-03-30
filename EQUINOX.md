@@ -1,4 +1,4 @@
-Equinox![equinox.jpg](http://scmwine.wikispaces.com/file/view/equinox.jpg/34488315/equinox.jpg)
+# Equinox![equinox.jpg](http://scmwine.wikispaces.com/file/view/equinox.jpg/34488315/equinox.jpg)
 
 | Owners | Jennifer and |
 | --- | --- |

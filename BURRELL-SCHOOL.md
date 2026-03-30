@@ -1,4 +1,4 @@
-Burrell School
+# Burrell School
 
 ![BurrellSchool.jpg](images/BurrellSchool.jpg)
 [http://www.burrellschool.com](http://www.burrellschool.com)

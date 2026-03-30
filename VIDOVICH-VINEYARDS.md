@@ -1,4 +1,4 @@
-Vidovich Vineyards
+# Vidovich Vineyards
 
 [Nancy Freire](Nancy-Freire)2004-Present
 | Owners | Vidovich Family |

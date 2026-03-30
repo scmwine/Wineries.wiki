@@ -1,4 +1,4 @@
-Bates Ranch
+# Bates Ranch
 
 ![BatesRanch.JPG](images/BatesRanch.JPG)
 | Owners | Bates Family |

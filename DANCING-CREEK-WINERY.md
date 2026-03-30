@@ -1,4 +1,4 @@
-4![external image img_chardonnay.jpg](http://dancingcreekwinery.com/images/img_chardonnay.jpg)
+# 4![external image img_chardonnay.jpg](http://dancingcreekwinery.com/images/img_chardonnay.jpg)
 Dancing Creek
 
 | Owners | Jim and Robin Boyle |

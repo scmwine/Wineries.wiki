@@ -1,4 +1,4 @@
-Vinh-Rebhahn Vineyard
+# Vinh-Rebhahn Vineyard
 
 Santa Cruz Mountains AVA
 

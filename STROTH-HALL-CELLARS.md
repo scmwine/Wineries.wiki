@@ -1,4 +1,4 @@
-Stroth-Hall Cellars
+# Stroth-Hall Cellars
 
 | Owners | Paul and Jennifer Stroth, Sequoia Hall and Mindy Pelz-Hall, Stu Slack |
 | --- | --- |
