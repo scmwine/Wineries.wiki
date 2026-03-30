@@ -32,7 +32,6 @@ Any errors, omissions or updates: Please email [scmwine@sbcglobal.net](mailto:sc
 | [KLEIN VINEYARDS](KLEIN-VINEYARDS) | Produced from 1985-1990 - Closed |
 | [MARIANA VINEYARD](MARIANA-VINEYARD) | See [Savannah-Chanelle](SAVANNAH-CHANELLE-VINEYARDS) - Closed in 1996 |
 | [MESA](MESA) | Marketing Label - Not used since 1994 |
-| NEELY | Marketing Brand - See [VARNER](VARNER-WINE) - Active |
 | [NICASIO VINEYARD](NICASIO-VINEYARD) | Believed Closed |
 | [NOVITIATE](NOVITIATE) | See [Testarossa](TESTAROSSA-VINEYARDS) |
 | [OBESTER WINERY](OBESTER-WINERY) | See [LA NEBBIA](LA-NEBBIA) |
