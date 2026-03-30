@@ -1,0 +1,3 @@
+Michael Sones
+
+Michael was born in Worthing in the south of England. After a career as a photographer on cruise lines he settled in the bay area and took a position at[Bonny Doon Vineyard](Bonny Doon Vineyard). That was followed by three years as cellarmaster at[David Bruce Winery](David Bruce Winery)before becoming winemaker at[Bargetto Winery](Bargetto Winery). Michael also owns[Sones Cellars](Sones Cellars)together with his wife, Lois.

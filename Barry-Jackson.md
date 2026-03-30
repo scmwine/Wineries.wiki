@@ -1,0 +1,1 @@
+Barry Jackson is the winemaker for[Solis Winery](Solis Winery). His own labels include[Equinox](Equinox)and[Bartolo](Bartolo)
