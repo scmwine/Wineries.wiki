@@ -1,4 +1,4 @@
-# Active Wineries in the Santa Cruz Mountains and Santa Clara Valley
+# Wineries in the Santa Cruz Mountains and Santa Clara Valley
 
 This list includes all known wineries registered in the San Benito, San Francisco, San Mateo, Santa Cruz and Santa Clara counties.
 
