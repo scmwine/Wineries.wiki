@@ -1,1 +1,1 @@
-See[Burrell School](Burrell School)
+See[Burrell School](Burrell-School)

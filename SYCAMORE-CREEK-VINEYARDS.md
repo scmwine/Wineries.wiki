@@ -17,6 +17,6 @@ The Uvas Valley has a long history of grape growing. Uvas is spanish for Grapes;
 
 In 1975 Terry and Mary Kay Parks purchased the property and refurbished the vineyard, planting Cabernet Sauvignon and Chardonnay. They renamed the property Sycamore Creek after a stream that runs through it. The Parks aimed to produce a high quality product, in contrast to the mainly "jug" wines that were being made in the area. Their efforts paid off and the wines won several awards. But by the late 1980s the couple had grown tired of the pressures of running a business and sold the winery to a Japanese businessman, Morita Kazuaki, part of the[Morita family that owns Sony](http://en.wikipedia.org/wiki/Akio_Morita). The wines were exported almost exclusively to Japan and were poured at Sony corporate events.
 
-In 2005 the winery was purchased by Bill and Carolyn Holt, who also own the highly regarded[Uvas Creek Vineyard](Uvas Creek Vineyard). The wines (currently in barrel) are reported to be of excellent quality; unfortunately the new owners were forced to purchase the existing stocks, and are currently selling those off.
+In 2005 the winery was purchased by Bill and Carolyn Holt, who also own the highly regarded[Uvas Creek Vineyard](Uvas-Creek-Vineyard). The wines (currently in barrel) are reported to be of excellent quality; unfortunately the new owners were forced to purchase the existing stocks, and are currently selling those off.
 
 Wines

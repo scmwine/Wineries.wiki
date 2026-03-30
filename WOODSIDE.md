@@ -1,7 +1,7 @@
 ![Woodside_Zin_2002.jpg](images/Woodside_Zin_2002.jpg)
 Woodside Vineyards
 
-[Bob Mullen](Bob Mullen)(1960-)[Brian Caselden](Brian Caselden)(-)Buff Giurlani and Dick Burns (2009-)[Bob Mullen](Bob Mullen),[Brian Caselden](Brian Caselden)[http://www.woodsidevineyards.com/](http://www.woodsidevineyards.com/)[info@woodsidevineyards.com](mailto:info@woodsidevineyards.com)
+[Bob Mullen](Bob-Mullen)(1960-)[Brian Caselden](Brian-Caselden)(-)Buff Giurlani and Dick Burns (2009-)[Bob Mullen](Bob-Mullen),[Brian Caselden](Brian-Caselden)[http://www.woodsidevineyards.com/](http://www.woodsidevineyards.com/)[info@woodsidevineyards.com](mailto:info@woodsidevineyards.com)
 | Owners |
 | --- |
 | Winemaker |
@@ -16,7 +16,7 @@ History
 
 In 1884 a San Francisco attorney named Emmett Rixford planted 40 acres in the Santa Cruz Mountains near the town of Woodside. The story goes that the original cuttings were sourced from Chateau Margaux in France. The vineyard was named La Questa and soon became famous for the quality of its cabernets.
 
-Following Rixford's death the vineyard fell into disrepair. He was succeded by two sons who had neither the knowledge or the vision to maintain the business. For a while the vineyard was managed by[Rusty Ray](Rusty Ray), before finally being subdivided and used for housing.
+Following Rixford's death the vineyard fell into disrepair. He was succeded by two sons who had neither the knowledge or the vision to maintain the business. For a while the vineyard was managed by[Rusty Ray](Rusty-Ray), before finally being subdivided and used for housing.
 
 In 1957 Bob Groetzinger discovered a few vines in the gardens of a couple of the houses, around an acre in total. With the permission of the owners he began tending them and producing home-made wine from the fruit. In 1960 he was joined by his friend Bob Mullen. The following year Mullen purchased a nearby property which became the winery, and Woodside Vineyards was bonded in 1963.
 

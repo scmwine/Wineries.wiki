@@ -14,9 +14,9 @@ Heart O' The Mountain
 
 History
 
-The original 200 acre Heart O' The Mountain estate was established in 1881 by Pierre and Bruce Cornwall, who produced wine under the[Santa Sada](Santa Sada)label.
+The original 200 acre Heart O' The Mountain estate was established in 1881 by Pierre and Bruce Cornwall, who produced wine under the[Santa Sada](Santa-Sada)label.
 In 1940 the director Alfred Hitchcock purchased the estate for $40,000, and lived there until 1972. It was sold in 1974, and in 1978 was purchased by the Brassfield family. Following Bob Brassfield's retirement in 2000 the family decided to replant the vineyards and open a winery. The first vintage of estate Pinot Noir was released in 2008.
-The family have other conections to the wine industry; Bob was also an investor in nearby[Felton Empire](Felton Empire)winery (now[Hallcrest](Hallcrest)) and their youngest son Dustin own the Brassfield winery in Lake County.
+The family have other conections to the wine industry; Bob was also an investor in nearby[Felton Empire](Felton-Empire)winery (now[Hallcrest](Hallcrest)) and their youngest son Dustin own the Brassfield winery in Lake County.
 
 Links
 [December 2006 Article about the property in The Valley Post](http://www.thevalleypost.com/article.php?id=156)

@@ -15,7 +15,7 @@ Winery
 
 History
 
-First vintages made at[Stroth-Hall Cellars](Stroth-Hall Cellars)in Campbell, now producing at the vineyard in Los Gatos.
+First vintages made at[Stroth-Hall Cellars](Stroth-Hall-Cellars)in Campbell, now producing at the vineyard in Los Gatos.
 Wines
 
 Chardonnay

@@ -1,6 +1,6 @@
 Bartolo
 
-[Barry Jackson](Barry Jackson)[Barry Jackson](Barry Jackson)[jeffiner@sbcglobal.net](mailto:jeffiner@sbcglobal.net)
+[Barry Jackson](Barry-Jackson)[Barry Jackson](Barry-Jackson)[jeffiner@sbcglobal.net](mailto:jeffiner@sbcglobal.net)
 | Owners | Jennifer and |
 | --- | --- |
 | Winemakers |

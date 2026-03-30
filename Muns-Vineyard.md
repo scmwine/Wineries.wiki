@@ -20,4 +20,4 @@ At 2600 feet above sea level, Muns Vineyard is one of the highest in the country
 
 Ed Muns began refurbishing the property in the late 1990s, with the first Pinot vines being planted in 1998. The aim was to farm the property and sell the fruit, with a small portion of the fruit held back and crushed for Ed's own label. The official sales licences were issued in 2006 and sales began in 2007. Although the first vintage was 2003, this is not commercially available.
 
-The fruit is mostly sold to[Silver Mountain](Silver Mountain),[Sonnet](Sonnet)and[Soquel Vineyards](Soquel Vineyards)
+The fruit is mostly sold to[Silver Mountain](Silver-Mountain),[Sonnet](Sonnet)and[Soquel Vineyards](Soquel-Vineyards)

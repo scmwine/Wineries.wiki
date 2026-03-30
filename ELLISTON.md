@@ -1,6 +1,6 @@
 Elliston
 
-[Daniel Gehrs](Daniel Gehrs)
+[Daniel Gehrs](Daniel-Gehrs)
 | Owners |
 | --- |
 | Winemaker |

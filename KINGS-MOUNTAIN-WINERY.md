@@ -1,1 +1,1 @@
-See[Kings Mountain](Kings Mountain)
+See[Kings Mountain](Kings-Mountain)

@@ -11,4 +11,4 @@ Age of vines:
 Location:
 
 Fruit from this vineyard is used by
-[Orchard Hills](ORCHARD HILLS)
+[Orchard Hills](ORCHARD-HILLS)

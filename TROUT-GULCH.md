@@ -13,4 +13,4 @@ Trout Gulch Vineyards
 
 History
 
-Bernie Turgeon co-founded the Turgeon & Lohr winery in 1972, but sold his share to partner Jerry Lohr in 1984. Following a four year break running a brewpub in Santa Cruz, Bernie purchased the 25 acre Miller Ranch, 700 feet above Aptos in 1988 and founded Trout Gulch Vineyards. The winery produces Pinot Noir and Chardonnay, mainly from the estate vineyard with some fruit being sourced from the[Regan vineyard](Regan Estate Vineyard).
+Bernie Turgeon co-founded the Turgeon & Lohr winery in 1972, but sold his share to partner Jerry Lohr in 1984. Following a four year break running a brewpub in Santa Cruz, Bernie purchased the 25 acre Miller Ranch, 700 feet above Aptos in 1988 and founded Trout Gulch Vineyards. The winery produces Pinot Noir and Chardonnay, mainly from the estate vineyard with some fruit being sourced from the[Regan vineyard](Regan-Estate-Vineyard).

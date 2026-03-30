@@ -14,5 +14,5 @@ History
 
 Fruit from this vineyard is used by
 
-[Zanger (Casa de Fruita)](ZANGER VINEYARDS)
-[Pietra Santa](Pietra Santa)
+[Zanger (Casa de Fruita)](ZANGER-VINEYARDS)
+[Pietra Santa](Pietra-Santa)

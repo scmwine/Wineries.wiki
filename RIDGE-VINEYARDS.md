@@ -1,6 +1,6 @@
 Ridge
 
-![Ridge.jpg](images/Ridge.jpg)[Paul Draper](Paul Draper)[Dave Bennion](Dave Bennion)[http://www.ridgewine.com](http://www.ridgewine.com)[wine@ridgewine.com](mailto:wine@ridgewine.com)
+![Ridge.jpg](images/Ridge.jpg)[Paul Draper](Paul-Draper)[Dave Bennion](Dave-Bennion)[http://www.ridgewine.com](http://www.ridgewine.com)[wine@ridgewine.com](mailto:wine@ridgewine.com)
 | Owners | Akihito Otsuka |
 | --- | --- |
 | Winemaker |

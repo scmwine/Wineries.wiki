@@ -1,6 +1,6 @@
 Jason/Stephens![Jason-Stephens.gif](images/Jason-Stephens.gif)
 
-[Jason Goelz](Jason Goelz),[Stephen Dorcich](Stephen Dorcich)[Jason Goelz](Jason Goelz)[http://www.jstephens.com](http://www.jstephens.com)[jason@jstephens.com](mailto:jason@jstephens.com)
+[Jason Goelz](Jason-Goelz),[Stephen Dorcich](Stephen-Dorcich)[Jason Goelz](Jason-Goelz)[http://www.jstephens.com](http://www.jstephens.com)[jason@jstephens.com](mailto:jason@jstephens.com)
 | Owners |
 | --- |
 | Winemakers |

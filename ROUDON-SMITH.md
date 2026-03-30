@@ -13,12 +13,12 @@ Roudon-Smith
 
 History
 
-Roudon-Smith Winery was founded in 1972 by two ex-Amdahl engineers and their wives; Bob and Annamaria Roudon and Jim and June Smith. In 1978 they moved into a 10,000 case facility near Scotts Valley. The facility also served as home to[Pelican Ranch](Pelican Ranch)winery, prior to their move to Santa Cruz.
+Roudon-Smith Winery was founded in 1972 by two ex-Amdahl engineers and their wives; Bob and Annamaria Roudon and Jim and June Smith. In 1978 they moved into a 10,000 case facility near Scotts Valley. The facility also served as home to[Pelican Ranch](Pelican-Ranch)winery, prior to their move to Santa Cruz.
 
 The original owners retired in 2003 and the winery was purchased by Annette and David Hunt, who were joined in 2006 by Al and Diane Drewke.
 In 2011 the Hunts left the partnership to found[Skov](Skov), which has since closed.
 
-The estate[Annamaria's Vineyard](Annamaria%27s Vineyard)was sold separately to a long time employee, Cesar Ramirez.
+The estate[Annamaria's Vineyard](Annamaria%27s-Vineyard)was sold separately to a long time employee, Cesar Ramirez.
 
 Their tasting room is open on Saturdays from Noon to 4:30
 

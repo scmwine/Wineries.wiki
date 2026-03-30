@@ -2,7 +2,7 @@ Bald Mountain Vineyard
 
 Ben Lomond AVA
 
-Owner:[Beauregard](BEAUREGARD VINEYARDS)
+Owner:[Beauregard](BEAUREGARD-VINEYARDS)
 Size: 38 acres
 Varietals: Chardonnay 29 acres, Pinot Noir 9 acres.
 
@@ -16,6 +16,6 @@ Beauregard was prescient. Hirsch planted his first grapes in 1980; today, he fol
 The history of the Mt. Eden clone goes back farther than this though; this bud wood is the same Pinot Noir that was used by Martin Ray, Paul Mason, and as rumor has it the Louis Latour’s Burgundian vineyards. Paul Mason was a French Man from Burgundy who chose this clone to farm here in the Santa Cruz Mountains 120 years ago.
 
 Grapes from this vineyard are used by:
-[Beauregard](BEAUREGARD VINEYARDS)
-[Byington](BYINGTON WINERY %26 VINEYARD)
-[Thunder Mountain](THUNDER MOUNTAIN WINERY)
+[Beauregard](BEAUREGARD-VINEYARDS)
+[Byington](BYINGTON-WINERY-%26-VINEYARD)
+[Thunder Mountain](THUNDER-MOUNTAIN-WINERY)

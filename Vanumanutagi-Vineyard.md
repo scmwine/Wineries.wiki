@@ -3,7 +3,7 @@ Vanumanutagi Vineyard
 Santa Cruz Mountains AVA
 
 Owners: Leo Ware and family
-Manager:[Matt Oetinger](Matt Oetinger)
+Manager:[Matt Oetinger](Matt-Oetinger)
 Size: 9.2 acres
 Varietals:[Chardonnay](Chardonnay)
 First Planted: 1981
@@ -18,5 +18,5 @@ In 1981 Leo and his son planted a little over 9 acres of[Chardonnay](Chardonnay)
 
 Fruit from this vineyard is used by
 
-[Fernwood Cellars](Fernwood Cellars)
+[Fernwood Cellars](Fernwood-Cellars)
 [Storrs](Storrs)

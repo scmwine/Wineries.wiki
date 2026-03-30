@@ -10,7 +10,7 @@ Production: Increasing: 100 cases in 2005, around 400 in 2006
 
 History
 
-Being laid off during the dotcom boom and bust gave Paul and Stefania Romero the opportunity to try something they'd always talked about. They took part time oenology and viticulture courses at UC Davis and planted a small vineyard in their garden. Like[DeVine Consulting](DeVine Consulting), they also took on management of other home vineyards. 2005 will be their first vintage, released to a handful of local restaurants and wine shops as well as to an ever-increasing mailing list.
+Being laid off during the dotcom boom and bust gave Paul and Stefania Romero the opportunity to try something they'd always talked about. They took part time oenology and viticulture courses at UC Davis and planted a small vineyard in their garden. Like[DeVine Consulting](DeVine-Consulting), they also took on management of other home vineyards. 2005 will be their first vintage, released to a handful of local restaurants and wine shops as well as to an ever-increasing mailing list.
 
 Wines
 

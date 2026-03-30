@@ -15,4 +15,4 @@ History
 
 Fruit from this vineyard is used by
 
-[Pleasant Valley Vineyards](Pleasant Valley Vineyards)
+[Pleasant Valley Vineyards](Pleasant-Valley-Vineyards)

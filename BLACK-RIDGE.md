@@ -1,7 +1,7 @@
 Black Ridge Vineyards
 
 ![BlackRidge.jpg](images/BlackRidge.jpg)
-[Bill Brosseau](Bill Brosseau)[http://www.blackridgevineyards.com](http://www.blackridgevineyards.com)
+[Bill Brosseau](Bill-Brosseau)[http://www.blackridgevineyards.com](http://www.blackridgevineyards.com)
 | Owners | Fred Faltersack and Jim Landes |
 | --- | --- |
 | Winemaker |

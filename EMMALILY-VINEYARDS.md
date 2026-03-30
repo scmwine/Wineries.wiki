@@ -14,7 +14,7 @@ Emmalily Vineyards![EmmaLily_dos_ninas.jpg](images/EmmaLily_dos_ninas.jpg)
 
 History
 
-EmmaLily is a small family run vineyard in the Santa Clara Valley. Named after the Petersen's two daughters, they grow only Cabernet Sauvignon. The fruit is vinified at[Martin Ranch](MARTIN RANCH WINERY)winery. Unusually for a small winery, the wines are mainly bottled in magnums. The wines are available only from the winery and are mainly sold to members of their club.
+EmmaLily is a small family run vineyard in the Santa Clara Valley. Named after the Petersen's two daughters, they grow only Cabernet Sauvignon. The fruit is vinified at[Martin Ranch](MARTIN-RANCH-WINERY)winery. Unusually for a small winery, the wines are mainly bottled in magnums. The wines are available only from the winery and are mainly sold to members of their club.
 
 Wines
 

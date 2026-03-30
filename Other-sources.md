@@ -9,8 +9,8 @@ Organizations
 Books and Publications
 
 - [Mountain Vines, Mountain Wines](http://www.mountainvinespub.com/santa_cruz), a recent book about the wineries of Santa Cruz Mountains. It's a glossy coffee-table book that's about 7 years old and somewhat incomplete. Published by[Mountain Vines](http://www.mountainvinespub.com)
-- [Vineyards in the Sky](http://www.mountainvinespub.com/vineyards), a biography of the late[Martin Ray](Martin Ray)by his second wife,[Eleanor Ray](Eleanor Ray). Published by[Mountain Vines](http://www.mountainvinespub.com)
-- [Like Modern Edens](Like Modern Edens)by[Charles L Sullivan](Charles L Sullivan)documents the history of the area. It reads like a PhD thesis at times, and concentrates much more on the earlier days, but there's a lot of interesting information.
+- [Vineyards in the Sky](http://www.mountainvinespub.com/vineyards), a biography of the late[Martin Ray](Martin-Ray)by his second wife,[Eleanor Ray](Eleanor-Ray). Published by[Mountain Vines](http://www.mountainvinespub.com)
+- [Like Modern Edens](Like-Modern-Edens)by[Charles L Sullivan](Charles-L-Sullivan)documents the history of the area. It reads like a PhD thesis at times, and concentrates much more on the earlier days, but there's a lot of interesting information.
 Internet Forums
 
 - [VinoCellar](http://www.vinocellar.com/forums)- for some reason this forum has tended to attract a higher proportion of Santa Cruz Mountains and Santa Clara Valley residents and enthusiasts.

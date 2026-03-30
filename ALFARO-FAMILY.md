@@ -1,7 +1,7 @@
 Alfaro Family
 
 ![AlfaroFamily.gif](images/AlfaroFamily.gif)
-[Richard Alfaro](Richard Alfaro)[Richard Alfaro](Richard Alfaro)[www.alfarowine.com](http://www.alfarowine.com)
+[Richard Alfaro](Richard-Alfaro)[Richard Alfaro](Richard-Alfaro)[www.alfarowine.com](http://www.alfarowine.com)
 | Owners |
 | --- |
 | Winemaker |
@@ -17,7 +17,7 @@ History
 The Alfaro Family currently farms around 30 acres of vineyards, with a new vineyard planned which will begin planting in the spring of 2008. They specialise in Estate Pinot Noir and Chardonnay, but also produce a small amount of Syrah and Merlot.
 The winery is open for tasting by appointment for groups up to 12 on Saturdays from 12-5PM
 
-[Richard Alfaro](Richard Alfaro)and[Joe Martin](Joe Martin)are also partners in[Martin Alfaro Wines](Martin Alfaro Wines)
+[Richard Alfaro](Richard-Alfaro)and[Joe Martin](Joe-Martin)are also partners in[Martin Alfaro Wines](Martin-Alfaro-Wines)
 
 Wines
 

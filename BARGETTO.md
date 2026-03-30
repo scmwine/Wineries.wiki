@@ -1,7 +1,7 @@
 Bargetto
 
 ![bargetto.jpg](images/bargetto.jpg)
-[Michael Sones](Michael Sones), Eleni Papadakis[http://www.bargetto.com](http://www.bargetto.com)[customerservice@bargetto.com](mailto:customerservice@bargetto.com)
+[Michael Sones](Michael-Sones), Eleni Papadakis[http://www.bargetto.com](http://www.bargetto.com)[customerservice@bargetto.com](mailto:customerservice@bargetto.com)
 | Owners | Bargetto Family |
 | --- | --- |
 | Winemaker |

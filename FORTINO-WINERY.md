@@ -1,6 +1,6 @@
 Fortino Winery
 
-[Nancy Freire](Nancy Freire)(Consultant)[http://www.fortinowinery.com](http://www.fortinowinery.com)
+[Nancy Freire](Nancy-Freire)(Consultant)[http://www.fortinowinery.com](http://www.fortinowinery.com)
 | Owners | Ernest Fortino 1970- | Gino & Teri Fortino -present |
 | --- | --- | --- |
 | Winemaker | Gino Fortino |
@@ -21,4 +21,4 @@ The winery appears to put a greater emphasis on corporate events and entertainme
 
 Wines
 
-The website claims that the production is 15,000 though it's likely that this figure is the maximum capacity and the actual case production is probably significantly less. Fortino produces several wines, mostly from their estate vineyard. They also sell an[Almond Champagne](Almond Champagne).
+The website claims that the production is 15,000 though it's likely that this figure is the maximum capacity and the actual case production is probably significantly less. Fortino produces several wines, mostly from their estate vineyard. They also sell an[Almond Champagne](Almond-Champagne).

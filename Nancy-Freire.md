@@ -1,6 +1,6 @@
 Nancy Freire
 
-Nancy is a winemaker who specialises in small estate wineries. In 2004 she became the winemaker at[Vidovich](Vidovich Vineyards); she is also a consulting winemaker at[Fortino](Fortino Winery),[Pedrizzetti](Pedrizzetti Winery)and occasionally at[Kirigin](Kirigin Cellars).
+Nancy is a winemaker who specialises in small estate wineries. In 2004 she became the winemaker at[Vidovich](Vidovich-Vineyards); she is also a consulting winemaker at[Fortino](Fortino-Winery),[Pedrizzetti](Pedrizzetti-Winery)and occasionally at[Kirigin](Kirigin-Cellars).
 
 A graduate of U.C. Santa Barbara and Santa Clara University in electrical engineering, specializing in Signal Processing, she workad at SRI International for many years. In the late 1990s she got into winemaking as a hobby along with her friend Lise Ciolino, who went on to found[Montemaggiore](http://www.montemaggiore.com)in Sonoma.
 

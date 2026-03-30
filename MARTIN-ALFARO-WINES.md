@@ -1,6 +1,6 @@
 Martin Alfaro
 
-[Richard Alfaro](Richard Alfaro)and[Joe Martin](Joe Martin)[Joe Martin](Joe Martin)[http://www.martinalfaro.com](http://www.martinalfaro.com)
+[Richard Alfaro](Richard-Alfaro)and[Joe Martin](Joe-Martin)[Joe Martin](Joe-Martin)[http://www.martinalfaro.com](http://www.martinalfaro.com)
 | Owners |
 | --- |
 | Winemaker |
@@ -13,7 +13,7 @@ Martin Alfaro
 
 History
 
-Sibling to[Alfaro Family](Alfaro Family)Vineyards, partners and childhood friends[Richard Alfaro](Richard Alfaro)and[Joe Martin](Joe Martin)produce Pinot Noir and Chardonnay from fruit purchased from vineyards around the Central Coast area.
+Sibling to[Alfaro Family](Alfaro-Family)Vineyards, partners and childhood friends[Richard Alfaro](Richard-Alfaro)and[Joe Martin](Joe-Martin)produce Pinot Noir and Chardonnay from fruit purchased from vineyards around the Central Coast area.
 The winery is open for tasting by appointment for groups up to 12 on Saturdays from 12-5PM
 
 Wines

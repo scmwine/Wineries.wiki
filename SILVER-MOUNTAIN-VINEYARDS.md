@@ -1,1 +1,1 @@
-See[Silver Mountain](Silver Mountain)
+See[Silver Mountain](Silver-Mountain)

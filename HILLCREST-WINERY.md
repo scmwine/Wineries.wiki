@@ -15,4 +15,4 @@ Hillcrest Terrace Winery
 History
 
 Not to be confused with a long-defunct[Oregon winery](http://web.archive.org/web/20020202041417/http://www.sorcom.com/%7Efinewine/)or with the long-established[Hallcrest](HALLCREST), Hillcrest Terrace is the latest Winery to open up in the Ingalls Street area of Santa Cruz, already home to[several other wineries](http://www.surfcityvintners.com/).
-The winery sources Chardonnay and Pinot Noir from[Bargetto's](BARGETTO WINERY)[Regan Vineryard](Regan Estate Vineyard)plus some other AVAs.
+The winery sources Chardonnay and Pinot Noir from[Bargetto's](BARGETTO-WINERY)[Regan Vineryard](Regan-Estate-Vineyard)plus some other AVAs.

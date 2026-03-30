@@ -13,4 +13,4 @@ Hobo Wine Company
 
 History
 
-Kenny Likitprakong was the winemaker at[Hallcrest Vineyards](Hallcrest Vineyards)from 2001 to 2004. He started his own label as a side project, custom crushing at Hallcrest. In 2005 he relocated to Moshin Vineyards in Sonoma County, however he continues to source some of his fruit from the Santa Cruz Mountains.
+Kenny Likitprakong was the winemaker at[Hallcrest Vineyards](Hallcrest-Vineyards)from 2001 to 2004. He started his own label as a side project, custom crushing at Hallcrest. In 2005 he relocated to Moshin Vineyards in Sonoma County, however he continues to source some of his fruit from the Santa Cruz Mountains.

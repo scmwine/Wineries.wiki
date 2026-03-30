@@ -13,7 +13,7 @@ Odonata
 
 History
 
-After graduating from UCSC with a business degree, Denis Hoey became assistant winemaker at[Santa Cruz Mountain Vineyard](SANTA CRUZ MOUNTAIN VINEYARD).
+After graduating from UCSC with a business degree, Denis Hoey became assistant winemaker at[Santa Cruz Mountain Vineyard](SANTA-CRUZ-MOUNTAIN-VINEYARD).
 Originally called Dragonfly Cellars.
 
 Wines

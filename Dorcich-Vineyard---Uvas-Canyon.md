@@ -2,7 +2,7 @@ Dorcich Vineyard
 
 Santa Clara Valley AVA
 
-Owner:[Stephen Dorcich](Stephen Dorcich)
+Owner:[Stephen Dorcich](Stephen-Dorcich)
 Size: 79 acres property, 44 acres planted
 Varietals: Cabernet Sauvignon, Merlot, Syrah, Zinfandel, Chardonnay
 

@@ -14,6 +14,6 @@ Most of their wines are sourced from other regions and are priced under $20.
 
 Wines
 
-2006[Peter Martin Ray](Peter Martin Ray Vineyard)Chardonnay, Santa Cruz Mountains.
+2006[Peter Martin Ray](Peter-Martin-Ray-Vineyard)Chardonnay, Santa Cruz Mountains.
 2006 "Slippery Slope" Syrah & Grenache Blend, Santa Cruz Mountains
 2007 Pinot Noir Rose, Santa Cruz Mountains

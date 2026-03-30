@@ -14,8 +14,8 @@ History
 
 Grapes from this vineyard are used by
 
-[Sones Cellars](Sones Cellars)
+[Sones Cellars](Sones-Cellars)
 
 Notable older vintages from this vineyard were made by
-[David Bruce](DAVID BRUCE WINERY)
-[Sherrill Cellars](Sherrill Cellars)
+[David Bruce](DAVID-BRUCE-WINERY)
+[Sherrill Cellars](Sherrill-Cellars)

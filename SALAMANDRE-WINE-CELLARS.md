@@ -1,6 +1,6 @@
 Salamandre Wine Cellars
 
-![salamandre.jpg](images/salamandre.jpg)[Wells Shoemaker](Wells Shoemaker)and Dave South[Wells Shoemaker](Wells Shoemaker)[http://www.salamandrewine.com](http://www.salamandrewine.com)[newt@cruzio.com](mailto:newt@cruzio.com)
+![salamandre.jpg](images/salamandre.jpg)[Wells Shoemaker](Wells-Shoemaker)and Dave South[Wells Shoemaker](Wells-Shoemaker)[http://www.salamandrewine.com](http://www.salamandrewine.com)[newt@cruzio.com](mailto:newt@cruzio.com)
 | Owners |
 | --- |
 | Winemaker |

@@ -4,4 +4,4 @@ Valley Vista Vineyard
 Pinot Gris
 
 Fruit from this vineyard is used by
-[Pelican Ranch](Pelican Ranch)
+[Pelican Ranch](Pelican-Ranch)

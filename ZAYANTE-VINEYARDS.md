@@ -8,7 +8,7 @@ Winemaker: Greg Nolten
 
 History
 
-The original Zayante vineyard was planted in 1875, but those vines were uprooted during Prohibition. After years as an apple orchard and a cattle ranch the land was purchased by the Nolten family in 1984 and the present Zayante winery was bonded in 1988. The winery's[18 acre vineyard](Zayante Estate Vineyard)produces estate bottled Chardonnay, Cabernet, Merlot, Syrah and Zinfandel, plus a blend of Grenache, Petite Sirah and Syrah. called Clos Du Z.
+The original Zayante vineyard was planted in 1875, but those vines were uprooted during Prohibition. After years as an apple orchard and a cattle ranch the land was purchased by the Nolten family in 1984 and the present Zayante winery was bonded in 1988. The winery's[18 acre vineyard](Zayante-Estate-Vineyard)produces estate bottled Chardonnay, Cabernet, Merlot, Syrah and Zinfandel, plus a blend of Grenache, Petite Sirah and Syrah. called Clos Du Z.
 
 Wines
 

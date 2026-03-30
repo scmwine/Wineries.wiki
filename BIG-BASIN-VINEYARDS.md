@@ -9,6 +9,6 @@ A small winery specialising in Rhone varietals. They have three vineyards in the
 
 Wines
 
-Rattlesnake Rock Syrah, Santa Cruz Mountains (first vintage 2002) made from[estate fruit](Big Basin Estate Vineyard)
-Mandala Syrah (first vintage 2004) made from mainly[estate fruit](Big Basin Estate Vineyard)with some fruit from the Santa Lucia Highlands.
+Rattlesnake Rock Syrah, Santa Cruz Mountains (first vintage 2002) made from[estate fruit](Big-Basin-Estate-Vineyard)
+Mandala Syrah (first vintage 2004) made from mainly[estate fruit](Big-Basin-Estate-Vineyard)with some fruit from the Santa Lucia Highlands.
 Fairview Ranch Syrah, Santa Lucia Highlands (first vintage 2005, not yet released)

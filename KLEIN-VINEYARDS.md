@@ -1,6 +1,6 @@
 Klein Vineyards
 
-[Eddie Szyjewicz](Eddie Szyjewicz)
+[Eddie Szyjewicz](Eddie-Szyjewicz)
 | Owners | Klein Family |
 | --- | --- |
 | Winemaker |
@@ -13,4 +13,4 @@ Klein Vineyards
 
 History
 
-Klein Vineyards was a commercial label produced by[DeVine Consulting](http://www.microwinery.com)in the late 1980s. The[vineyard](Klein Estate Vineyard)was a small home vineyard in Saratoga. The last known vintage was in 1990. The vineyard was subsequently taken over by[Dettamanti Vineyards](Dettamanti Vineyards).
+Klein Vineyards was a commercial label produced by[DeVine Consulting](http://www.microwinery.com)in the late 1980s. The[vineyard](Klein-Estate-Vineyard)was a small home vineyard in Saratoga. The last known vintage was in 1990. The vineyard was subsequently taken over by[Dettamanti Vineyards](Dettamanti-Vineyards).
