@@ -1,32 +1,27 @@
 # SCM Wine - Santa Cruz Mountains Wineries Wiki
 
-Welcome to the Santa Cruz Mountains Wineries wiki! This is an archive of winery and vineyard information from 2014.
+Welcome back to the Santa Cruz Mountains Wineries wiki! 
+The wiki was active from around 2000-2014 then archived and resurrected in 2026.
 
 ## About
 
 This wiki contains information about:
-- **353 wineries and vineyards** in the Santa Cruz Mountains region
+- Various wineries and vineyards in the Santa Cruz Mountains and Santa Clara Valley region.
 - Winery details (owners, winemakers, contact information)
 - Vineyard information and wine varieties
 - Historical winery data
 
+There's no strict rule, it has info about anyone who makes or made wine either in or using fruit from the Santa Cruz Mountains and Santa Clara Valley AVAs or close by. I've includes San Benito and San Francisco but (so far) excluded Contra Costa and Livermore simply to keep it manageable. I'm particularly interested in the historical wineries which no longer exist. 
+
+By its nature a project like this can never be complete, but I hope that people find it useful in the future.
+
 ## Navigation
 
-- [Wineries](Wineries) - Full list of wineries
+- [Wineries](Wineries) - Full list of wineries (includes all active winegrower licences as of 2026)
 - [Vineyards](Vineyards) - Vineyard directory
-- [Vintages](Vintages) - Vintage information
-- [People](People) - Winemakers and owners
+- [Vintages](Vintages) - Vintage information 
+- [People](People) - Winemakers and owners 
 - [Maps](Maps) - Location maps
-
-## Notable Wineries
-
-Some prominent wineries in the collection include:
-- [RIDGE VINEYARDS](RIDGE-VINEYARDS)
-- [MOUNT EDEN](MOUNT-EDEN)
-- [DAVID BRUCE WINERY](DAVID-BRUCE-WINERY)
-- [BONNY DOON VINEYARD](BONNY-DOON-VINEYARD)
-- [THOMAS FOGARTY WINERY](THOMAS-FOGARTY-WINERY)
-- [TESTAROSSA](TESTAROSSA)
 
 ---
 
