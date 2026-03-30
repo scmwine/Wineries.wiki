@@ -1,13 +1,12 @@
 Mountain View Vintners
 
-[http://www.mountainviewwines.com](http://www.mountainviewwines.com) [sales@mountainviewwines.com](mailto:sales@mountainviewwines.com)
 | Owners | Kevin Shannon |
 | --- | --- |
 | Winemaker | Philip Zorn |
 | Address | Morgan Hill |
 | Phone | (888) 588-9463 |
-| Web Site |
-| Email |
+| Web Site | [http://www.mountainviewwines.com](http://www.mountainviewwines.com) 
+| Email | [sales@mountainviewwines.com](mailto:sales@mountainviewwines.com) 
 | First Vintage | 1978 |
 | Current production |
 | Location |

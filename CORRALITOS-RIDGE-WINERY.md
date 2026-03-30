@@ -1,13 +1,12 @@
 Corralitos Ridge Winery
 
-[info@corralitosridgevineyards.com](mailto:info@corralitosridgevineyards.com) [Map](http://maps.google.com/)
 | Owners | William Kellerman |
 | --- | --- |
 | Winemaker | William Kellerman |
 | Address | 681 Corralitos Ridge Road, Corralitos CA 95076 |
 | Phone | (831) 239-1569; (831) 566-2881 |
 | Web Site | corralitosridgevineyards.com |
-| Email |
+| Email | [info@corralitosridgevineyards.com](mailto:info@corralitosridgevineyards.com) 
 | First Vintage | 2008 |
 | Current production | 250 cases |
 | Location |

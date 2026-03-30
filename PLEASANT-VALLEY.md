@@ -1,13 +1,12 @@
 Pleasant Valley![PVV_Dylan_David.gif](images/PVV_Dylan_David.gif)![PVV_Brittany_Morgan.gif](images/PVV_Brittany_Morgan.gif)
 
-[http://www.pvvines.com](http://www.pvvines.com) [info@pvvines.com](mailto:info@pvvines.com)
 | Owners | Craig and Cathy Handley |
 | --- | --- |
 | Winemaker | Craig Handley |
 | Address | 600 Pleasant Valley Road, Aptos |
 | Phone | (831) 728-2826 |
-| Web Site |
-| Email |
+| Web Site | [http://www.pvvines.com](http://www.pvvines.com) 
+| Email | [info@pvvines.com](mailto:info@pvvines.com) 
 | First Vintage | 1996 |
 | Current production |
 

@@ -1,13 +1,12 @@
 Jones Winery
 
-[http://www.sanbenitowine.com](http://www.sanbenitowine.com) [Wallace_Jones@sanbenitowine.com](mailto:Wallace_Jones@sanbenitowine.com)
 | Owners | Wallace and Elaine Jones |
 | --- | --- |
 | Winemaker | Wallace Jones |
 | Address | 6470 Vineyard Estates Drive, Hollister, CA 95023 |
 | Phone | (831) 636-6747 |
-| Web Site |
-| Email |
+| Web Site | [http://www.sanbenitowine.com](http://www.sanbenitowine.com) 
+| Email | [Wallace_Jones@sanbenitowine.com](mailto:Wallace_Jones@sanbenitowine.com) 
 | First Vintage | 1993, 2001 as Jones |
 | Current production | 200 cases |
 

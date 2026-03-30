@@ -1,14 +1,13 @@
 ![external image coterie.png](http://coteriecellars.com/images/coterie.png)
 Coterie Cellars
 
-[http://www.coteriecellars.com](http://www.coteriecellars.com) [info@coteriecellars.com](mailto:info@coteriecellars.com) [Map](http://is.gd/1df4K)
 | Owners | Kyle Loudon & others |
 | --- | --- |
 | Winemaker | Kyle Loudon |
 | Address | 1805 Little Orchard St, #110 | San Jose, CA 95125 |
 | Phone | (408) 288-5553 |
-| Web Site |
-| Email |
+| Web Site | [http://www.coteriecellars.com](http://www.coteriecellars.com) 
+| Email | [info@coteriecellars.com](mailto:info@coteriecellars.com) 
 | First Vintage | 2007 |
 | Current production |
 | Location |

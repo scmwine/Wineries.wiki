@@ -1,13 +1,12 @@
 Hillcrest Terrace Winery
 
-[http://www.hillcrestterracewinery.com](http://www.hillcrestterracewinery.com) [jmiller@surfnetusa.com](mailto:jmiller@surfnetusa.com)
 | Owners | Joe Miller |
 | --- | --- |
 | Winemaker | Joe Miller |
 | Address | 429B Ingalls Street, Santa Cruz, CA 95060 |
 | Phone | (831) 419-0803 |
-| Web Site |
-| Email |
+| Web Site | [http://www.hillcrestterracewinery.com](http://www.hillcrestterracewinery.com) 
+| Email | [jmiller@surfnetusa.com](mailto:jmiller@surfnetusa.com) 
 | First Vintage | 2007 |
 | Current production |
 | Location |

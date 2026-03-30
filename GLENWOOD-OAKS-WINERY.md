@@ -1,13 +1,12 @@
 Glenwood Oaks
 
-[http://www.glenwoodoakswinery.com](http://www.glenwoodoakswinery.com) [val@glenwoodoakswinery.com](mailto:val@glenwoodoakswinery.com)
 | Owners | Val Rebhahn |
 | --- | --- |
 | Winemaker | Val Rebhahn |
 | Address | 2364 Bean Creek Road, Scotts Valley |
 | Phone | (831) 461-0668 |
-| Web Site |
-| Email |
+| Web Site | [http://www.glenwoodoakswinery.com](http://www.glenwoodoakswinery.com) 
+| Email | [val@glenwoodoakswinery.com](mailto:val@glenwoodoakswinery.com) 
 | First Vintage | 1999 |
 | Current Production | 500 cases (Believed to be Closed) |
 | Location |

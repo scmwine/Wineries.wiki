@@ -1,13 +1,12 @@
 Stroth-Hall Cellars
 
-[http://www.strothhallcellars.com/](http://www.strothhallcellars.com/) [paul@strothhallcellars.com](mailto:paul@strothhallcellars.com)
 | Owners | Paul and Jennifer Stroth, Sequoia Hall and Mindy Pelz-Hall, Stu Slack |
 | --- | --- |
 | Winemakers | Paul Stroth, Stu Slack |
 | Address | 165 Cristich Lane, Campbell, CA 95008 |
 | Phone |
-| Web Site |
-| Email |
+| Web Site | [http://www.strothhallcellars.com/](http://www.strothhallcellars.com/) 
+| Email | [paul@strothhallcellars.com](mailto:paul@strothhallcellars.com) 
 | First Vintage | 2004 |
 | Current production |
 

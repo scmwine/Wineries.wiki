@@ -1,15 +1,14 @@
 Bargetto
 
 ![bargetto.jpg](images/bargetto.jpg)
-[Michael Sones](Michael-Sones), Eleni Papadakis [http://www.bargetto.com](http://www.bargetto.com) [customerservice@bargetto.com](mailto:customerservice@bargetto.com)
 | Owners | Bargetto Family |
 | --- | --- |
 | Winemaker |
 | Previous Winemakers | Paul Wofford |
 | Address | 3535 North Main Street, Soquel CA 95073 |
 | Phone | (831) 475-2258 |
-| Web Site |
-| Email |
+| Web Site | [http://www.bargetto.com](http://www.bargetto.com) 
+| Email | [customerservice@bargetto.com](mailto:customerservice@bargetto.com) 
 | First Vintage | 1933 |
 | Current production |
 

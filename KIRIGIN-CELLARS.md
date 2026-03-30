@@ -1,13 +1,12 @@
 Kirigin Cellars
 
-[Nancy Freire](Nancy-Freire)(Consultant)[map](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.047,-121.6525&ie=UTF8&ll=37.047008,-121.652491&spn=0.015259,0.027916&t=h&z=16&iwloc=addr) [http://www.kirigincellars.com](http://www.kirigincellars.com) [folks@kirigincellars.com](mailto:folks@kirigincellars.com)
 | Owners | Louis Bonesio 1917-1976 | Nikola Kirigin-Chargin 1976-2000 | Dhruv Khanna 2000-Present |
 | --- | --- | --- | --- |
 | Winemaker | Allen Kreutzer 1984-Present |
 | Address | 11550 Watsonville Road, Gilroy, CA 95020 |
 | Phone | (408) 847-8827 |
-| Web Site |
-| Email |
+| Web Site | [http://www.kirigincellars.com](http://www.kirigincellars.com) 
+| Email | [folks@kirigincellars.com](mailto:folks@kirigincellars.com) 
 | First Vintage | see History |
 | Current Production | 2000 cases |
 

@@ -1,13 +1,12 @@
 DeRose Vineyards
 
-[http://www.derosewine.com](http://www.derosewine.com) [info@derosewine.com](mailto:info@derosewine.com) [Map](http://maps.google.com)
 | Owners | DeRose Family |
 | --- | --- |
 | Winemaker | Pat DeRose |
 | Address | 9970 Cienega Road, Hollister 95023 |
 | Phone | (831) 636-9143 |
-| Web Site |
-| Email |
+| Web Site | [http://www.derosewine.com](http://www.derosewine.com) 
+| Email | [info@derosewine.com](mailto:info@derosewine.com) 
 | First Vintage | 1854 |
 | Current production | 5,000 cases |
 | Location |

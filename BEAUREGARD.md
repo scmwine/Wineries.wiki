@@ -1,13 +1,12 @@
 Beauregard
 
-[Ryan Beauregard](Ryan-Beauregard) [Ryan Beauregard](Ryan-Beauregard) [http://www.beauregardvineyards.com](http://www.beauregardvineyards.com/) [ryan@beauregardvineyards.com](mailto:ryan@beauregardvineyards.com)
 | Owners |
 | --- |
 | Winemaker |
 | Address | 55-B Municipal Wharf, Santa Cruz |
 | Phone | (831) 425-7777 |
-| Web Site |
-| Email |
+| Web Site | [http://www.beauregardvineyards.com](http://www.beauregardvineyards.com/) 
+| Email | [ryan@beauregardvineyards.com](mailto:ryan@beauregardvineyards.com) 
 | First Vintage | 1999 |
 | Current Production |
 

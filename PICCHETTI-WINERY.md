@@ -1,13 +1,12 @@
 Picchetti
 
-[http://www.picchetti.com](http://www.picchetti.com) [info@picchetti.com](mailto:info@picchetti.com)
 | Owners | Leslie Pantling |
 | --- | --- |
 | Winemakers | Michael Bruzus | Jeff Ritchie |
 | Address | 13100 Montebello Road, Cupertino |
 | Phone | (408) 741-1310 |
-| Web Site |
-| Email |
+| Web Site | [http://www.picchetti.com](http://www.picchetti.com) 
+| Email | [info@picchetti.com](mailto:info@picchetti.com) 
 | First Vintage | 1998 (see below) |
 | Current production | 9000 cases |
 

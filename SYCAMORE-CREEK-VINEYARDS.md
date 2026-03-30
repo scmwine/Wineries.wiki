@@ -1,13 +1,12 @@
 Sycamore Creek Vineyards
 
-[http://www.sycamorecreekvineyards.com](http://www.sycamorecreekvineyards.com) [info@sycamorecreekvineyards.com](mailto:info@sycamorecreekvineyards.com)
 | Owners | Terry and Mary Kay Parks (1975-1989) | Morita Kazuaki (1989-2005) | Bill and Carolyn Holt (2005-present) |
 | --- | --- | --- | --- |
 | Winemakers | Terry and Mary Kay Parks (1975-1989) | Ted Medeiros (2005-present) |
 | Address | 12775 Uvas Road, Morgan Hill |
 | Phone | (408) 779-4738 |
-| Web Site |
-| Email |
+| Web Site | [http://www.sycamorecreekvineyards.com](http://www.sycamorecreekvineyards.com) 
+| Email | [info@sycamorecreekvineyards.com](mailto:info@sycamorecreekvineyards.com) 
 | First Vintage | 1977 |
 | Current production | 4000 cases |
 

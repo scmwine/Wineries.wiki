@@ -1,14 +1,13 @@
 Travieso
 
-[http://www.traviesowinery.com](http://www.traviesowinery.com) [elrey@traviesowinery.com](mailto:elrey@traviesowinery.com)
 | Owners | Ray Sliter and Mats Hagstrom |
 | --- | --- |
 | Winemaker | Ray Sliter |
 | Address | P.O. BOX 20362 Stanford CA 94309 |
 | 165 Cristich Lane, Unit F, Campbell, CA 95008 |
 | Phone | (650) 248-5641 |
-| Web Site |
-| Email |
+| Web Site | [http://www.traviesowinery.com](http://www.traviesowinery.com) 
+| Email | [elrey@traviesowinery.com](mailto:elrey@traviesowinery.com) 
 | First Vintage |
 | Current Production | 600 cases |
 

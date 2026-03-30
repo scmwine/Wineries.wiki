@@ -1,13 +1,12 @@
 Sones Cellars![Sones.jpg](images/Sones.jpg)
 
-[Michael](Michael-Sones)&[Lois Sones](Lois-Sones) [Michael Sones](Michael-Sones) [http://www.sonescellars.com/](http://www.sonescellars.com/) [sones@cruzio.com](mailto:sones@cruzio.com)
 | Owners |
 | --- |
 | Winemaker |
 | Address | 412 Swift Street, Santa Cruz, CA 95060 |
 | Phone | (831) 420-1552 |
-| Web Site |
-| Email |
+| Web Site | [http://www.sonescellars.com/](http://www.sonescellars.com/) 
+| Email | [sones@cruzio.com](mailto:sones@cruzio.com) 
 | First Vintage | 2003 |
 | Current production | Around 500 cases |
 

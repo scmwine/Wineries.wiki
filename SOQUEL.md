@@ -1,13 +1,12 @@
 Soquel Vineyards
 
-[http://www.soquelvineyards.com/](http://www.soquelvineyards.com/) [peterbargetto@sbcglobal.net](mailto:peterbargetto@sbcglobal.net)
 | Owners | Peter Bargetto, Paul Bargetto, Jon Morgan |
 | --- | --- |
 | Winemakers | Peter Bargetto, Paul Bargetto, Jon Morgan |
 | Address | 8063 Glen Haven Road, Soquel, CA 95073 |
 | Phone | 831.462.9045 |
-| Web Site |
-| Email |
+| Web Site | [http://www.soquelvineyards.com/](http://www.soquelvineyards.com/) 
+| Email | [peterbargetto@sbcglobal.net](mailto:peterbargetto@sbcglobal.net) 
 | First Vintage | 1987 |
 | Current production | 4500 cases |
 

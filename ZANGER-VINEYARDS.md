@@ -1,13 +1,12 @@
 Zanger Vineyards
 
-[http://www.casadefruta.com/wine.aspx](http://www.casadefruta.com/wine.aspx) [info@casadefruta.com](mailto:info@casadefruta.com)
 | Owners | Zanger Family |
 | --- | --- |
 | Winemaker |
 | Address | 10021 Pacheco Pass Highway, Hollister |
 | Phone | 800-543-1702 |
-| Web Site |
-| Email |
+| Web Site | [http://www.casadefruta.com/wine.aspx](http://www.casadefruta.com/wine.aspx) 
+| Email | [info@casadefruta.com](mailto:info@casadefruta.com) 
 | First Vintage |
 | Current production |
 

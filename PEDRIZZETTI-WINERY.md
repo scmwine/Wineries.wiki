@@ -1,6 +1,5 @@
 Pedrizzetti/Morgan Hill Cellars
 
-[http://www.pedrizzetti.com](http://www.pedrizzetti.com) [wines@pedwines.net](mailto:wines@pedwines.net)
 | Owners | ? 1913-1945 |
 | --- | --- |
 | John and Eda Pedrizetti 1945-1949 |
@@ -9,8 +8,8 @@ Pedrizzetti/Morgan Hill Cellars
 | Winemaker | ? |
 | Address | 1645 San Pedro Ave.,Morgan Hill |
 | Phone | (408) 779-7389 |
-| Web Site |
-| Email |
+| Web Site | [http://www.pedrizzetti.com](http://www.pedrizzetti.com) 
+| Email | [wines@pedwines.net](mailto:wines@pedwines.net) 
 | First Vintage | 1913 |
 | Current production | 2,000 cases |
 

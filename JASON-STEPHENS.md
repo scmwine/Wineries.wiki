@@ -1,13 +1,12 @@
 Jason/Stephens![Jason-Stephens.gif](images/Jason-Stephens.gif)
 
-[Jason Goelz](Jason-Goelz),[Stephen Dorcich](Stephen-Dorcich) [Jason Goelz](Jason-Goelz) [http://www.jstephens.com](http://www.jstephens.com) [jason@jstephens.com](mailto:jason@jstephens.com)
 | Owners |
 | --- |
 | Winemakers |
 | Address | 11775 Watsonville Road, Gilroy |
 | Phone | (408) 846-8463 |
-| Web Site |
-| Email |
+| Web Site | [http://www.jstephens.com](http://www.jstephens.com) 
+| Email | [jason@jstephens.com](mailto:jason@jstephens.com) 
 | First Vintage |
 | Current production |
 

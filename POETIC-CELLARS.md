@@ -1,13 +1,12 @@
 Poetic Cellars
 
-[Katy Lovell](Katy-Lovell) [Katy Lovell](Katy-Lovell) [http://www.poeticcellars.com](http://www.poeticcellars.com) [info@poeticcellars.com](mailto:info@poeticcellars.com) [37.048019,-121.962179](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.048019,-121.962179&sll=37.048464,-121.962951&sspn=0.003733,0.006545&ie=UTF8&t=h&z=17&g=37.048019,-121.962179&iwloc=addr)
 | Owners |
 | --- |
 | Winemaker |
 | Address | N 5000 Rodeo Gulch Road, Soquel |
 | Phone | (831) 462-3478 |
-| Web Site |
-| Email |
+| Web Site | [http://www.poeticcellars.com](http://www.poeticcellars.com) 
+| Email | [info@poeticcellars.com](mailto:info@poeticcellars.com) 
 | First Vintage | 2004 |
 | Current Production |
 | Location |

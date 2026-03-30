@@ -1,13 +1,12 @@
 Heart's Fire
 
-[http://www.heartsfirewine.com](http://www.heartsfirewine.com) [dan@heartsfirewine.com](mailto:dan@heartsfirewine.com)
 | Owners | Dan and Julie Scheve, Kristin and Brian Link |
 | --- | --- |
 | Winemaker |
 | Address | 165 Cristich Lane, Campbell, 95008 |
 | Phone |
-| Web Site |
-| Email |
+| Web Site | [http://www.heartsfirewine.com](http://www.heartsfirewine.com) 
+| Email | [dan@heartsfirewine.com](mailto:dan@heartsfirewine.com) 
 | First Vintage | 2006 (commercial) |
 | Current production |
 

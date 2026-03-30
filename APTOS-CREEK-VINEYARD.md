@@ -1,14 +1,13 @@
 Aptos Creek Vineyard
 
 ![AptosCreek.jpg](images/AptosCreek.jpg)
-[John Schumacher](John-Schumacher) [Kenny Likitprakong](Kenny-Likitprakong) [http://www.aptoscreekvineyard.com/](http://www.aptoscreekvineyard.com/) [sales@aptoscreekvineyard.com](mailto:sales@aptoscreekvineyard.com)
 | Owners | Andrea Vollersen and Brian Wilkerson |
 | --- | --- |
 | Winemaker |
 | Address | 520 Nisene Meadows Court, Aptos |
 | Phone | (831) 684-1680 |
-| Web Site |
-| Email |
+| Web Site | [http://www.aptoscreekvineyard.com/](http://www.aptoscreekvineyard.com/) 
+| Email | [sales@aptoscreekvineyard.com](mailto:sales@aptoscreekvineyard.com) 
 | First Vintage | 2001 |
 | Current Production | 150 cases |
 

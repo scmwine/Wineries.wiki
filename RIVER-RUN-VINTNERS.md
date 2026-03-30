@@ -1,14 +1,13 @@
 River Run
 
-[http://www.rrwine.com](http://www.rrwine.com) [loyalview@sbcglobal.net](mailto:loyalview@sbcglobal.net)
 | Owners | JP Pawloski |
 | --- | --- |
 | Winemaker | JP Pawloski |
 | Address | 65 Rogge Lane, Watsonville |
 | Address | 442 Diablo Road #128, Danville |
 | Phone | (925) 736-8390 |
-| Web Site |
-| Email |
+| Web Site | [http://www.rrwine.com](http://www.rrwine.com) 
+| Email | [loyalview@sbcglobal.net](mailto:loyalview@sbcglobal.net) 
 | First Vintage | 1978 |
 | Current production | 1000-3000 cases |
 

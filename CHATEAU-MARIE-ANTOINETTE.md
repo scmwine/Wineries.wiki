@@ -1,13 +1,12 @@
 Chateau Marie Antoinette
 
-[http://cmawines.com](http://cmawines.com) [marie@cmawines.com](mailto:marie@cmawines.com)
 | Owners | Marie and Bill Temple |
 | --- | --- |
 | Winemaker | Marie and Bill Temple |
 | Address | Morgan Hill |
 | Phone | (831) 262-1624 |
-| Web Site |
-| Email |
+| Web Site | [http://cmawines.com](http://cmawines.com) 
+| Email | [marie@cmawines.com](mailto:marie@cmawines.com) 
 | First Vintage |
 | Current production |
 | Location |

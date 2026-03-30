@@ -1,13 +1,12 @@
 Muns Vineyard
 
-[http://munsvineyard.com](http://munsvineyard.com) [info@munsvineyard.com](mailto:info@munsvineyard.com)
 | Owners | Ed Muns, Mary Lindsay |
 | --- | --- |
 | Winemakers | Peter Bargetto, Paul Bargetto, Jon Morgan (2003-04) | Tony Craig (2005-) |
 | Address | PO Box 1877, Los Gatos, CA 95031-1877 |
 | Phone |
-| Web Site |
-| Email |
+| Web Site | [http://munsvineyard.com](http://munsvineyard.com) 
+| Email | [info@munsvineyard.com](mailto:info@munsvineyard.com) 
 | First Vintage | 2003 |
 | Current Production | 200 cases |
 | Location |

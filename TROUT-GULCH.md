@@ -1,13 +1,12 @@
 Trout Gulch Vineyards
 
-[http://www.troutgulchvineyards.com](http://www.troutgulchvineyards.com) [mail@troutgulchvineyards.com](mailto:mail@troutgulchvineyards.com)
 | Owners | Bernie and Gerry Turgeon, and Don Harris |
 | --- | --- |
 | Winemaker | Gerry Turgeon |
 | Address | 414 Avalon Avenue, Santa Cruz, California 95060 |
 | Phone | (831) 471-2705 |
-| Web Site |
-| Email |
+| Web Site | [http://www.troutgulchvineyards.com](http://www.troutgulchvineyards.com) 
+| Email | [mail@troutgulchvineyards.com](mailto:mail@troutgulchvineyards.com) 
 | First Vintage | 1988 |
 | Current production | ~700 cases |
 

@@ -1,13 +1,12 @@
 Roudon-Smith
 
-[http://www.roudonsmith.com/](http://www.roudonsmith.com/) [sales@roudonsmith.com](mailto:sales@roudonsmith.com)
 | Owners | Al and Diane Drewke |
 | --- | --- |
 | Winemaker | Brandon Armitage |
 | Address | 2364 Bean Creek Road, Scotts Valley, CA 95066 |
 | Phone | (831) 438-1244 |
-| Web Site |
-| Email |
+| Web Site | [http://www.roudonsmith.com/](http://www.roudonsmith.com/) 
+| Email | [sales@roudonsmith.com](mailto:sales@roudonsmith.com) 
 | First Vintage | 1972 |
 | Current production | 5,000 cases |
 

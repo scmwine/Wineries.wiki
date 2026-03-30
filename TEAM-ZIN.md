@@ -1,13 +1,12 @@
 Winery
 
-[http://www.teamzin.com](http://www.teamzin.com) [teamzin@earthlink.net](mailto:teamzin@earthlink.net) [Map](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=830-3+JURY+CT.+SAN+JOSE+CA+95112&sll=37.0625,-95.677068&sspn=60.54737,107.138672&ie=UTF8&hq=&hnear=830+Jury+Ct,+San+Jose,+Santa+Clara,+California+95112&ll=37.373772,-121.902151&spn=0.060365,0.104628&z=14)
 | Owners | Bob Peterson |
 | --- | --- |
 | Winemaker | Bob Peterson |
 | Address | Unit 3 830 Jury Court, San Jose |
 | Phone | 408-835-4054 |
-| Web Site |
-| Email |
+| Web Site | [http://www.teamzin.com](http://www.teamzin.com) 
+| Email | [teamzin@earthlink.net](mailto:teamzin@earthlink.net) 
 | First Vintage | 2004 |
 | Current production | <1000 cases |
 | Location |

@@ -1,14 +1,13 @@
 Perrucci Family
 
 ![Perrucci.jpg](images/Perrucci.jpg)
-[http://perruccifamily.com](http://perruccifamily.com) [wines@perruccifamily.com](mailto:wines@perruccifamily.com)
 | Owners | The Perrucci Family |
 | --- | --- |
 | Winemaker | Andy and Greg Perrucci |
 | Address | 15050 Kennedy Road, Los Gatos, California 95032 |
 | Phone | (408) 275-0550 (office) |
-| Web Site |
-| Email |
+| Web Site | [http://perruccifamily.com](http://perruccifamily.com) 
+| Email | [wines@perruccifamily.com](mailto:wines@perruccifamily.com) 
 | First Vintage | 2003 |
 | Current production | 600-800 cases |
 | Location |

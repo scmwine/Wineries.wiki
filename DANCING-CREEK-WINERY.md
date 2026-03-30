@@ -1,14 +1,13 @@
 4![external image img_chardonnay.jpg](http://dancingcreekwinery.com/images/img_chardonnay.jpg)
 Dancing Creek
 
-[http://dancingcreekwinery.com](http://dancingcreekwinery.com) [jboyle@dancingcreekwinery.com](mailto:jboyle@dancingcreekwinery.com)
 | Owners | Jim and Robin Boyle |
 | --- | --- |
 | Winemaker | Jim Boyle |
 | Address | 4363 Branciforte Drive, Santa Cruz 95065 |
 | Phone | (831) 425-3561 |
-| Web Site |
-| Email |
+| Web Site | [http://dancingcreekwinery.com](http://dancingcreekwinery.com) 
+| Email | [jboyle@dancingcreekwinery.com](mailto:jboyle@dancingcreekwinery.com) 
 | First Vintage | 2008 |
 | Current production | 400 cases |
 | Location |

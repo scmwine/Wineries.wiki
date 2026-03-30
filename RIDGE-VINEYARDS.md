@@ -1,14 +1,13 @@
 Ridge
 
-![Ridge.jpg](images/Ridge.jpg) [Paul Draper](Paul-Draper) [Dave Bennion](Dave-Bennion) [http://www.ridgewine.com](http://www.ridgewine.com) [wine@ridgewine.com](mailto:wine@ridgewine.com)
 | Owners | Akihito Otsuka |
 | --- | --- |
 | Winemaker |
 | Previous winemakers |
 | Address | 17100 Monte Bello Road, Cupertino, CA 95014 |
 | Phone | (408) 867-3233 |
-| Web Site |
-| Email |
+| Web Site | [http://www.ridgewine.com](http://www.ridgewine.com) 
+| Email | [wine@ridgewine.com](mailto:wine@ridgewine.com) 
 | First Vintage | 1962 |
 | Current production |
 

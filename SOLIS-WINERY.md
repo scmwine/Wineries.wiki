@@ -1,14 +1,13 @@
 Solis![Solis_Inside.jpg](images/Solis_Inside.jpg)
 
-[Barry Jackson](Barry-Jackson) [37.0131,-121.6422](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.0129,-121.6422&sll=37.013099,-121.642202&sspn=0.00741,0.013089&g=37.0131,-121.6422&ie=UTF8&ll=37.012144,-121.643382&spn=0.003705,0.006545&t=h&z=18&iwloc=addr) [http://www.soliswinery.com](http://www.soliswinery.com) [solis@soliswinery.com](mailto:solis@soliswinery.com)
 | Owners | Vic & Michael Vanni |
 | --- | --- |
 | Winemaker |
 | Address | 3920 Hecker Pass Highway, Gilroy |
 | Phone | (408) 847-6306 |
 | Location |
-| Web Site |
-| Email |
+| Web Site | [http://www.soliswinery.com](http://www.soliswinery.com) 
+| Email | [solis@soliswinery.com](mailto:solis@soliswinery.com) 
 | First Vintage | 1989 |
 | Current production |
 

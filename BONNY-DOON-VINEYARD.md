@@ -1,13 +1,12 @@
 Bonny Doon
 
-[http://www.bonnydoonvineyard.com](http://www.bonnydoonvineyard.com) [tastingroom@bonnydoonvineyard.com](mailto:tastingroom@bonnydoonvineyard.com)
 | Owners | Randall Grahm |
 | --- | --- |
 | Winemaker | Randall Grahm |
 | Address | 328 Ingalls Street, Santa Cruz |
 | Phone | (831) 425-4518 |
-| Web Site |
-| Email |
+| Web Site | [http://www.bonnydoonvineyard.com](http://www.bonnydoonvineyard.com) 
+| Email | [tastingroom@bonnydoonvineyard.com](mailto:tastingroom@bonnydoonvineyard.com) 
 | First Vintage | 1983 |
 | Current production | 35,000 |
 | Location |

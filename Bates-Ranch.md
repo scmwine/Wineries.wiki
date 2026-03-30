@@ -1,14 +1,13 @@
 Bates Ranch
 
 ![BatesRanch.JPG](images/BatesRanch.JPG)
-[Andrew Brenkwitz](Andrew-Brenkwitz) [http://www.batesranch.com](http://www.batesranch.com) [info@batesranch.com](mailto:info@batesranch.com) [Map](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.2139,-122.1467)
 | Owners | Bates Family |
 | --- | --- |
 | Winemakers |
 | Address |
 | Phone |
-| Web Site |
-| Email |
+| Web Site | [http://www.batesranch.com](http://www.batesranch.com) 
+| Email | [info@batesranch.com](mailto:info@batesranch.com) 
 | First Vintage | 1976 |
 | Current production |
 | Location |

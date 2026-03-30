@@ -1,15 +1,14 @@
 Sarah's Vineyard
 
 ![Sarahs_Sign.jpg](images/Sarahs_Sign.jpg)
-[37.016,-121.6445](http://maps.google.com/maps?f=q&hl=en&q=4005+Hecker+Pass+Rd,+Gilroy,+Santa+Clara,+California+95020&sll=37.0625,-95.677068&sspn=59.249168,107.226563&ie=UTF8&cd=1&geocode=FQjINAIdrNu_-A&ll=37.01626,-121.645198&spn=0.001853,0.003272&t=h&z=19) [http://www.sarahsvineyard.com/](http://www.sarahs-vineyard.com/) [sales@sarahsvineyard.com](mailto:sales@sarahsvineyard.com)
 | Owners | Marilyn Clark (1978-2000) | Tim Slater (2001-present) |
 | --- | --- | --- |
 | Winemakers | Marilyn Clark (1978-2000) | Dave Heiber (2001-2005) | Matt Oettinger (2006) | Robert Henson (2007-present) |
 | Address | 4005 Hecker Pass Highway, Gilroy |
 | Phone | (877) 44 PINOT |
 | Location |
-| Web Site |
-| Email |
+| Web Site | [http://www.sarahsvineyard.com/](http://www.sarahs-vineyard.com/) 
+| Email | [sales@sarahsvineyard.com](mailto:sales@sarahsvineyard.com) 
 | First Vintage | 1978 |
 | Current production | 5000 cases (growing) |
 | Tasting | Tasting room open daily 11-5, $5 |

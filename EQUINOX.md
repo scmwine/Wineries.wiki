@@ -1,13 +1,12 @@
 Equinox![equinox.jpg](http://scmwine.wikispaces.com/file/view/equinox.jpg/34488315/equinox.jpg)
 
-[Barry Jackson](http://scmwine.wikispaces.com/Barry+Jackson) [Barry Jackson](http://scmwine.wikispaces.com/Barry+Jackson) [http://www.equinoxwine.com](http://www.equinoxwine.com) [jeffiner@sbcglobal.net](mailto:jeffiner@sbcglobal.net)
 | Owners | Jennifer and |
 | --- | --- |
 | Winemakers |
 | Address | 290 Igo Way, Boulder Creek, CA 95006 |
 | Phone | (831) 338-2646 |
-| Web Site |
-| Email |
+| Web Site | [http://www.equinoxwine.com](http://www.equinoxwine.com) 
+| Email | [jeffiner@sbcglobal.net](mailto:jeffiner@sbcglobal.net) 
 | First Vintage | 1989 |
 | Current production | 500-600 cases |
 

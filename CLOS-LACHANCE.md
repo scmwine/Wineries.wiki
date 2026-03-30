@@ -1,13 +1,12 @@
 Clos LaChance
 
-[Bill and Brenda Murphy](Bill-Murphy) [Bill Murphy](Bill-Murphy) [http://www.closlachance.com](http://www.closlachance.com) [cheryl@clos.com](mailto:cheryl@clos.com)
 | Owners |
 | --- |
 | Winemaker |
 | Address | 1 Hummingbird Lane, San Martin |
 | Phone | (408) 686-1050 |
-| Web Site |
-| Email |
+| Web Site | [http://www.closlachance.com](http://www.closlachance.com) 
+| Email | [cheryl@clos.com](mailto:cheryl@clos.com) 
 | First Vintage | 1992 |
 | Current Production | 60,000-80,000 |
 

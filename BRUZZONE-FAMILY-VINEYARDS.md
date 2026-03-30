@@ -1,14 +1,13 @@
 Bruzzone Family Vineyards
 
 ![Bruzzone.gif](http://scmwine.wikispaces.com/file/view/Bruzzone.gif/31654237/Bruzzone.gif)
-[http://www.bruzzonevineyards.com](http://www.bruzzonevineyards.com) [berna@bruzzonevineyards.com](mailto:berna@bruzzonevineyards.com)
 | Owners | John and Berna Bruzzone |
 | --- | --- |
 | Winemaker | John and Berna Bruzzone, Matt Ostrander, consultant |
 | Address | 433 Sunridge Drive, Scott's Valley, CA |
 | Phone | (831) 438-3120 |
-| Web Site |
-| Email |
+| Web Site | [http://www.bruzzonevineyards.com](http://www.bruzzonevineyards.com) 
+| Email | [berna@bruzzonevineyards.com](mailto:berna@bruzzonevineyards.com) 
 | First Vintage | 2005 |
 | Current production | 700 cases |
 

@@ -1,13 +1,12 @@
 Santa Cruz Mountain Vineyard
 
-[Ken Burnap](Ken-Burnap)(1975-2003)[Jeff Emery](Jeff-Emery) [Jeff Emery](Jeff-Emery) [http://www.santacruzmountainvineyard.com](http://www.santacruzmountainvineyard.com) [info@santacruzmountainvineyard.com](mailto:info@santacruzmountainvineyard.com)
 | Owners |
 | --- |
 | Winemaker |
 | Address | 334-A Ingalls, Santa Cruz, CA 95060 |
 | Phone | (831) 335-4242 |
-| Web Site |
-| Email |
+| Web Site | [http://www.santacruzmountainvineyard.com](http://www.santacruzmountainvineyard.com) 
+| Email | [info@santacruzmountainvineyard.com](mailto:info@santacruzmountainvineyard.com) 
 | First Vintage | 1975 |
 | Current production |
 

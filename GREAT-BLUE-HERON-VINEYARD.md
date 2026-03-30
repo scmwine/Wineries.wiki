@@ -1,14 +1,13 @@
 Great Blue Heron
 
 ![GBH.JPG](images/GBH.JPG)
-[http://gbhvineyard.com](http://gbhvineyard.com) [info@gbhvineyard.com](mailto:info@gbhvineyard.com) [Map](http://maps.google.com/maps?q=100+Phillip+Road,+Woodside,+CA+94062&ie=UTF8&oe=utf-8&client=firefox-a&ll=37.403979,-122.252405&spn=0.001736,0.004131&t=h&z=19)
 | Owners | Paul and Robin Smith |
 | --- | --- |
 | Winemaker | Paul Smith |
 | Address | 100 Phillip Road, Woodside, CA 94062 |
 | Phone |
-| Web Site |
-| Email |
+| Web Site | [http://gbhvineyard.com](http://gbhvineyard.com) 
+| Email | [info@gbhvineyard.com](mailto:info@gbhvineyard.com) 
 | First Vintage | 2005 |
 | Current Production | 100 cases |
 | Location |

@@ -1,13 +1,12 @@
 Milagro Vineyards
 
-[http://www.milagrovina.com/](http://www.milagrovina.com/) [winesales@milagrovina.com](mailto:winesales@milagrovina.com) [Map](http://goo.gl/maps/2U5cV)
 | Owners | Rudolph Family |
 | --- | --- |
 | Winemaker | Rudolph Family |
 | Address | 13435 Chaparral Road, Morgan Hill, CA 95037 |
 | Phone | (408) 778-8512 (between 8am-5pm PST) |
-| Web Site |
-| Email |
+| Web Site | [http://www.milagrovina.com/](http://www.milagrovina.com/) 
+| Email | [winesales@milagrovina.com](mailto:winesales@milagrovina.com) 
 | First Vintage | 2008 |
 | Current production |
 | Location |

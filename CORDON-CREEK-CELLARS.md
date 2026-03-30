@@ -1,14 +1,13 @@
 Cordon Creek
 
-[http://www.cordoncreek.com](http://www.cordoncreek.com) [rbiringer@cordoncreek.com](mailto:rbiringer@cordoncreek.com) [mattb@cordoncreek.com](mailto:mattb@cordoncreek.com)
 | Owners | Matt Buchanan and Roger Biringer |
 | --- | --- |
 | Winemaker | Matt Buchanan and Roger Biringer |
 | Address |
 | Phone | 408 292-6252 |
 | (866) 463-7157 |
-| Web Site |
-| Email |
+| Web Site | [http://www.cordoncreek.com](http://www.cordoncreek.com) 
+| Email | [rbiringer@cordoncreek.com](mailto:rbiringer@cordoncreek.com) 
 | First Vintage | 1997 |
 | Current production |
 

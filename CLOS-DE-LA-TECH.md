@@ -1,13 +1,12 @@
 Clos de la Tech
 
-[http://www.closdelatech.com](http://www.closdelatech.com) [vm@cypress.com](mailto:vm@cypress.com) [Domaine de Docteur Rodgers Vineyard](http://maps.google.com/maps?ll=37.458689,-122.278218&t=h&z=19)on Eastview Way [Domaine Lois Louise Vineyard](http://maps.google.com/maps?ll=37.33412,-122.24711&t=h&z=18)on Langley Hill Road
 | Owners | Dr. TJ Rodgers and Valeta Massey |
 | --- | --- |
 | Winemaker | Dr. TJ Rodgers |
 | Address | 535 Eastview Way, Woodside, 94062 |
 | Phone | (408) 943-2900 |
-| Web Site |
-| Email |
+| Web Site | [http://www.closdelatech.com](http://www.closdelatech.com) 
+| Email | [vm@cypress.com](mailto:vm@cypress.com) 
 | First Vintage | 1999 |
 | Current production | 150 cases |
 | Location |

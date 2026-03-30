@@ -1,13 +1,12 @@
 Winery
 
-[http://walterswine.com/](http://walterswine.com/) [info@walterswine.com](mailto:info@walterswine.com) [Map](http://maps.google.com)
 | Owners |
 | --- |
 | Winemaker |
 | Address |
 | Phone | 831.338.7645 |
-| Web Site |
-| Email |
+| Web Site | [http://walterswine.com/](http://walterswine.com/) 
+| Email | [info@walterswine.com](mailto:info@walterswine.com) 
 | First Vintage |
 | Current production |
 | Location |

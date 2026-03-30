@@ -1,13 +1,12 @@
 Redwood Ridge
 
-[http://www.redwoodridgeestate.com/](http://www.redwoodridgeestate.com/) [info@redwoodridgeestate.com](mailto:info@redwoodridgeestate.com) [Map](http://maps.google.com)
 | Owners |
 | --- |
 | Winemaker |
 | Address |
 | Phone |
-| Web Site |
-| Email |
+| Web Site | [http://www.redwoodridgeestate.com/](http://www.redwoodridgeestate.com/) 
+| Email | [info@redwoodridgeestate.com](mailto:info@redwoodridgeestate.com) 
 | First Vintage |
 | Current production |
 | Location |

@@ -1,13 +1,12 @@
 Olive Hill Lane Press
 
-[http://www.olivehilllanepress.com/wine/](http://www.olivehilllanepress.com/wine/) [cliffjernigan@comcast.net](mailto:cliffjernigan@comcast.net)
 | Owners | Cliff Jernigan |
 | --- | --- |
 | Winemaker | Cliff Jernigan |
 | Address | 2995 Woodside Road, Suite 400 | Woodside, CA 94062 |
 | Phone | (866) 473-1761 |
-| Web Site |
-| Email |
+| Web Site | [http://www.olivehilllanepress.com/wine/](http://www.olivehilllanepress.com/wine/) 
+| Email | [cliffjernigan@comcast.net](mailto:cliffjernigan@comcast.net) 
 | First Vintage | 2004 (commercially) |
 | Current Production | Less than 100 cases |
 

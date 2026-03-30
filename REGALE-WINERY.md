@@ -1,13 +1,12 @@
 Winery
 
-[http://www.regalewine.com/](http://www.regalewine.com/) [inquire@RegaleWine.com](mailto:inquire@RegaleWine.com) [Map](http://maps.google.com)
 | Owners | Larry Schaadt |
 | --- | --- |
 | Winemaker | Larry Schaadt |
 | Address | 24040 Summit Road Los Gatos, CA 95033 |
 | Phone | (408) 353-2500 |
-| Web Site |
-| Email |
+| Web Site | [http://www.regalewine.com/](http://www.regalewine.com/) 
+| Email | [inquire@RegaleWine.com](mailto:inquire@RegaleWine.com) 
 | First Vintage | 2005 |
 | Current production |
 | Location |

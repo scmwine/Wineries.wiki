@@ -1,13 +1,12 @@
 Winery
 
-[http://www.harringtonwine.com/](http://www.harringtonwine.com/) [bh@harringtonwine.com](mailto:bh@harringtonwine.com) [Map](http://maps.google.com)
 | Owners | Bryan Harrington |
 | --- | --- |
 | Winemaker | Bryan Harrington |
 | Address | San Francisco |
 | Phone | 415 824 1824 |
-| Web Site |
-| Email |
+| Web Site | [http://www.harringtonwine.com/](http://www.harringtonwine.com/) 
+| Email | [bh@harringtonwine.com](mailto:bh@harringtonwine.com) 
 | First Vintage | 2002 |
 | Current production |
 | Location |

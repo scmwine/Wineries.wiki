@@ -1,13 +1,12 @@
 Thomas Kruse Winery
 
-[http://thomaskrusewinery.com](http://thomaskrusewinery.com) [Krusewine@aol.com](mailto:Krusewine@aol.com)
 | Owners | Thomas and Karen Kruse |
 | --- | --- |
 | Winemaker | Thomas Kruse |
 | Address | 3200 Dryden Avenue, Gilroy, CA 95020 |
 | Phone | (408) 842-7016 |
-| Web Site |
-| Email |
+| Web Site | [http://thomaskrusewinery.com](http://thomaskrusewinery.com) 
+| Email | [Krusewine@aol.com](mailto:Krusewine@aol.com) 
 | First Vintage | 1971 |
 | Current production | 2500 cases |
 

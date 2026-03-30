@@ -1,14 +1,13 @@
 ![Woodside_Zin_2002.jpg](images/Woodside_Zin_2002.jpg)
 Woodside Vineyards
 
-[Bob Mullen](Bob-Mullen)(1960-)[Brian Caselden](Brian-Caselden)(-)Buff Giurlani and Dick Burns (2009-)[Bob Mullen](Bob-Mullen),[Brian Caselden](Brian-Caselden) [http://www.woodsidevineyards.com/](http://www.woodsidevineyards.com/) [info@woodsidevineyards.com](mailto:info@woodsidevineyards.com)
 | Owners |
 | --- |
 | Winemaker |
 | Address | 205 Constitution Drive, Menlo Park, CA 94025 |
 | Phone | (650) 851-314 |
-| Web Site |
-| Email |
+| Web Site | [http://www.woodsidevineyards.com/](http://www.woodsidevineyards.com/) 
+| Email | [info@woodsidevineyards.com](mailto:info@woodsidevineyards.com) 
 | First Vintage | 1960. Bonded in 1963 |
 | Current production | 2000 Cases |
 

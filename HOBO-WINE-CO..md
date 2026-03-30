@@ -1,13 +1,12 @@
 Hobo Wine Company
 
-[http://www.hobowines.com/](http://www.hobowines.com/) [kenny@hobowines.com](mailto:kenny@hobowines.com)
 | Owners | Kenny Likitprakong |
 | --- | --- |
 | Winemaker | Kenny Likitprakong |
 | Address | 10295 Westside Road, Healdsburg, CA 95448 |
 | Phone | (707) 887-0833 |
-| Web Site |
-| Email |
+| Web Site | [http://www.hobowines.com/](http://www.hobowines.com/) 
+| Email | [kenny@hobowines.com](mailto:kenny@hobowines.com) 
 | First Vintage | 2001 |
 | Current production |
 

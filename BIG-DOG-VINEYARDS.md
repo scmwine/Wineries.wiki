@@ -1,14 +1,13 @@
 Big Dog Vineyards
 
 ![BigDogCab.jpg](images/BigDogCab.jpg)
-[http://www.bigdogvineyards.com](http://www.bigdogvineyards.com) [winemaker@bigdogvineyards.com](mailto:winemaker@bigdogvineyards.com)
 | Owners | Mark & Sandy Capalongan |
 | --- | --- |
 | Winemaker | Mark Capalongan |
 | Address | 4545 Felter Road, Milpitas, CA 95035 |
 | Phone | (408) 935-9194 |
-| Web Site |
-| Email |
+| Web Site | [http://www.bigdogvineyards.com](http://www.bigdogvineyards.com) 
+| Email | [winemaker@bigdogvineyards.com](mailto:winemaker@bigdogvineyards.com) 
 | Bonded | 2005 |
 | First Vintage | 2002 |
 | Current production | <1000 cases |

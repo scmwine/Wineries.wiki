@@ -1,14 +1,13 @@
 Satori Cellars
 
 ![Satori.jpg](images/Satori.jpg)
-[http://satoricellars.com/](http://satoricellars.com/) [tom@satoricellars.com](mailto:tom@satoricellars.com)
 | Owners | Tom & Sandy Moller |
 | --- | --- |
 | Winemaker | Tomah |
 | Address | 2100 Buena Vista Ave, Gilroy, CA 95020 |
 | Phone | (408) 848-5823 |
-| Web Site |
-| Email |
+| Web Site | [http://satoricellars.com/](http://satoricellars.com/) 
+| Email | [tom@satoricellars.com](mailto:tom@satoricellars.com) 
 | First Vintage | 2006 |
 | Current Production |
 | Location |

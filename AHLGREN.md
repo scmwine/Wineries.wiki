@@ -1,14 +1,13 @@
 Ahlgren
 
 ![Ahlgren2.jpg](images/Ahlgren2.jpg)![Ahlgren1.jpg](images/Ahlgren1.jpg)
-[Dexter and Valerie Ahlgren](Dexter-and-Valerie-Ahlgren) [Dexter Ahlgren](Dexter-and-Valerie-Ahlgren) [http://www.ahlgrenvineyard.com](http://www.ahlgrenvineyard.com/index) [ahlgren@ahlgrenvineyard.com](mailto:ahlgren@ahlgrenvineyard.com) [Map](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.2139,-122.1467)
 | Owners |
 | --- |
 | Winemaker |
 | Address | 20320 Highway 9, Boulder Creek, CA 95006 |
 | Phone | (831) 338-6071 |
-| Web Site |
-| Email |
+| Web Site | [http://www.ahlgrenvineyard.com](http://www.ahlgrenvineyard.com/index) 
+| Email | [ahlgren@ahlgrenvineyard.com](mailto:ahlgren@ahlgrenvineyard.com) 
 | First Vintage | 1976 |
 | Current production | 3,000 cases |
 | Location |

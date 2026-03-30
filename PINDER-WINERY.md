@@ -1,13 +1,12 @@
 Pinder
 
-[http://www.pinderwinery.com](http://www.pinderwinery.com) [info@pinderwinery.com](mailto:info@pinderwinery.com)
 | Owners | John and Marie Pinder |
 | --- | --- |
 | Winemaker | John Pinder |
 | Address | 165 Cristich Lane, Campbell |
 | Phone | (877) 684-2601 |
-| Web Site |
-| Email |
+| Web Site | [http://www.pinderwinery.com](http://www.pinderwinery.com) 
+| Email | [info@pinderwinery.com](mailto:info@pinderwinery.com) 
 | First Vintage | Bonded in 2001 |
 | Current production |
 
