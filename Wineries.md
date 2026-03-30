@@ -58,7 +58,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 - [ARATA](ARATA)
 - [ARMITAGE WINERY](ARMITAGE-WINERY) ✅
 - [ARMITAGE WINES](ARMITAGE-WINES) ✅
-- [ARNOT ROBERTS](ARNOT-ROBERTS)
+- [ARNOT ROBERTS](ARNOT-ROBERTS) ✅
 - [ASHLY VINEYARD](ASHLY-VINEYARD)
 - [ASIAGO VINEYARDS](ASIAGO-VINEYARDS)
 - [ASV WINES](ASV-WINES) ✅
@@ -184,7 +184,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 - [Forty Stump](Forty-Stump)
 - [FOUR GATES](FOUR-GATES) ✅
 - [FRANK LIN VINTNERS](FRANK-LIN-VINTNERS)
-- [FRICK WINERY](FRICK-WINERY)
+- [FRICK WINERY](FRICK-WINERY) ✅
 
 ### G
 
@@ -285,7 +285,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 - [MARTELLA WINES](MARTELLA-WINES)
 - [MARTIN ALFARO WINES](MARTIN-ALFARO-WINES)
 - [MARTIN RANCH WINERY](MARTIN-RANCH-WINERY) ✅
-- [MARTIN RAY](MARTIN-RAY)
+- [MARTIN RAY](MARTIN-RAY) ✅
 - [MASTER THE WORLD](MASTER-THE-WORLD) ✅
 - [MCHENRY](MCHENRY) ✅
 - [MESA](MESA)
