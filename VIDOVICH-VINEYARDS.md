@@ -22,7 +22,9 @@ The original plan was to concentrate mainly on wholesale sales rather than retai
 ## Wines
 
 2001 Monte Bello Road Cabernet Sauvignon.The 2001 is leaner, with more acidity and less fruit than the plush 2002. No trace of heat, despite the 14.5% ABV. More of a food wine; it would be fun to slip this into a blind Bordeaux tasting.
+
 2002 Monte Bello Road Cabernet Sauvignon. This is a delicious fruity, chocolatey wine that is very drinkable now and is excellent value.
+
 The winery also makes a small quantity of Zinfandel, though this is not available for purchase.
 
 References
