@@ -209,6 +209,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 - [GRATTA MARKET & WINERY](GRATTA-MARKET-&-WINERY) ✅
 - [GREAT BLUE HERON VINEYARD](GREAT-BLUE-HERON-VINEYARD)
 - [GREEN EARTH ZAYANTE](GREEN-EARTH-ZAYANTE) ✅
+- [Griffin Hill Vineyards](Griffin-Hill-Vineyards)
 - [GROVE THE](GROVE-THE) ✅
 - [GUGLIELMO WINERY](GUGLIELMO-WINERY)
 
