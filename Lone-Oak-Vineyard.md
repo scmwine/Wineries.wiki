@@ -1,0 +1,1 @@
+One of[Cooper Garrod's](COOPER-GARROD VINEYARDS)estate Cabernet Sauvignon vineyards.
