@@ -2,7 +2,7 @@
 
 Santa Cruz Mountains AVA
 
-Owner:[Chaine d'Or](CHAINE-D%27OR-VINEYARDS)
+Owner:[Chaine d'Or](CHAINE-D'OR-VINEYARDS)
 Manager:[Paul Romero](Paul-Romero)
 Size: under 2 Acres
 Age of vines: Approx 20 years
@@ -14,5 +14,5 @@ Chaine d'Or vineyard is a small vineyard just off Summit Road near Woodside. The
 Owners Jerry and Anne Anderson decided to retire in 2007 and have handed over vineyard management and winemaking duties to [Paul Romero](Paul-Romero)of [Stefania Wine](Stefania-Wine).
 
 Grapes from this vineyard are used by
-[Chaine d'Or](CHAINE-D%27OR-VINEYARDS)
+[Chaine d'Or](CHAINE-D'OR-VINEYARDS)
 [Stefania Wine](Stefania-Wine)

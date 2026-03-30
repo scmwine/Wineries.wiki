@@ -10,7 +10,7 @@ A note on scoring
 
 Personally I'm not that keen on the 100 point tables, especially given that anything below 80 isn't worth drinking. I've rated the vintages as Excellent, Very good, Good, and Avoid. Caution indicates that while there are good wines there are also some not so good ones, so shop wisely and taste first.
 
-This guide is divided up into two sections:[Bordeaux Grapes](Vintages.html#Bordeaux)and [Burgundy Grapes](Vintages.html#Burgundy)There are many other varieties in the area but these aren't widely planted.
+This guide is divided up into two sections:[Bordeaux Grapes](Vintages#Bordeaux)and [Burgundy Grapes](Vintages#Burgundy)There are many other varieties in the area but these aren't widely planted.
 
 Acreage by County
 

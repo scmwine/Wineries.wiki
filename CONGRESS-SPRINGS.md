@@ -15,7 +15,7 @@ The winery quickly established a reputation for quality, earning a "Spectator Se
 
 But it was Chardonnay that the winery was best known for. Fruit sourced from the little known San Ysidro District was made into wines that regularly scored 90+ points in WIne Spectator.
 
-In 1989 the winery attempted to launch a second label, Chaine d'Or (no connection to the [Chaine d'Or winery in Woodside](CHAINE-D%27OR-VINEYARDS)), which was to be a range of sparkling wines. The only known release was a 1986 blanc de blancs, which was a cuvee of 75% Santa Clara Valley (San Ysidro) Chardonnay and 25% Santa Cruz Mountains Pinot Blanc.
+In 1989 the winery attempted to launch a second label, Chaine d'Or (no connection to the [Chaine d'Or winery in Woodside](CHAINE-D'OR-VINEYARDS)), which was to be a range of sparkling wines. The only known release was a 1986 blanc de blancs, which was a cuvee of 75% Santa Clara Valley (San Ysidro) Chardonnay and 25% Santa Cruz Mountains Pinot Blanc.
 
 The Gehrs left Congress Springs in 1990. They founded a new company,[Daniel Gehrs Wines](http://www.dgwines.com/)and after a spell with [Elliston](Elliston)moved south to Santa Barbara County.
 

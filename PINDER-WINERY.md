@@ -14,7 +14,7 @@
 
 Engineer John and teacher Marie Pinder began making wine at home in the late 1990s. Eventually the hobby reached the point where they decided to open a commercial winery in downtown Campbell. They began with Zinfandel and have since expanded to a wide range of wines with fruit sourced from all over the state.
 
-Pinder's facility also hosts [Stroth-Hall Cellars](Stroth-Hall-Cellars),[Travieso](Travieso)and [Heart's Fire Winery](Heart%27s-Fire-Winery)under the banner of [Campbell Winemakers Studio](http://campbellwine.com).
+Pinder's facility also hosts [Stroth-Hall Cellars](Stroth-Hall-Cellars),[Travieso](Travieso)and [Heart's Fire Winery](Heart's-Fire-Winery)under the banner of [Campbell Winemakers Studio](http://campbellwine.com).
 
 ## Wines
 

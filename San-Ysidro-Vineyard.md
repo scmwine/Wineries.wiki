@@ -1,6 +1,6 @@
 # San Ysidro Vineyard
 
-[San Ysidro District AVA](Home.html#San-Ysidro-AVA)
+[San Ysidro District AVA](Home#San-Ysidro-AVA)
 
 Owners: San Ysidro Corporation
 Manager:

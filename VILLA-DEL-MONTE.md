@@ -1,6 +1,6 @@
 # Villa Del Monte
 
-![Villa Del Monte.gif](images/Villa%20Del%20Monte.gif)
+![Villa Del Monte.gif](images/Villa-Del-Monte.gif)
 | Owners | John Overstreet and Neil Perrelli |
 | --- | --- |
 | Winemaker | John Overstreet and Neil Perrelli |

@@ -15,7 +15,7 @@ This picturesque vineyard, also known as the Bates Ranch, constitutes literally 
 Grapes from this vineyard are used by
 [Bates Ranch](Bates-Ranch)
 [Ahlgren](AHLGREN-VINEYARD)
-[Byington](BYINGTON-WINERY-%26-VINEYARD)
+[Byington](BYINGTON-WINERY-&-VINEYARD)
 [Fernwood Cellars](Fernwood-Cellars)
 
 Notable older vintages from this vineyard were made by

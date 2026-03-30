@@ -15,4 +15,4 @@ Varietals:Pinot Noir, Chardonnay, Roussanne, Cabernet Sauvignon, Merlot, Zinfand
 
 Grapes from this vineyard are used by
 
-[Sarah's Vineyard](Sarah%27s-Vineyard). The 2005 Besson Vineyard Syrah won Best In Class at the 2009 San Francisco Chronicle Wine Competition
+[Sarah's Vineyard](Sarah's-Vineyard). The 2005 Besson Vineyard Syrah won Best In Class at the 2009 San Francisco Chronicle Wine Competition

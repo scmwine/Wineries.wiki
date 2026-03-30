@@ -17,7 +17,7 @@ Roudon-Smith Winery was founded in 1972 by two ex-Amdahl engineers and their wiv
 The original owners retired in 2003 and the winery was purchased by Annette and David Hunt, who were joined in 2006 by Al and Diane Drewke.
 In 2011 the Hunts left the partnership to found [Skov](Skov), which has since closed.
 
-The estate [Annamaria's Vineyard](Annamaria%27s-Vineyard)was sold separately to a long time employee, Cesar Ramirez.
+The estate [Annamaria's Vineyard](Annamaria's-Vineyard)was sold separately to a long time employee, Cesar Ramirez.
 
 Their tasting room is open on Saturdays from Noon to 4:30
 

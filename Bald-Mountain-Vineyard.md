@@ -17,5 +17,5 @@ The history of the Mt. Eden clone goes back farther than this though; this bud w
 
 Grapes from this vineyard are used by:
 [Beauregard](BEAUREGARD-VINEYARDS)
-[Byington](BYINGTON-WINERY-%26-VINEYARD)
+[Byington](BYINGTON-WINERY-&-VINEYARD)
 [Thunder Mountain](THUNDER-MOUNTAIN-WINERY)
