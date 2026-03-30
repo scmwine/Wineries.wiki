@@ -8,9 +8,10 @@
 | Phone | |
 | Web Site | |
 | Email | |
-| First Vintage | 05/0 |
+| First Vintage | |
 | Current Production | |
 | CA ABC License | 540556 (Active) |
+| First Issued | 05/08/2014 |
 
 ## History
 

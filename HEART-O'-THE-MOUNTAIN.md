@@ -11,6 +11,7 @@
 | First Vintage | 2005 |
 | Current Production | |
 | CA ABC License | 423091 (Active) |
+| First Issued | 07/06/2005 |
 | Maps | [Map location of the estate](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.086,-121.985&ie=UTF8&t=h&ll=37.085999,-121.984999&spn=0.002978,0.005665&z=18) |
 
 ## History

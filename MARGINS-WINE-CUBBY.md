@@ -8,9 +8,10 @@
 | Phone | |
 | Web Site | |
 | Email | |
-| First Vintage | 11/0 |
+| First Vintage | |
 | Current Production | |
 | CA ABC License | 640993 (Active) |
+| First Issued | 11/01/2023 |
 
 ## History
 
