@@ -1,23 +1,22 @@
-Satori Cellars
+# Satori Cellars
 
 ![Satori.jpg](images/Satori.jpg)
-[http://satoricellars.com/](http://satoricellars.com/)[tom@satoricellars.com](mailto:tom@satoricellars.com)
 | Owners | Tom & Sandy Moller |
 | --- | --- |
 | Winemaker | Tomah |
 | Address | 2100 Buena Vista Ave, Gilroy, CA 95020 |
 | Phone | (408) 848-5823 |
-| Web Site |
-| Email |
+| Web Site | [http://satoricellars.com/](http://satoricellars.com/) 
+| Email | [tom@satoricellars.com](mailto:tom@satoricellars.com) 
 | First Vintage | 2006 |
 | Current Production |
 | Location |
 
-History
+## History
 
-Satori is apparently a Zen Buddhist term meaning “a taste of enlightenment”. It's also a contraction of the first names of owners Sandy, Tom and Riley Moller. Their 15 acre vineyard is planted with Cabernet Sauvignon, Merlot, Zinfandel and Petite Sirah; they also purchase fruit from the nearby[Fratelli](Fratelli)and[Dorcich](Dorcich Vineyard - Uvas Canyon)vineyards, as well as Chardonnay from Monterey and a Cabernet Sauvignon grown and produced in Washington's Walla Walla Valley.
+Satori is apparently a Zen Buddhist term meaning “a taste of enlightenment”. It's also a contraction of the first names of owners Sandy, Tom and Riley Moller. Their 15 acre vineyard is planted with Cabernet Sauvignon, Merlot, Zinfandel and Petite Sirah; they also purchase fruit from the nearby [Fratelli](Fratelli)and [Dorcich](Dorcich-Vineyard---Uvas-Canyon)vineyards, as well as Chardonnay from Monterey and a Cabernet Sauvignon grown and produced in Washington's Walla Walla Valley.
 
-Wines
+## Wines
 
 2007 Chardonnay of the Pink Ray, Monterey County $18
 2006 Estate Cabernet Sauvignon of the Blue Hand, Santa Clara Valley $32

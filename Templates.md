@@ -1,20 +1,21 @@
-Winery
+# Winery
 
-| Owners |
-| --- |
-| Winemaker |
-| Address |
-| Phone |
-| Web Site |
-| Email |
-| First Vintage |
-| Current production |
+| Field | Details |
+| --- | --- |
+| Owners | |
+| Winemaker | |
+| Address | |
+| Phone | |
+| Web Site | |
+| Email | |
+| First Vintage | |
+| Current production | |
 
-History
+## History
 
-Wines
+## Wines
 
-Vineyard
+## Vineyard
 
 Santa Cruz Mountains AVA
 
@@ -25,8 +26,8 @@ Size:
 Varieties:
 First Planted:
 Age of vines:
-Location
+## Location
 
-History
+## History
 
 Grapes from this vineyard are used by

@@ -1,6 +1,6 @@
-Cronin
+# Cronin
 
-[Duane Cronin](Duane Cronin)
+[Duane Cronin](Duane-Cronin)
 | Owners | Duane and Nancy Cronin |
 | --- | --- |
 | Winemaker |
@@ -11,17 +11,17 @@ Cronin
 | First Vintage | 1980 |
 | Last Vintage | 2000 |
 
-History
+## History
 
-[Duane Cronin](Duane Cronin)began making wine at his Woodside home in 1976. He planted a 1/3 acre vineyard in his garden and began sourcing grapes from around the area - Napa, Sonoma and Monterey as well as the Santa Cruz Mountains. He made highly regarded Chardonnay, Pinot Noir and Cabernet Sauvignon as well as some other blends. The vineyard was farmed organically, as were many of their fruit sources, though the Cronins never bothered to get official organic certification, considering the cost and paperwork involved to be excessive.
+[Duane Cronin](Duane-Cronin)began making wine at his Woodside home in 1976. He planted a 1/3 acre vineyard in his garden and began sourcing grapes from around the area - Napa, Sonoma and Monterey as well as the Santa Cruz Mountains. He made highly regarded Chardonnay, Pinot Noir and Cabernet Sauvignon as well as some other blends. The vineyard was farmed organically, as were many of their fruit sources, though the Cronins never bothered to get official organic certification, considering the cost and paperwork involved to be excessive.
 
-Cronin's white wines were barrel fermented and aged on the lees for about eight months, with occasional stirring. The reds were made in traditional open top fermenters, with hand punch-down, then aged in a combination of French and American oak. Annual production was around 2000 cases; in addition he was one of the winemakers for[Orchard Hills](Orchard Hills).
+Cronin's white wines were barrel fermented and aged on the lees for about eight months, with occasional stirring. The reds were made in traditional open top fermenters, with hand punch-down, then aged in a combination of French and American oak. Annual production was around 2000 cases; in addition he was one of the winemakers for [Orchard Hills](Orchard-Hills).
 
 Duane retired from winemaking after the 2000 vintage due to ill health, though he still poured at passport weekend events. He refused to have a web site or email address, claiming he had enough of that at work.
 
 [Obituary at almanacnews.com](http://www.almanacnews.com/story.php?story_id=3860)
 
-Wines
+## Wines
 
 Chardonnay
 
@@ -29,7 +29,7 @@ Cronin came to prominence in the early 1980s when the Conoisseurs Guide (then th
 
 Pinot Noir
 
-As with the Chardonnay, Cronin sourced fruit from around the area, notably Ventana Vineyard (Monterey County) and the[Peter Martin Ray vineyard](Peter Martin Ray vineyard), as well as the San Ysidro District.
+As with the Chardonnay, Cronin sourced fruit from around the area, notably Ventana Vineyard (Monterey County) and the [Peter Martin Ray vineyard](Peter-Martin-Ray-vineyard), as well as the San Ysidro District.
 
 Cabernet Sauvignon
 

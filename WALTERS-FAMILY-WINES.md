@@ -1,20 +1,20 @@
-Winery
+# Winery
 
-[http://walterswine.com/](http://walterswine.com/)[info@walterswine.com](mailto:info@walterswine.com)[Map](http://maps.google.com)
-| Owners |
-| --- |
-| Winemaker |
-| Address |
+| Field | Details |
+| --- | --- |
+| Owners | |
+| Winemaker | |
+| Address | |
 | Phone | 831.338.7645 |
-| Web Site |
-| Email |
-| First Vintage |
-| Current production |
-| Location |
+| Web Site | [http://walterswine.com/](http://walterswine.com/) 
+| Email | [info@walterswine.com](mailto:info@walterswine.com) 
+| First Vintage | |
+| Current production | |
+| Location | |
 
-History
+## History
 
-Wines
+## Wines
 
 '05 Chardonnay, Santa Cruz Mountains
 '05 Pinot Noir, Veranda Vineyard, Santa Cruz Mountains

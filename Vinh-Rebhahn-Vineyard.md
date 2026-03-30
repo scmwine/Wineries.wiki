@@ -1,4 +1,4 @@
-Vinh-Rebhahn Vineyard
+# Vinh-Rebhahn Vineyard
 
 Santa Cruz Mountains AVA
 
@@ -10,4 +10,4 @@ Santa Cruz Mountains AVA
 | First Planted | 1997 |
 | Location | Scotts Valley |
 
-Vinh-Rebhahn Vineyard was the estate vineyard for[Glenwood Oaks Winery](Glenwood Oaks Winery). Fruit has more recently been used by[Sarah's Vineyard](Sarah%27s Vineyard).
+Vinh-Rebhahn Vineyard was the estate vineyard for [Glenwood Oaks Winery](Glenwood-Oaks-Winery). Fruit has more recently been used by [Sarah's Vineyard](Sarah's-Vineyard).

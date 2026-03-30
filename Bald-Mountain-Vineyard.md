@@ -1,12 +1,12 @@
-Bald Mountain Vineyard
+# Bald Mountain Vineyard
 
 Ben Lomond AVA
 
-Owner:[Beauregard](BEAUREGARD VINEYARDS)
+Owner:[Beauregard](BEAUREGARD-VINEYARDS)
 Size: 38 acres
 Varietals: Chardonnay 29 acres, Pinot Noir 9 acres.
 
-From the[Beauregard Vineyards website](http://www.beauregardvineyards.com/vineyards/vine-bald.php):
+From the [Beauregard Vineyards website](http://www.beauregardvineyards.com/vineyards/vine-bald.php):
 This is the largest vineyard in our collection. At 38 acres, it is the largest vineyard in the Santa Cruz Mountains. It is predominantly Chardonnay (UC Davis Clone 4). In the spring of 2005 the Beauregards grafted in Pinot Noir. This 9 acre area of the vineyard now has 3 acres of Clone 777, 3 acres of Pommard, and 3 acres of Mt. Eden Clone. The Mt. Eden and the Pommard Clone came from Hirsch Vineyard on the Sonoma Coast. Hirsch got these same clones from Jim Beauregard who set him up with them over 30 years ago:
 
 (from Wine Enthusiast, 2003)
@@ -16,6 +16,6 @@ Beauregard was prescient. Hirsch planted his first grapes in 1980; today, he fol
 The history of the Mt. Eden clone goes back farther than this though; this bud wood is the same Pinot Noir that was used by Martin Ray, Paul Mason, and as rumor has it the Louis Latour’s Burgundian vineyards. Paul Mason was a French Man from Burgundy who chose this clone to farm here in the Santa Cruz Mountains 120 years ago.
 
 Grapes from this vineyard are used by:
-[Beauregard](BEAUREGARD VINEYARDS)
-[Byington](BYINGTON WINERY %26 VINEYARD)
-[Thunder Mountain](THUNDER MOUNTAIN WINERY)
+[Beauregard](BEAUREGARD-VINEYARDS)
+[Byington](BYINGTON-WINERY-&-VINEYARD)
+[Thunder Mountain](THUNDER-MOUNTAIN-WINERY)

@@ -1,9 +1,9 @@
-Llama Vineyard
+# Llama Vineyard
 
 Bonny Doon, Ben Lomond Mountain AVA
 
 Owners:
-Manager:[Paul Romero](Paul Romero)
+Manager:[Paul Romero](Paul-Romero)
 Size:
 Varietals: Merlot
 Planted:
@@ -13,4 +13,4 @@ Location:[Bonny Doon](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.049,-1
 This small vineyard is planted to Merlot on sandy clay soils that slope a gentle 5%. It's named after the nearby Llama farm.
 
 Grapes from this vineyard are used by
-[Stefania Wine](Stefania Wine)
+[Stefania Wine](Stefania-Wine)

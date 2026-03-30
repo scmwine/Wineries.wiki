@@ -1,4 +1,4 @@
-Kathryn Kennedy
+# Kathryn Kennedy
 
 Owner: Kathryn Kennedy
 Winemaker:

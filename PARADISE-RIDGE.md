@@ -1,4 +1,4 @@
-Paradise Ridge
+# Paradise Ridge
 
 [http://www.paradiseridgewinery.com](http://www.paradiseridgewinery.com)
 | Owners | The Byck Family |
@@ -11,7 +11,7 @@ Paradise Ridge
 | First Vintage |
 | Current production |
 
-History
+## History
 
 Paradise Ridge is based in Sonoma and mainly sources from vineyards in the area. However they occasionally make wines with Santa Cruz Mountains fruit.
 2002 Garrod Ranch Syrah, Santa Cruz Mountains $28

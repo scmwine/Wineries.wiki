@@ -1,4 +1,4 @@
-Edsell Vineyard
+# Edsell Vineyard
 
 Santa Cruz Mountains AVA
 
@@ -11,8 +11,8 @@ Age of vines:
 Location: Cupertino, off Monte Bello Road near Picchetti Ranch
 [Map](http://maps.google.com)
 
-History
+## History
 
 Fruit from this vineyard is used by
 
-[Pleasant Valley Vineyards](Pleasant Valley Vineyards)
+[Pleasant Valley Vineyards](Pleasant-Valley-Vineyards)

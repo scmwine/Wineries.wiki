@@ -1,4 +1,4 @@
-Bellicitti Vineyard
+# Bellicitti Vineyard
 
 Santa Cruz Mountains AVA
 
@@ -7,9 +7,9 @@ Location: Allendale Avenue in Saratoga
 Size:
 Varietals:[Zinfandel](Zinfandel)
 
-History
+## History
 
 Grapes from this vineyard are used by
 
-[PICCHETTI WINERY](PICCHETTI WINERY)
-[SARATOGA OAKS](SARATOGA OAKS)
+[PICCHETTI WINERY](PICCHETTI-WINERY)
+[SARATOGA OAKS](SARATOGA-OAKS)

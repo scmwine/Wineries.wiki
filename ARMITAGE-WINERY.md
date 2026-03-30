@@ -1,4 +1,4 @@
-Winery
+# Winery
 
 [Map](http://maps.google.com)
 | Owners | Brandon Armitage |
@@ -12,9 +12,9 @@ Winery
 | Current production | under 100 cases |
 | Location |
 
-History
+## History
 
 Brandon is also the winemaker for Roudon-Smith.
-Wines
+## Wines
 
 Small lot Pinot Noir. (Currently available at Vinocruz.)

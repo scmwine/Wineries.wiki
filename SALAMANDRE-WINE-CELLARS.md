@@ -1,16 +1,16 @@
-Salamandre Wine Cellars
+# Salamandre Wine Cellars
 
-![salamandre.jpg](images/salamandre.jpg)[Wells Shoemaker](Wells Shoemaker)and Dave South[Wells Shoemaker](Wells Shoemaker)[http://www.salamandrewine.com](http://www.salamandrewine.com)[newt@cruzio.com](mailto:newt@cruzio.com)
-| Owners |
-| --- |
-| Winemaker |
+| Field | Details |
+| --- | --- |
+| Owners | |
+| Winemaker | |
 | Address | 108 Don Carlos Drive, Aptos, CA 95003 |
 | Phone | ((831) 685-0321 |
-| Web Site |
-| Email |
+| Web Site | [http://www.salamandrewine.com](http://www.salamandrewine.com) 
+| Email | [newt@cruzio.com](mailto:newt@cruzio.com) 
 | First Vintage | 1996 |
-| Current Production |
+| Current Production | |
 
-History
+## History
 
 Like many winemakers, Wells Shoemaker entered the profession having already been successful in another field - in his case as a paediatrician. He first became interested in wine when visiting Italy aged 19.

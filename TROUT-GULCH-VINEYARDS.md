@@ -1,1 +1,1 @@
-See[Trout Gulch](Trout Gulch)
+# See [Trout Gulch](Trout-Gulch)

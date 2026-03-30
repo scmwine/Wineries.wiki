@@ -1,4 +1,4 @@
-J. Lohr
+# J. Lohr
 
 Owners: Jerry Lohr
 Winemakers: Jeff Meier, Daniel Shaw

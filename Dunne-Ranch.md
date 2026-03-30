@@ -1,4 +1,4 @@
-Vineyard
+## Vineyard
 
 Pacheco Pass AVA
 
@@ -10,9 +10,9 @@ First Planted:
 Age of vines:
 Location:[Map](http://maps.google.com)
 
-History
+## History
 
 Fruit from this vineyard is used by
 
-[Zanger (Casa de Fruita)](ZANGER VINEYARDS)
-[Pietra Santa](Pietra Santa)
+[Zanger (Casa de Fruita)](ZANGER-VINEYARDS)
+[Pietra Santa](Pietra-Santa)

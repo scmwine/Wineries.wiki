@@ -1,17 +1,16 @@
-Zanger Vineyards
+# Zanger Vineyards
 
-[http://www.casadefruta.com/wine.aspx](http://www.casadefruta.com/wine.aspx)[info@casadefruta.com](mailto:info@casadefruta.com)
 | Owners | Zanger Family |
 | --- | --- |
 | Winemaker |
 | Address | 10021 Pacheco Pass Highway, Hollister |
 | Phone | 800-543-1702 |
-| Web Site |
-| Email |
+| Web Site | [http://www.casadefruta.com/wine.aspx](http://www.casadefruta.com/wine.aspx) 
+| Email | [info@casadefruta.com](mailto:info@casadefruta.com) 
 | First Vintage |
 | Current production |
 
-History
+## History
 
 Casa de Fruita was founded a century ago when the Zanger Family began planting orchards in the Pacheco Pass area. This was a 15-mile trade route between the Bay Area and San Joaquin Valley that had originally been established by Native Americans. During the 1940s the family opened a fruit stand on the side of the road, which has grown into the modern day tourist attraction.
 

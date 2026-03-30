@@ -1,4 +1,4 @@
-P&M Staiger
+# P&M Staiger
 
 Owners: Paul and Marjorie Staiger
 Winemakers: Paul and Marjorie Staiger
@@ -9,7 +9,7 @@ Production: 400 cases
 
 [http://www.pmstaiger.com/](http://www.pmstaiger.com/)
 
-History
+## History
 
 Taken from the winery's web site
 P&M Staiger was established in 1973 on a ridge above Boulder Creek, in the Santa Cruz Mountains. The site had been an early twentieth century vineyard and winery operated by the Locatelli family but by the time we purchased the land the vines had long since disappeared and only a few large hoops from the old redwood tanks were all that remained of the cellar.

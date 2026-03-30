@@ -1,6 +1,6 @@
-Pelican Ranch
+# Pelican Ranch
 
-[http://www.pelicanranch.com](http://www.pelicanranch.com)[http://www.pelicanranch.com/contactus.php#](http://www.pelicanranch.com/contactus.php#)
+[http://www.pelicanranch.com](http://www.pelicanranch.com) [http://www.pelicanranch.com/contactus.php#](http://www.pelicanranch.com/contactus.php#)
 | Owners | Phil and Peggy Crews |
 | --- | --- |
 | Winemaker | Phil Crews |

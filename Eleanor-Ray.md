@@ -1,1 +1,1 @@
-Obituary:[http://www.svcn.com/archives/saratoganews/05.24.00/obituaries-0021.html](http://www.svcn.com/archives/saratoganews/05.24.00/obituaries-0021)
+# Obituary:[http://www.svcn.com/archives/saratoganews/05.24.00/obituaries-0021.html](http://www.svcn.com/archives/saratoganews/05.24.00/obituaries-0021)

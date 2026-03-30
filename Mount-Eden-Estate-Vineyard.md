@@ -1,4 +1,4 @@
-Mount Eden Vineyard
+# Mount Eden Vineyard
 
 Santa Cruz Mountains AVA
 
@@ -16,4 +16,4 @@ In 1984 the current owner Jeffrey Patterson began a programme of replanting, sin
 
 The vines are dry farmed.
 
-Note that the[Peter Martin Ray Vineyard](Peter Martin Ray Vineyard)was also planted by Rusty Ray, though at a later date, and is believed to still contain the original vines.
+Note that the [Peter Martin Ray Vineyard](Peter-Martin-Ray-Vineyard)was also planted by Rusty Ray, though at a later date, and is believed to still contain the original vines.

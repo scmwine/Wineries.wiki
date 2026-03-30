@@ -1,4 +1,4 @@
-Chestnut Hill Vineyard
+# Chestnut Hill Vineyard
 
 Santa Cruz Mountains AVA
 
@@ -10,7 +10,7 @@ First Planted:
 Age of vines:
 Location:[Map](http://maps.google.com)
 
-History
+## History
 
 Fruit from this vineyard is used by
 

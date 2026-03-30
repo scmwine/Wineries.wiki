@@ -1,1 +1,1 @@
-See[Loma Prieta](Loma Prieta)
+# See [Loma Prieta](Loma-Prieta)

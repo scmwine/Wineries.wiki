@@ -1,22 +1,22 @@
 ![Woodside_Zin_2002.jpg](images/Woodside_Zin_2002.jpg)
-Woodside Vineyards
+# Woodside Vineyards
 
-[Bob Mullen](Bob Mullen)(1960-)[Brian Caselden](Brian Caselden)(-)Buff Giurlani and Dick Burns (2009-)[Bob Mullen](Bob Mullen),[Brian Caselden](Brian Caselden)[http://www.woodsidevineyards.com/](http://www.woodsidevineyards.com/)[info@woodsidevineyards.com](mailto:info@woodsidevineyards.com)
-| Owners |
-| --- |
-| Winemaker |
+| Field | Details |
+| --- | --- |
+| Owners | |
+| Winemaker | |
 | Address | 205 Constitution Drive, Menlo Park, CA 94025 |
 | Phone | (650) 851-314 |
-| Web Site |
-| Email |
+| Web Site | [http://www.woodsidevineyards.com/](http://www.woodsidevineyards.com/) 
+| Email | [info@woodsidevineyards.com](mailto:info@woodsidevineyards.com) 
 | First Vintage | 1960. Bonded in 1963 |
 | Current production | 2000 Cases |
 
-History
+## History
 
 In 1884 a San Francisco attorney named Emmett Rixford planted 40 acres in the Santa Cruz Mountains near the town of Woodside. The story goes that the original cuttings were sourced from Chateau Margaux in France. The vineyard was named La Questa and soon became famous for the quality of its cabernets.
 
-Following Rixford's death the vineyard fell into disrepair. He was succeded by two sons who had neither the knowledge or the vision to maintain the business. For a while the vineyard was managed by[Rusty Ray](Rusty Ray), before finally being subdivided and used for housing.
+Following Rixford's death the vineyard fell into disrepair. He was succeded by two sons who had neither the knowledge or the vision to maintain the business. For a while the vineyard was managed by [Rusty Ray](Rusty-Ray), before finally being subdivided and used for housing.
 
 In 1957 Bob Groetzinger discovered a few vines in the gardens of a couple of the houses, around an acre in total. With the permission of the owners he began tending them and producing home-made wine from the fruit. In 1960 he was joined by his friend Bob Mullen. The following year Mullen purchased a nearby property which became the winery, and Woodside Vineyards was bonded in 1963.
 
@@ -24,7 +24,7 @@ Today the winery still manages that first acre, believed to be the oldest Cabern
 
 In 2008 Bob, aged 82, sold the property including the winery building and its surrounding vineyard, but not the business. In 2009 the winery entered a partnership with Auto Vino, a car and wine storage facility in Menlo Park. The winery moved to their new premises in 2010.
 
-Wines
+## Wines
 
 Woodside produces several wines, all from locally grown fruit
 La Questa Cabernet Sauvignon is produced only in exceptional years solely from the La Questa Vineyard.

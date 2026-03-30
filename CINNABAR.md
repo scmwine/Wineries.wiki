@@ -1,4 +1,4 @@
-Cinnabar
+# Cinnabar
 
 ![Cinnabar.jpg](images/Cinnabar.jpg)
 [http://www.cinnabarwine.com](http://www.cinnabarwine.com)
@@ -12,7 +12,7 @@ Cinnabar
 | First Vintage | 1983 |
 | Current Production |
 
-History
+## History
 
 (from the Cinnabar web site)
 Founder Tom Mudd’s first career was in science. A Stanford grad, he received a master’s degree in environmental engineering in 1977 and a Ph.D. in civil engineering in 1980. From 1977–82 he was a research engineer at SRI International (Stanford Research Institute).

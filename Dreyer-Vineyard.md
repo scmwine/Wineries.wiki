@@ -1,1 +1,1 @@
-This vineyard was a source for the Cronin SCM Cabernet blend. (In '96 it constituted 20%.)
+# This vineyard was a source for the Cronin SCM Cabernet blend. (In '96 it constituted 20%.)

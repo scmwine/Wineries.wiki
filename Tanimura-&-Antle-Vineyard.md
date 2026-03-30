@@ -1,4 +1,4 @@
-Tanimura & Antle Vineyard
+# Tanimura & Antle Vineyard
 
 Aromas, Santa Cruz Mountains AVA
 
@@ -9,4 +9,4 @@ Varietals: Viognier
 Located 8 miles from the Pacific Ocean in a small inland valley.
 
 Fruit from this vineyard is used by
-[Bell Wine Cellars](Bell Wine Cellars)
+[Bell Wine Cellars](Bell-Wine-Cellars)

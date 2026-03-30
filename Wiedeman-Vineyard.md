@@ -1,4 +1,4 @@
-Wiedeman Vineyard
+# Wiedeman Vineyard
 
 Santa Clara Valley AVA
 
@@ -10,12 +10,12 @@ First Planted:
 Age of vines:
 Location:
 
-History
+## History
 
 Grapes from this vineyard are used by
 
-[Sones Cellars](Sones Cellars)
+[Sones Cellars](Sones-Cellars)
 
 Notable older vintages from this vineyard were made by
-[David Bruce](DAVID BRUCE WINERY)
-[Sherrill Cellars](Sherrill Cellars)
+[David Bruce](DAVID-BRUCE-WINERY)
+[Sherrill Cellars](Sherrill-Cellars)
