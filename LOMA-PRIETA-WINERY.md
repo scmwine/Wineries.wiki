@@ -1,1 +1,0 @@
-# See [Loma Prieta](Loma-Prieta)

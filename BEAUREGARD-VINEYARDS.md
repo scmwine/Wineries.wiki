@@ -1,1 +1,0 @@
-# See [Beauregard](Beauregard)

@@ -1,1 +1,0 @@
-# See [Kings Mountain](Kings-Mountain)
