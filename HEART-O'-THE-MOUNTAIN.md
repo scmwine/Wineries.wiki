@@ -2,14 +2,15 @@
 
 | Field | Details |
 | --- | --- |
-| Owners | Bob and Judy Brassfield |
+| Owners | Bob and Judy Brassfield / HEART O THE MOUNTAIN LLC |
 | Winemaker | Brandon Brassfield |
-| Address | 245-M Unit L Mount Herman Road, Scotts Valley, CA 95066 |
+| Address | 705 Canham Road, Scotts Valley, CA 95066 |
 | Phone | (831) 345-6133 |
 | Web Site | [http://www.heartothemountain.com/](http://www.heartothemountain.com/) |
 | Email | [wine@heartothemountain.com](mailto:wine@heartothemountain.com) |
 | First Vintage | 2005 |
 | Current Production | |
+| CA ABC License | 423091 (Active) |
 | Maps | [Map location of the estate](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.086,-121.985&ie=UTF8&t=h&ll=37.085999,-121.984999&spn=0.002978,0.005665&z=18) |
 
 ## History
