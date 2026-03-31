@@ -1,3 +1,9 @@
 # Matt Oetinger
 
-Matt Oetinger is the owner and winemaker at [Fernwood Cellars](Fernwood-Cellars). A former vineyard manager at [Clos LaChance](Clos-LaChance), he manages the [Vanumanutagi Vineyard](Vanumanutagi-Vineyard)and [Janaca Vineyard](Janaca-Vineyard).
+| Field | Details |
+| --- | --- |
+| Associated with | Santa Cruz Mountains wine region |
+
+## Overview
+
+Matt Oetinger is a notable figure in the Santa Cruz Mountains wine community.
