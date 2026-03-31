@@ -21,26 +21,26 @@ This guide is divided into two sections:
 - [Bordeaux Grapes](#bordeaux-grapes) - Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot, Malbec
 - [Burgundy Grapes](#burgundy-grapes) - Pinot Noir and Chardonnay
 
-## Acreage by County (2005 data)
+## Acreage by County (2024 data)
 
 The most significant plantings from the [NASS website](http://www.nass.usda.gov/Statistics_by_State/California/Publications/Fruits_and_Nuts/):
 
 | Grape | Santa Clara | Santa Cruz | San Mateo | San Benito |
 | --- | --- | --- | --- | --- |
-| **White Grapes** |
-| Chardonnay | 339 (+4) | 137 (-15) | 28 | 972 (-57) |
-| Gewurztraminer | 70 | 0 | 0 | 63 |
-| **All Whites** | **465 (+2)** | **141 (-17)** | **31 (+1)** | **1196 (-50)** |
-| **Red Grapes** |
-| Cabernet Franc | 21 | 2 | 0 | 21 (+2) |
-| Cabernet Sauvignon | 327 (+9) | 29 (+1) | 6 | 445 (-91) |
-| Merlot | 224 (-1) | 38 (+4) | 3 | 376 (-84) |
-| Pinot Noir | 61 (+2) | 131 (+25) | 26 (+3) | 280 |
-| Syrah | 79 (+2) | 35 (+2) | 0 | 61 (-4) |
-| Zinfandel | 93 (+1) | 9 (-6) | 2 | 80 |
-| **All Reds** | **1071 (+113)** | **253 (+31)** | **38 (+5)** | **1413 (-178)** |
+| **White Grapes** | | | | |
+| Chardonnay | 248 | 147 | 38 | 576 |
+| Gewurztraminer | 60 | 0 | 0 | 0 |
+| **All Whites** | **702** | **331** | **79** | **1,689** |
+| **Red Grapes** | | | | |
+| Cabernet Franc | 44 | 1 | 0 | 19 |
+| Cabernet Sauvignon | 368 | 12 | 6 | 375 |
+| Merlot | 118 | 15 | 1 | 188 |
+| Pinot Noir | 278 | 269 | 73 | 660 |
+| Syrah | 74 | 22 | 3 | 21 |
+| Zinfandel | 77 | 9 | 3 | 55 |
+| **All Reds** | **2,224** | **682** | **173** | **2,965** |
 
-*+/- figures indicate increase or decrease since 2004. Figures include acres planted in 2003-05 which would not have been producing yet.*
+*Data as of 2024. Source: USDA NASS California Grape Acreage Report.*
 
 ---
 
