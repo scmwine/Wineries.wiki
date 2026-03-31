@@ -10,9 +10,16 @@
 | Email | [info@chapter11cellars.net](mailto:info@chapter11cellars.net) |
 | First Vintage | |
 | Current Production | |
+| Tasting Hours | Wed-Fri 4-10pm, Sat 12-10pm, Sun 12-9pm |
 | CA ABC License | 632694 (Active) |
 | First Issued | 11/17/2023 |
 
-## History
+## Overview
+Meadery and cidery tasting room in San Jose.
 
-## Wines
+## Products
+- **Mead** - Fermented honey, water, and yeast (10-14% alcohol)
+- **Hard Ciders** - Hand-crafted hard ciders, sweet and dry styles
+- **Hard Cysers** - Blend of mead and cider
+
+Crowlers available to go.

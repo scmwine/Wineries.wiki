@@ -5,8 +5,8 @@
 | Winemaker | Marie and Bill Temple |
 | Address | Morgan Hill |
 | Phone | (831) 262-1624 |
-| Web Site | [http://cmawines.com](http://cmawines.com) 
-| Email | [marie@cmawines.com](mailto:marie@cmawines.com) 
+| Web Site | |
+| Email | marie@cmawines.com 
 | First Vintage |
 | Current production |
 | Location |
