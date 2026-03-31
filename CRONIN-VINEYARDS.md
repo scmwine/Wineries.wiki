@@ -6,8 +6,8 @@
 | Winemaker |
 | Address | 11 Old La Honda Road, Woodside, CA 94062 |
 | Phone |
-| Web Site | N/A |
-| Email | N/A |
+| Web Site | |
+| Email | |
 | First Vintage | 1980 |
 | Last Vintage | 2000 |
 

@@ -4,7 +4,7 @@
 | --- | --- |
 | Winemaker | Pat DeRose |
 | Address | 9970 Cienega Road, Hollister 95023 |
-| Phone | (831) 636-9143 |
+| Phone | |
 | Web Site | [http://www.derosewine.com](http://www.derosewine.com) 
 | Email | [info@derosewine.com](mailto:info@derosewine.com) 
 | First Vintage | 1854 |
