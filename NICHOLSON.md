@@ -18,7 +18,7 @@ Small family owned wine and olive estate in Pleasant Valley, Aptos. Women-led wi
 Vineyards planted 1996 with Chardonnay and Pinot Noir. Olive grove planted 2005 with five Italian varieties. Total case production around 425 cases.
 
 ## Winemaking
-**Winemaker:** Ellie (formerly Ian Brand, who joined 2008 from [Big Basin](BIG-BASIN-VINEYARDS))
+**Winemaker:** Ellie (formerly [Ian Brand](people/IAN-BRAND), who joined 2008 from [Big Basin](BIG-BASIN-VINEYARDS), now owns [I. Brand & Family Wines](I-BRAND-WINERY))
 
 Small lot handcrafted wines representing California's unique mountain and coastal vineyards.
 
