@@ -7,15 +7,25 @@
 | Winemaker | |
 | Address | |
 | Phone | 650.576.1367 |
-| Web Site | www.lionheartwines.com |
+| Web Site | http://www.lionheartwines.com |
 | Email | |
 | First Vintage | |
 | Current production | |
 | Location | |
 
-## History
+## Overview
+Winemaker Leon Glover. Philosophy of producing excellent premium affordable boutique wines to be shared over great meals. Food-wine pairing focus.
 
-Lionheart is an established label based out of Crushpad in San Francisco that is seeking fruit from Santa Cruz Mountains.
-## Wines
+## Sourcing
+Sources fruit from low-yield farmed vineyards throughout California. Multiple vineyards including Bohemian, Eaglepoint Ranch, Gap's Crown, Saralee's, Shikon, Stagecoach, Stophlman, Thompson, Teldeschi, Vineyard X, McGinley (Westerly), White Hawk, Young-Inglewood.
 
-No SCM/SCV wines currently
+Currently seeking fruit from Santa Cruz Mountains, but no SCM/SCV wines at present.
+
+## Winemaking
+Top quality oak barrels, extended aging, blending for optimal quality.
+
+## Wine Club
+"The Pride" wine club available.
+
+## Charitable Support
+Supports The Lionheart School, RTSF, SPCA, Morgan Center for Autism, Silicon Valley Humane Society.

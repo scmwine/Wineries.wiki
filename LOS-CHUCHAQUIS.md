@@ -13,6 +13,7 @@
 | CA ABC License | 649854 (Active) |
 | First Issued | 06/24/2024 |
 
-## History
+## Overview
+Based in Aromas, CA. Tasting room available by reservation.
 
-## Wines
+Mailing address: P.O. Box 507, Aromas, CA 95004

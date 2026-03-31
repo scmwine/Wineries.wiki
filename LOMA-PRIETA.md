@@ -1,6 +1,5 @@
 # Loma Prieta
 
-[http://lomaprietawinery.com](http://lomaprietawinery.com)
 | Field | Details |
 | --- | --- |
 | Owners | |
