@@ -5,7 +5,7 @@
 | Winemaker | Cliff Jernigan |
 | Address | 2995 Woodside Road, Suite 400 | Woodside, CA 94062 |
 | Phone | (866) 473-1761 |
-| Web Site | [http://www.olivehilllanepress.com/wine/](http://www.olivehilllanepress.com/wine/) 
+| Web Site | 
 | Email | [cliffjernigan@comcast.net](mailto:cliffjernigan@comcast.net) 
 | First Vintage | 2004 (commercially) |
 | Current Production | Less than 100 cases |

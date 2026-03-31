@@ -13,6 +13,7 @@
 | CA ABC License | 666444 (Active) |
 | First Issued | 10/27/2025 |
 
-## History
+## Overview
+New winery with waitlist allocation model. First shipments starting Spring 2025.
 
-## Wines
+License issued October 2025, indicating very new operation.
