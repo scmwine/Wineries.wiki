@@ -13,6 +13,5 @@
 | CA ABC License | 619029 (Active) |
 | First Issued | 12/24/2020 |
 
-## History
-
-## Wines
+## Location
+Based in San Francisco. Wines from Sonoma County.

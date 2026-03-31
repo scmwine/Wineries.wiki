@@ -1,11 +1,25 @@
 # Léal
 
-Owners: Frank Léal
-Winemakers: Frank Léal and Dave "Griff" Griffith
-300 Maranatha Drive, Hollister, CA
-(831) 636 0123
-[http://www.lealvineyards.com](http://www.lealvineyards.com)
+| Founder | Frank Léal |
+| --- | --- |
+| Winemakers | Frank Léal and Dave "Griff" Griffith |
+| Address | 300 Maranatha Drive, Hollister, CA |
+| Phone | (831) 636-0123 |
+| Web Site | http://www.lealvineyards.com |
+| Email | |
+| First Vintage | 1998 |
+| Current Production | |
 
-Background
+## History
+In 1998 at age 28, Frank Léal purchased first 45 acres for vineyard in foothills of Hollister, San Benito County. Expanded to include event venues and hospitality properties.
 
-Many fantasize of running a winery when they retire. Frank Léal decided to pursue his dream while still in his twenties. In 1998 and only 28 years old, Frank purchased the first 45 acres for the new vineyard in the foothills of Hollister, in San Benito County, towards the northern end of California’s sprawling Central Coast region.
+## Properties
+- **Léal Vineyards** - Hollister, CA (original winery)
+- **Willow Heights Mansion** - Morgan Hill, CA
+- **MOHI Ranch** - Morgan Hill, CA
+- **Granada Theatre** - Downtown Morgan Hill, CA
+- **Hotel MOHI** - Morgan Hill, CA (coming soon)
+- **MOHI Farm** - Morgan Hill, CA (restaurant)
+
+## Facilities
+All-inclusive wedding and event venue. Services include event coordination, catering, DJs, floral arrangements, and Luxe Design and Decor rentals.

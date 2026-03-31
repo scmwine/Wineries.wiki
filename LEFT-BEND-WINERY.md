@@ -6,7 +6,7 @@
 | Winemaker | Gary Robinson |
 | Address |
 | Phone |
-| Web Site | www.leftbend.com |
+| Web Site |
 | Email |
 | First Vintage | 2010 |
 | Current production |
