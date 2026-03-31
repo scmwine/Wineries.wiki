@@ -6,8 +6,8 @@
 | Winemaker | Brandon Brassfield |
 | Address | 705 Canham Road, Scotts Valley, CA 95066 |
 | Phone | (831) 345-6133 |
-| Web Site | [http://www.heartothemountain.com/](http://www.heartothemountain.com/) |
-| Email | [wine@heartothemountain.com](mailto:wine@heartothemountain.com) |
+| Web Site | |
+| Email | wine@heartothemountain.com |
 | First Vintage | 2005 |
 | Current Production | |
 | CA ABC License | 423091 (Active) |
@@ -15,10 +15,15 @@
 | Maps | [Map location of the estate](http://maps.google.com/maps?f=q&hl=en&geocode=&q=37.086,-121.985&ie=UTF8&t=h&ll=37.085999,-121.984999&spn=0.002978,0.005665&z=18) |
 
 ## History
+**Note:** This is the property formerly owned by [Armitage Wines](ARMITAGE-WINES), which retired in 2025.
 
-The original 200 acre Heart O' The Mountain estate was established in 1881 by Pierre and Bruce Cornwall, who produced wine under the [Santa Sada](Santa-Sada)label.
-In 1940 the director Alfred Hitchcock purchased the estate for $40,000, and lived there until 1972. It was sold in 1974, and in 1978 was purchased by the Brassfield family. Following Bob Brassfield's retirement in 2000 the family decided to replant the vineyards and open a winery. The first vintage of estate Pinot Noir was released in 2008.
-The family have other conections to the wine industry; Bob was also an investor in nearby [Felton Empire](Felton-Empire)winery (now [Hallcrest](Hallcrest)) and their youngest son Dustin own the Brassfield winery in Lake County.
+Original 200-acre Heart O' The Mountain estate established 1881 by Pierre and Bruce Cornwall, who produced wine under [Santa Sada](Santa-Sada) label.
+
+1940: Director Alfred Hitchcock purchased estate for $40,000, lived there until 1972. 1974: Sold. 1978: Purchased by Brassfield family.
+
+2000: Following Bob Brassfield's retirement, family replanted vineyards and opened winery. 2008: First vintage of estate Pinot Noir released.
+
+Family connections: Bob was investor in nearby [Felton Empire](Felton-Empire) winery (now [Hallcrest](HALLCREST)). Youngest son Dustin owns Brassfield winery in Lake County.
 
 ## Links
 
