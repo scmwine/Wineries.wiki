@@ -1,17 +1,52 @@
-# Zayante
+# Zayante Vineyards
 
-Owners: Greg Nolten, Kathleen Starkey-Nolten, Marion Nolten
-Winemaker: Greg Nolten
-420 Old Mount Road, Felton, CA 95018
-(831) 335.7992
-[http://www.zayantevineyards.com](http://www.zayantevineyards.com)
+| Field | Details |
+| --- | --- |
+| Former Owners | Greg Nolten (d. 2021), Kathleen Starkey-Nolten, Marion Nolten |
+| Former Winemaker | Greg Nolten |
+| Current Vineyard Owners | Charles and Sarah Liang (Green Earth) |
+| Address | 420 Old Mount Road, Felton, CA 95018 |
+| Phone | (831) 335-7992 |
+| Bonded | 1988 |
+| Vineyard Planted | 1984 (current vines) |
+| Vineyard Size | 18 acres |
+| Status | Winery closed; vineyard continues as Green Earth |
+| AVA | Santa Cruz Mountains |
 
 ## History
 
-The original Zayante vineyard was planted in 1875, but those vines were uprooted during Prohibition. After years as an apple orchard and a cattle ranch the land was purchased by the Nolten family in 1984 and the present Zayante winery was bonded in 1988. The winery's [18 acre vineyard](Zayante-Estate-Vineyard)produces estate bottled Chardonnay, Cabernet, Merlot, Syrah and Zinfandel, plus a blend of Grenache, Petite Sirah and Syrah. called Clos Du Z.
+**1875:** Original Zayante vineyard planted, but vines were uprooted during Prohibition.
+
+After years as an apple orchard and cattle ranch:
+
+**1984:** Land purchased by the Nolten family. Greg Nolten and Kathleen Starkey planted the current vines by hand on their own roots. Vines were watered for only one year, then dry-farmed since.
+
+**1988:** Zayante winery bonded.
+
+The 18-acre [Zayante Estate Vineyard](ZAYANTE-ESTATE-VINEYARD) near Felton (west of Highway 17, south of Summit Road) produced estate-bottled Chardonnay, Cabernet Sauvignon, Merlot, Syrah, and Zinfandel, plus a blend called Clos Du Z (Grenache, Petite Sirah, and Syrah).
+
+**January 2021:** Greg Nolten passed away.
+
+**2024:** Vineyard acquired by Charles and Sarah Liang, renamed Green Earth. Continues to supply grapes to regional winemakers.
+
+**Winery Status:** Closed. Vineyard continues operations under new ownership.
 
 ## Wines
 
-2004 Zayante Vineyards Zinfandel- Tasted Feb 2007. $15 at retail. ($14 at the winery).
-When I see a Zinfandel with 14.6% alcohol on the label I automatically assume it's going to be a huge fruit bomb, quite possibly with way too much oak and residual sugar. What Idon'texpect is a dry wine with the kind of bracing acidity I'd normally associate with a Sauvignon Blanc. This wine had a great nose of blueberries and pepper follows on to the palate. Some oak - not overpowering, but that acidity! It's so refreshing to find this in a Zinfandel. Soft tannins on the finish.
-The best Zinfandel under $15 that I've had in a while.
+Estate-bottled wines from 18-acre vineyard:
+- Chardonnay
+- Cabernet Sauvignon
+- Merlot
+- Syrah
+- Zinfandel
+- Clos Du Z (Grenache, Petite Sirah, Syrah blend)
+
+## Related Entries
+
+- [Zayante Estate Vineyard](ZAYANTE-ESTATE-VINEYARD) - the vineyard
+
+## Sources
+
+- [Zayante Vineyard Zinfandel - Laurie Loves Wine](https://laurieloveswine.wordpress.com/2022/06/29/zayante-vineyard-zinfandel-a-special-wine-from-a-special-place/)
+- [Natural Caretaker - Edible Monterey Bay](https://ediblemontereybay.com/online-magazine/spring-2026/natural-caretaker/)
+- [Zayante Vineyards - Yelp](https://www.yelp.com/biz/zayante-vineyards-felton)
