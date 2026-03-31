@@ -9,18 +9,20 @@
 | Email | jv@varnerwine.com (Jim), bv@varnerwine.com (Bob) |
 | Founded | 1980 (planted Spring Ridge Vineyard) |
 | Production | ~2,000 cases |
-| Estate Vineyard | Spring Ridge Vineyard, Portola Valley |
-| AVA | Santa Cruz Mountains |
+| Former Estate Vineyard | Spring Ridge Vineyard, Portola Valley (owned by Dr. Kirk Neely) |
+| Current AVAs | Santa Barbara, Paso Robles, Central Coast |
 
 ## History
 
-**1980:** Twin brothers Jim and Bob Varner planted [Spring Ridge Vineyard](SPRING-RIDGE-VINEYARD) in Portola Valley in the northern Santa Cruz Mountains. The vineyard is composed of several separate blocks, each with its own microclimate and soil differences.
+**1980:** Twin brothers Jim and Bob Varner planted [Spring Ridge Vineyard](SPRING-RIDGE-VINEYARD) in Portola Valley in the northern Santa Cruz Mountains on property owned by Dr. Kirk Neely. The vineyard is composed of several separate blocks, each with its own microclimate and soil differences.
 
 **1988:** Vineyard converted to dry farming. Insecticides have never been used.
 
 **2005:** Expanded production to include "Foxglove" label made with fruit from Edna Valley (San Luis Obispo) and Cabernet Sauvignon from Paso Robles.
 
 **2021:** Wine & Spirits named Varner Chardonnay "Year's Best US Chardonnay."
+
+Varner no longer produces wines from Santa Cruz Mountains, focusing on Santa Barbara, Paso Robles, and Central Coast appellations. Spring Ridge Vineyard remains owned by Dr. Kirk Neely.
 
 ## Winemaking Philosophy
 
@@ -31,17 +33,13 @@ Wine is treated as naturally as possible using indigenous yeast and malolactic b
 ## Labels & Vineyard Designations
 
 **Varner Wine** (premium label):
-- **Home Block, Amphitheater Block, Bee Block** Chardonnay (Santa Cruz Mountains)
-- **Hidden Block, Picnic Block, Upper Picnic Block, Three Blocks** Pinot Noir (Santa Cruz Mountains)
 - Santa Barbara Chardonnay (El Camino Vineyard)
+- Paso Robles wines
 
-**Neely** (named for property owner Dr. Kirk Neely):
-- Chardonnay: Blend of Bob's favorite barrels from Home, Amphitheater, and Bee blocks
-- Pinot Noir: Blend from Hidden and Picnic blocks
-- "Holly's Cuvée": Named for Dr. Neely's wife, Holly Myers
-
-**Spring Ridge Vineyard** (second label):
-- Wines that don't meet premium Varner standards
+**Former Santa Cruz Mountains Wines** (no longer produced):
+- Home Block, Amphitheater Block, Bee Block Chardonnay
+- Hidden Block, Picnic Block, Upper Picnic Block, Three Blocks Pinot Noir
+- Neely label (named for vineyard owner Dr. Kirk Neely)
 
 **Foxglove** (value-oriented label):
 - Chardonnay (Central Coast)
