@@ -1,19 +1,57 @@
-# Winery
+# Regale Winery and Vineyards
 
-| Owners | Larry Schaadt |
+| Field | Details |
 | --- | --- |
-| Winemaker | Larry Schaadt |
-| Address | 24040 Summit Road Los Gatos, CA 95033 |
+| Founder/Owner | Larry Schaadt (real estate developer) |
+| Assistant | Greg Schaadt (brother) |
+| Address | 24040 Summit Road, Los Gatos, CA 95033 |
 | Phone | (408) 353-2500 |
-| Web Site | [http://www.regalewine.com/](http://www.regalewine.com/) 
-| Email | [inquire@RegaleWine.com](mailto:inquire@RegaleWine.com) 
+| Web Site | http://www.regalewine.com/ |
+| Email | info@regalewine.com |
 | First Vintage | 2005 |
-| Current production |
-| Location |
+| Property | 10+ acres |
+| Estate Vineyard | 4.5 acres |
+| AVA | Santa Cruz Mountains |
+| Tasting Hours | Sat-Sun 12-4pm (adults only, dogs welcome) |
 
 ## History
 
-Regale is the dream of real estate developer Larry Schaadt. Assisted by his brother Greg he made a couple of trial vintages in Carmel Valley before deciding to go commercial. He purchased a little over 10 acres on Summit Road and planted a 4.5 acre vineyard with Pinot Noir plus a small amount of Chardonnay. The winery was designed in the style of a tuscan villa and the grounds are landscaped with herb gardens, olive groves and lemon trees. No expense has been spared; from the marble floors to the roof which is covered in century old hand made clay tiles, recovered from abandoned villages in the Amazon. The tasting area is outdoors, under a balcony, and features a seating area and a wood fired pizza oven. The winery is open for tasting at weekends from 12-5PM
+Larry Schaadt's dream winery, assisted by brother Greg. Made trial vintages in Carmel Valley before going commercial.
+
+Purchased 10+ acres on Summit Road, planted 4.5 acre vineyard with Pinot Noir and Chardonnay.
+
+## Winery Design
+
+Tuscan villa style with landscaped grounds:
+- Herb gardens
+- Olive groves
+- Lemon trees
+- Marble floors
+- Century-old handmade clay roof tiles (recovered from abandoned Amazon villages)
+- Outdoor tasting area under balcony
+- Wood-fired pizza oven
+- Gardens and fountain
+
 ## Wines
 
-Regale source grapes from several locations including Napa, Sonoma and El Dorado. The only Santa Cruz Mountains wine is theirEstate Pinot Noir, available only to club members due to very limited quantities (less than 50 cases of 2007). There are plans for anEstate Chardonnayonce the vines mature.
+**Estate (Santa Cruz Mountains):**
+- Estate Pinot Noir (very limited, wine club exclusive)
+- Estate Chardonnay
+
+**Also sources from:**
+- Napa
+- Sonoma
+- El Dorado
+
+Limited release wines, exquisite quality.
+
+## Tasting & Events
+
+**Tasting:** Sat-Sun 12-4pm. Wine club members get exclusive garden access and reservations. Non-members welcome, parties of 6 or less.
+
+**Wine Club:** Five tiers (Reserve Mixed, Reserve All Red, Collectors Mixed, Collectors All Red, Black Label).
+
+**Events:** Corporate events, weddings, social gatherings.
+
+## Sources
+- [Regale Winery and Vineyards](http://www.regalewine.com/)
