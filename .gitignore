@@ -1,0 +1,6 @@
+# Temporary working files - don't commit
+website_update_summary.md
+website_updates_batch2.json
+website_validation_final_batch_S-Z.json
+website_updates*.json
+website_validation*.json
