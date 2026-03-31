@@ -1,18 +1,13 @@
 # Ross Vineyards
 
-[Map](http://maps.google.com)
-| Owners | Jerald Gene Ross |
+| Field | Details |
 | --- | --- |
-| Winemaker |
-| Address | 17520 Oak Glen Ave., Morgan Hill 95037 |
-| Phone |
-| Web Site |
-| Email |
-| First Vintage |
-| Current production |
-| Location |
+| Owner | Jerald Gene Ross |
+| Address | 17520 Oak Glen Ave, Morgan Hill, CA 95037 |
+| Licensed | 2005 |
+| License Expired | June 2010 |
+| Status | **Likely closed** (license expired 2010) |
 
-Licensed in 2005. Expires June 2010[http://www.abc.ca.gov/datport/LQSData.asp?ID=2024547562](http://www.abc.ca.gov/datport/LQSData.asp?ID=2024547562)
-## History
+## Note
 
-## Wines
+ABC license expired in June 2010. No current information available about winery operations.

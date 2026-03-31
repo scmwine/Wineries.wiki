@@ -1,26 +1,61 @@
-# Roudon-Smith
+# Roudon-Smith Winery
 
-| Owners | Al and Diane Drewke |
+| Field | Details |
 | --- | --- |
+| Owners | Al and Diane Drewke (since 2006) |
 | Winemaker | Brandon Armitage |
-| Address | 2364 Bean Creek Road, Scotts Valley, CA 95066 |
-| Phone | (831) 438-1244 |
-| Web Site | [http://www.roudonsmith.com/](http://www.roudonsmith.com/) 
-| Email | [sales@roudonsmith.com](mailto:sales@roudonsmith.com) 
-| First Vintage | 1972 |
-| Current production | 5,000 cases |
+| Tasting Room | 14572A Big Basin Way, Saratoga, CA |
+| Business Office | 13809 Serra Oaks Court, Saratoga, CA 95070 |
+| Production Facility | San Carlos, CA |
+| Former Address | 2364 Bean Creek Rd, Scotts Valley, CA 95066 |
+| Phone | (408) 313-5229 |
+| Web Site | http://www.roudonsmith.com/ |
+| Email | sales@roudonsmith.com |
+| Founded | 1972 |
+| Production | 5,000 cases |
+| AVA | Santa Cruz Mountains |
+| Tasting Hours | Thu/Fri/Sun 2-7pm, Sat 1-7pm |
 
 ## History
 
-Roudon-Smith Winery was founded in 1972 by two ex-Amdahl engineers and their wives; Bob and Annamaria Roudon and Jim and June Smith. In 1978 they moved into a 10,000 case facility near Scotts Valley. The facility also served as home to [Pelican Ranch](Pelican-Ranch)winery, prior to their move to Santa Cruz.
+**1972:** Founded by two ex-Amdahl engineers and their wives: Bob and Annamaria Roudon, Jim and June Smith.
 
-The original owners retired in 2003 and the winery was purchased by Annette and David Hunt, who were joined in 2006 by Al and Diane Drewke.
-In 2011 the Hunts left the partnership to found [Skov](Skov), which has since closed.
+**1978:** Moved into 10,000 case facility near Scotts Valley. Facility also housed Pelican Ranch winery before their move to Santa Cruz.
 
-The estate [Annamaria's Vineyard](Annamaria's-Vineyard)was sold separately to a long time employee, Cesar Ramirez.
+**2003:** Original owners retired. Winery purchased by Annette and David Hunt.
 
-Their tasting room is open on Saturdays from Noon to 4:30
+**2006:** Al and Diane Drewke bought half the winery and took over leadership. Hired Brandon Armitage as winemaker.
+
+**2011:** Hunts left partnership to found Skov (since closed).
+
+**Recent:** Relocated production to San Carlos facility. Opened tasting room in downtown Saratoga.
+
+Estate vineyard Annamaria's Vineyard sold separately to longtime employee Cesar Ramirez.
 
 ## Wines
 
-Some of Roudon-Smith's wines from the early days still hold up well today; 30 years later the 1978 Sonoma Cabernet showed very well. These days most of the wines are made with fruit sourced from outside the AVA, though the winery continues to make Santa Cruz Mountains Pinot Noir and Chardonnay. The Santa Cruz Mountains Pinot Noir was a Gold Medal winner at the 2009 SF Chronicle Wine Competition.
+**Santa Cruz Mountains:**
+- Chardonnay (multiple vintages)
+- Pinot Noir (including Private Reserve)
+- Rosé
+- Merlot
+
+**Other regions:**
+- Santa Clara Valley: Zinfandel, Cabernet Sauvignon, Merlot
+- Santa Barbara County: Tempranillo
+- Central Coast wines
+- RSW Cuvée (Syrah, Grenache, Petit Sirah blend)
+
+## Awards
+
+**Gold Medal, SF Chronicle Wine Competition:**
+- 2013 Pinot Noir Private Reserve
+- 2014 Pinot Noir Private Reserve
+
+## Wine Club
+
+Three tiers with deliveries 3 times per year (2, 6, or 12 bottles). 20% savings on purchases, 30% within 30 days of releases.
+
+## Sources
+- [Roudon Smith Winery](http://www.roudonsmith.com/)
+- [Our Story - Roudon Smith](https://www.roudonsmith.com/our-story.html)
