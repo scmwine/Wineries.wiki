@@ -5,9 +5,9 @@
 | Owner | Otsuka Pharmaceutical Co. (Japan) |
 | CEO | John Olney (2026) |
 | Head Winemaker & COO | John Olney (2021-2026) |
-| Monte Bello Winemakers | Trester Goetting, Eric Baugher (former COO/Winemaker, departed) |
 | Monte Bello Assistant Winemaker | Lauren Lyall (promoted 2025, from Lab Manager) |
 | Lytton Springs Winemakers | Shauna Rosenblum, Michael Bairdsmith (since 2014) |
+| Former Monte Bello Winemakers | Trester Goetting (2022-2023 vintages, departed), Eric Baugher (COO/Winemaker 2016-2022) |
 | Monte Bello Address | 17100 Monte Bello Rd, Cupertino, CA 95014 |
 | Phone | (408) 867-3233 |
 | Web Site | http://www.ridgewine.com |
@@ -45,7 +45,9 @@ All with tasting rooms and event hosting.
 
 **2021:** John Olney named Head Winemaker & COO overseeing all operations.
 
-**2022:** Eric Baugher departed Ridge (moved to Merus, Gali Vineyards).
+**2022:** Eric Baugher departed Ridge (moved to Merus, Gali Vineyards). Trester Goetting joined as Monte Bello Winemaker (January 2022).
+
+**2024:** Trester Goetting departed Ridge (made 2022 and 2023 vintages).
 
 **2025:** Lauren Lyall promoted from Monte Bello Lab Manager to Assistant Winemaker.
 
@@ -54,8 +56,8 @@ All with tasting rooms and event hosting.
 ## Winemaking Team
 
 **Monte Bello:**
-- Trester Goetting, Winemaker
 - Lauren Lyall, Assistant Winemaker (promoted 2025)
+- John Olney oversees winemaking
 
 **Lytton Springs:**
 - Shauna Rosenblum, Winemaker (experienced in single-vineyard Zinfandel)
