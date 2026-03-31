@@ -3,41 +3,76 @@
 
 | Field | Details |
 | --- | --- |
-| Owners | |
-| Winemaker | |
-| Address | 205 Constitution Drive, Menlo Park, CA 94025 |
-| Phone | (650) 851-314 |
-| Web Site | [http://www.woodsidevineyards.com/](http://www.woodsidevineyards.com/) 
-| Email | [info@woodsidevineyards.com](mailto:info@woodsidevineyards.com) 
-| First Vintage | 1960. Bonded in 1963 |
-| Current production | 2000 Cases |
+| Founder | [Bob Mullen](people/BOB-MULLEN) (1926-2025) |
+| Original Co-founder | Bob Groetzinger (1957-) |
+| Former Owner | Bob Mullen (1970-2025) |
+| Current Owner | Jerold O'Brien / [Silver Mountain Vineyards](SILVER-MOUNTAIN-VINEYARDS) (2025) |
+| Former Address | 205 Constitution Drive, Menlo Park, CA 94025 |
+| Phone | (650) 851-3144 |
+| First Vintage | 1960 |
+| Bonded | 1963 |
+| Production | ~2,000 cases |
+| Status | Sold to Silver Mountain (August 2025) |
+| AVA | Santa Cruz Mountains |
 
 ## History
 
-In 1884 a San Francisco attorney named Emmett Rixford planted 40 acres in the Santa Cruz Mountains near the town of Woodside. The story goes that the original cuttings were sourced from Chateau Margaux in France. The vineyard was named La Questa and soon became famous for the quality of its cabernets.
+**1884:** San Francisco attorney [Emmett Rixford](EMMET-RIXFORD) planted 40 acres near Woodside. Original cuttings reportedly sourced from Chateau Margaux in France. The vineyard was named La Questa and became famous for quality Cabernets.
 
-Following Rixford's death the vineyard fell into disrepair. He was succeded by two sons who had neither the knowledge or the vision to maintain the business. For a while the vineyard was managed by [Rusty Ray](Rusty-Ray), before finally being subdivided and used for housing.
+Following Rixford's death, the vineyard fell into disrepair. His two sons lacked the knowledge and vision to maintain the business. The vineyard was managed briefly by [Rusty Ray](RUSTY-RAY), before being subdivided for housing.
 
-In 1957 Bob Groetzinger discovered a few vines in the gardens of a couple of the houses, around an acre in total. With the permission of the owners he began tending them and producing home-made wine from the fruit. In 1960 he was joined by his friend Bob Mullen. The following year Mullen purchased a nearby property which became the winery, and Woodside Vineyards was bonded in 1963.
+**1957:** Bob Groetzinger discovered about an acre of vines in gardens of houses on the former La Questa property. With owners' permission, he began tending them and producing home-made wine.
 
-Today the winery still manages that first acre, believed to be the oldest Cabernet Sauvignon vines anywhere in the USA, as well as 20 more vineyards scattered around the Woodside area. Production is limited to 2,000 cases by an agreement with the city.
+**1960:** Groetzinger joined by his friend [Bob Mullen](people/BOB-MULLEN). First vintage.
 
-In 2008 Bob, aged 82, sold the property including the winery building and its surrounding vineyard, but not the business. In 2009 the winery entered a partnership with Auto Vino, a car and wine storage facility in Menlo Park. The winery moved to their new premises in 2010.
+**1961:** Mullen purchased nearby property which became the winery.
+
+**1963:** Woodside Vineyards bonded.
+
+**1970:** Bob Mullen became owner.
+
+The winery managed that first acre (believed to be the oldest Cabernet Sauvignon vines in the USA), plus 20 more vineyards scattered around Woodside. Production limited to 2,000 cases by agreement with the city.
+
+**2008:** Bob Mullen (aged 82) sold the property including winery building and surrounding vineyard, but not the business.
+
+**2009:** Winery entered partnership with Auto Vino, a car and wine storage facility in Menlo Park.
+
+**2010:** Winery moved to Menlo Park premises.
+
+**August 2025:** After 63 years of continuous operation, Bob Mullen (age 99) sold Woodside Vineyards label, equipment, and inventory (90 barrels of 2024 and 2025 vintages) to Jerold O'Brien of [Silver Mountain Vineyards](SILVER-MOUNTAIN-VINEYARDS). Operations in San Carlos wound down; inventory and equipment transferred to Silver Mountain's Los Gatos winery.
+
+**November 2025:** [Bob Mullen](people/BOB-MULLEN) passed away at age 99.
 
 ## Wines
 
-Woodside produces several wines, all from locally grown fruit
-La Questa Cabernet Sauvignon is produced only in exceptional years solely from the La Questa Vineyard.
-Estate Cabernet Sauvignon
-Kings Mountain Cabernet Sauvignon
-Estate Zinfandel
-Estate Pinot Noir
-Estate Chardonnay
-Vintage Sparkling Wine
-There is also a NV "California Champagne" produced for Woodside by Weibel vineyard in the East Bay and an occasional blend called "Mikey's Rooftop"
-The winery also provides the sacramental wine for Woodside Village Church.
+All wines produced from locally grown fruit in the Woodside area:
 
-Links
+**Flagship:**
+- **La Questa Cabernet Sauvignon** - produced only in exceptional years solely from the oldest La Questa vines
 
-[Posts tagged with Woodside Vineyards on the scmwine blog](http://scmwine.blogspot.com/search/label/Woodside)
-[Interview with Bob Mullen on Reign Of Terroir](http://reignofterroir.com/2008/08/01/bob-mullen-woodside-vineyards-man-of-grace/)
+**Estate Wines:**
+- Estate Cabernet Sauvignon
+- Kings Mountain Cabernet Sauvignon
+- Estate Zinfandel
+- Estate Pinot Noir
+- Estate Chardonnay
+
+**Other:**
+- Vintage Sparkling Wine
+- "Mikey's Rooftop" (occasional blend)
+
+The winery also provided sacramental wine for Woodside Village Church.
+
+## Related Entries
+
+- [Bob Mullen](people/BOB-MULLEN) - founder/owner (1926-2025)
+- [Silver Mountain Vineyards](SILVER-MOUNTAIN-VINEYARDS) - acquired label 2025
+- [Emmett Rixford](EMMET-RIXFORD) - La Questa vineyard founder (1884)
+- [Rusty Ray](RUSTY-RAY) - managed vineyard post-Rixford
+
+## Sources
+
+- [Woodside Vineyards sells label to Silver Mountain - The Almanac](https://www.almanacnews.com/woodside/2025/08/13/woodside-vineyards-sells-label-to-silver-mountain/)
+- [At age 99, Bob Mullen moves on from Woodside Vineyards - InMenlo](https://inmenlo.com/2025/08/14/woodside-vineyards-is-sold-to-silver-mountain-vineyards/)
+- [Woodside wine pioneer Mullen dies at 99 - The Almanac](https://www.almanacnews.com/food/2025/11/28/woodside-wine-pioneer-mullen-dies-at-99/)
+- [Silver Mountain Acquires Woodside Vineyards - Edible Monterey Bay](https://ediblemontereybay.com/blog/silver-mountain-acquires-woodside-vineyards/)
