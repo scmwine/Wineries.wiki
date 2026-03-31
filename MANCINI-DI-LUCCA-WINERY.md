@@ -6,7 +6,7 @@
 | Winemaker | |
 | Address | 1480 E MAIN AVE, MORGAN HILL, CA  95037-3201 |
 | Phone | |
-| Web Site | [https://www.mdlwines.com](https://www.mdlwines.com) |
+| Web Site |
 | Email | [purchase@mdlwines.com](mailto:purchase@mdlwines.com) |
 | First Vintage | |
 | Current Production | |

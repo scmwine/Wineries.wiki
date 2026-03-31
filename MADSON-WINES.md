@@ -13,6 +13,16 @@
 | CA ABC License | 638647 (Active) |
 | First Issued | 10/07/2022 |
 
-## History
+## Overview
+Winemaker: Cole Thomas. Tribute to paternal grandmother's maiden name (Danish origin). Tasting room in Santa Cruz.
+
+## Philosophy
+"Tribute to each of our pursuits of happiness, our journeys through life, and finding belonging."
+
+Carbon offset program available.
 
 ## Wines
+Current releases, magnums available.
+
+## Wine Club
+Available with quarterly shipments.

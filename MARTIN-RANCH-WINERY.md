@@ -1,26 +1,33 @@
 # Martin Ranch
 
-[http://www.martinranchwinery.com](http://www.martinranchwinery.com)
 | Owners | Dan and Thérèse Martin |
 | --- | --- |
 | Winemaker | Dan Martin, Thérèse Martin |
 | Address | 6675 Redwood Retreat Road, Gilroy |
 | Phone | (408) 842-9197 |
-| Web Site |
+| Web Site | http://www.martinranchwinery.com |
+| Tasting Hours | 1st & 3rd weekends monthly: Fri-Sat-Sun 12pm-5pm |
 | Email |
 | First Vintage | 2002 |
 | Current Production |
 
-Background
+## Vineyard
+17-acre Thérèse Vineyard estate in southern tip of Santa Cruz Mountains AVA, formerly known as [Harvest Moon vineyard](Harvest-Moon-vineyard). Organic garden, pond, member seating areas. Eastern foothills of Santa Cruz Mountains.
 
-Martin Ranch makes Cabernet Sauvignon and Syrah from their 17 acre Thérèse Vineyard, formerly known as the [Harvest Moon vineyard](Harvest-Moon-vineyard), in the southern tip of the Santa Cruz Mountains AVA. There are two distinct labels since both husband and wife are winemakers; hers isThérèse Vineyardswhile his isJ.D. Hurley.
+## Winemaking
+Two distinct labels: **Thérèse Vineyards** (Thérèse Martin) and **J.D. Hurley** (Dan Martin).
 
 ## Wines
+Award-winning wines including:
+- Cabernet Sauvignon (estate)
+- Syrah (estate)
+- Chardonnay
+- Malbec
+- Pinot Noir
+- 15+ varietals of red and white wines
 
-2004 Martin Ranch Winery Syrah Thérèse Vineyards
+## Wine Club
+Members encouraged to pack picnic and enjoy estate. No reservations needed except for groups of 6+.
 
-Some brett on the nose and palate, but it's not overpowering. Beyond that there's a floral nose and a core of sour cherry. Good acidity and nice tannins on the finish. Reasonable value at $21 (Whole Foods). The only downside is that they've decided to use those annoying oversized, heavy bottles that don't fit a standard wine rack.
-
-Links
-
-[http://wine.appellationamerica.com/wine-review/487/Martin-Ranch-Tango.html](http://wine.appellationamerica.com/wine-review/487/Martin-Ranch-Tango)
+## J.D. Hurley Coffee Roasting Co.
+Dan Martin also hand-roasts specialty single-origin coffee beans.

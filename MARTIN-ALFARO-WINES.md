@@ -1,10 +1,9 @@
 # Martin Alfaro
 
-[Richard Alfaro](Richard-Alfaro)and [Joe Martin](Joe-Martin) [Joe Martin](Joe-Martin) [http://www.martinalfaro.com](http://www.martinalfaro.com)
 | Field | Details |
 | --- | --- |
-| Owners | |
-| Winemaker | |
+| Owners | [Richard Alfaro](Richard-Alfaro) and [Joe Martin](Joe-Martin) |
+| Winemaker | [Richard Alfaro](Richard-Alfaro) and [Joe Martin](Joe-Martin) |
 | Address | 420 Hames Road, Corralitos, CA 95076 |
 | Phone | (831) 728-5172 Office | (831) 761-1174 Tasting Appointments |
 | Web Site | |
