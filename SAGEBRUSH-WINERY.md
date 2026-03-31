@@ -1,14 +1,13 @@
 # Sagebrush Winery
 
-| Owners | Thom Gallie |
+| Field | Details |
 | --- | --- |
-| Winemaker | Thom Gallie |
+| Owner/Winemaker | Thom Gallie |
 | Address | 25330 Hutchinson Road, Los Gatos, CA 95033 |
 | Phone | (408) 206-1449 |
-| Web Site | None |
-| Email |
-| First Vintage |
-| Current production | Believed closed |
+| Status | **Closed** |
+| Active Period | Early 2000s |
 
-Sagebrush Winery appears to have been active in the early 2000s.
-Tax and licensing records from 2007 suggest that the property has been sold and the new owner intends to trade as [Forty Stump](Forty-Stump).
+## History
+
+Active in the early 2000s. Tax and licensing records from 2007 indicate property was sold and new owner intended to trade as [Forty Stump](FORTY-STUMP).

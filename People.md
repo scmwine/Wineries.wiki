@@ -32,6 +32,7 @@ Notable winemakers, vineyard owners, and wine pioneers of the Santa Cruz Mountai
 - [Daniel Farber](Daniel-Farber)
 - [Roy "Bud" Fellom](Roy-Bud-Fellom)
 - [Dr. Thomas Fogarty](people/DR-THOMAS-FOGARTY) - Thomas Fogarty Winery (1934-2025)
+- [Prudy Foxx](people/PRUDY-FOXX) - Foxx Viticulture, vineyard consultant
 - [Nancy Freire](Nancy-Freire)
 
 ## G
