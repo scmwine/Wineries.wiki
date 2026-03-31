@@ -5,7 +5,7 @@
 | --- | --- |
 | Winemaker | Henry McHenry |
 | Address | 330 11th Street, Davis, CA 95616 |
-| Phone | (530)-756-3202 |
+| Phone | |
 | Web Site |
 | Email |
 | First Vintage |

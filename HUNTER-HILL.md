@@ -5,7 +5,7 @@
 | --- | --- |
 | Winemaker |
 | Address | 7099 Glen Haven Road, Soquel |
-| Phone | (831) 465-9294 |
+| Phone | |
 | Web Site |
 | Email |
 | First Vintage |
