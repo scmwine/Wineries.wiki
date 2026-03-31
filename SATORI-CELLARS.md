@@ -1,28 +1,60 @@
 # Satori Cellars
 
 ![Satori.jpg](images/Satori.jpg)
-| Owners | Tom & Sandy Moller |
+
+| Field | Details |
 | --- | --- |
-| Winemaker | Tomah |
+| Owners | Tom & Sandy Moller |
+| Winemaker | Tom Moller |
 | Address | 2100 Buena Vista Ave, Gilroy, CA 95020 |
 | Phone | (408) 848-5823 |
-| Web Site | [http://satoricellars.com/](http://satoricellars.com/) 
-| Email | [tom@satoricellars.com](mailto:tom@satoricellars.com) 
+| Website | https://satoricellars.com/ |
+| Email | tom@satoricellars.com |
 | First Vintage | 2006 |
-| Current Production |
-| Location |
+| Vineyard Size | 15 acres |
+| AVA | Santa Clara Valley |
+| Tasting | Saturday & Sunday 12pm-5pm |
 
 ## History
 
-Satori is apparently a Zen Buddhist term meaning “a taste of enlightenment”. It's also a contraction of the first names of owners Sandy, Tom and Riley Moller. Their 15 acre vineyard is planted with Cabernet Sauvignon, Merlot, Zinfandel and Petite Sirah; they also purchase fruit from the nearby [Fratelli](Fratelli)and [Dorcich](Dorcich-Vineyard---Uvas-Canyon)vineyards, as well as Chardonnay from Monterey and a Cabernet Sauvignon grown and produced in Washington's Walla Walla Valley.
+**1993:** Tom Moller bought a prune orchard in Gilroy.
+
+**1995:** Tore out diseased trees and waited five years before choosing another crop.
+
+**2006:** First vintage as Satori Cellars, a boutique family-run estate winery.
+
+## Name Origin
+
+“Satori” is both a Zen Buddhist term meaning “a taste of enlightenment” and a contraction of the family names: **SA**ndy, **TO**m, and **RI**ley Moller.
+
+## Vineyard
+
+15-acre estate vineyard planted with:
+- Cabernet Sauvignon
+- Cabernet Franc
+- Merlot
+- Zinfandel
+- Petite Sirah
+- Syrah
+
+Also sources fruit from nearby vineyards including [Fratelli](FRATELLI) and [Dorcich](DORCICH-FAMILY-VINEYARDS), plus Chardonnay from Monterey.
 
 ## Wines
 
-2007 Chardonnay of the Pink Ray, Monterey County $18
-2006 Estate Cabernet Sauvignon of the Blue Hand, Santa Clara Valley $32
-2006 Estate Merlot of the Violet Flame, Santa Clara Valley $25 (80 cases)
-2006 Estate Petite Sirah Ha-Ha, Santa Clara Valley $33 (185 cases)
-2006 Estate ZenZin, Santa Clara Valley $28 (110 cases)
-2006 Hallelujah Cabernet Sauvignon, Walla Walla Valley, WA $30
-2006 Oh-So Zin, Fratelli Vineyard, Santa Clara Valley $25 (160 cases)
-2006 Ta-Da Syrah, Dorcich Vineyard, Santa Clara Valley, $25 (75 cases)
+Focus on award-winning estate-grown reds including Merlot, Zinfandel, Cabernet Sauvignon, Cabernet Franc, Syrah, and Petite Sirah.
+
+**Wine names feature whimsical Zen-inspired titles:**
+- Estate Cabernet Sauvignon "of the Blue Hand"
+- Estate Merlot "of the Violet Flame"
+- Estate Petite Sirah "Ha-Ha"
+- Estate Zinfandel "ZenZin"
+- Fratelli Vineyard Zinfandel "Oh-So Zin"
+- Dorcich Vineyard Syrah "Ta-Da"
+- Chardonnay "of the Pink Ray" (Monterey County)
+
+## Sources
+
+- [Satori Cellars](https://satoricellars.com/)
+- [Our Story - Satori Cellars](https://satoricellars.com/our-story/)
+- [The Biz Beat: Satori Cellars in Gilroy makes magical wine - San Jose Spotlight](https://sanjosespotlight.com/the-biz-beat-satori-cellars-in-gilroy-serves-award-winning-wines/)
+- [Satori Cellars - Wineries of Santa Clara Valley](https://www.santaclarawines.com/wineries-feed/satori-cellars)
