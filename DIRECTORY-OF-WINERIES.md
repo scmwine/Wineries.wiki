@@ -147,7 +147,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - [Cinnabar](CINNABAR)
 - [Claire Hill](CLAIRE-HILL-WINES)
 - Cliff Lede (Napa)
-- [Clos LaChance](CLOS-LACHANCE)
 - Clos Richard
 - [Clos Tita](CLOS-TITA)
 - Cloudstone
@@ -161,7 +160,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Concannon Vineyard (Livermore)
 - [Congress Springs](CONGRESS-SPRINGS)
 - [Conrado](CONRADO-CELLARS)
-- [Conrado Cellars](CONRADO-CELLARS)
 - Continental Divide Winery
 - [Cooper Garrod](COOPER-GARROD-VINEYARDS)
 - Cooper Wells
@@ -238,7 +236,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Eden Estate Wines
 - Edgewater
 - [El Vaquero](EL-VAQUERO-WINERY)
-- [el vaquero winery](EL-VAQUERO-WINERY)
 - Eleanor Grace Vineyards
 - Eleven Eleven
 - Elkins Wines
@@ -247,7 +244,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - [EmmaLily](EMMALILY-VINEYARDS)
 - End of the Vine
 - End of the Vine Selections
-- End of Vine
 - Enfield Wine Co. (Napa)
 - Entwine
 - [Equinox Wines](EQUINOX)
@@ -271,7 +267,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Folkway
 - Foot of the Bed Cellars
 - [Fortino](FORTINO-WINERY)
-- [Fortino Winery](FORTINO-WINERY)
 - [Four Gates](FOUR-GATES)
 - Frank's
 - Fred Livingston
@@ -328,7 +323,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - [Hollow Wines](HOLLOW-WINES)
 - Holman Cellars
 - [Home made](Home)
-- [Homemade](Home)
 - [House Family Vineyards](HOUSE-FAMILY-VINEYARDS)
 - Hubba Wines
 - Huening Family Winery
@@ -397,10 +391,8 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - La Madrona
 - La Marea
 - [La Nebbia](LA-NEBBIA)
-- [la nebbia winery](LA-NEBBIA)
 - [La Rusticana d'Orsa](LA-RUSTICANA-D'ORSA)
 - [La Vida Bella](LA-VIDA-BELLA-VINEYARD)
-- [La Vida Bella Vineyard](LA-VIDA-BELLA-VINEYARD)
 - [La Vie Dansante Wines](LA-VIE-DANSANTE-WINES)
 - Lady of the Sunshine
 - Lago Lomita
@@ -420,7 +412,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Lilo Vineyard
 - Lindeman's
 - [Lion Ranch](LION-RANCH)
-- Lion Ranch Vineyards and Winery
 - Lion's Ridge Vineyards
 - Lionhead Estate
 - Lions Peak
@@ -453,7 +444,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - [Maison Areion](MAISON-AREION)
 - Makasi
 - [Mann Cellars](MANN-CELLARS)
-- [Mann Wines](MANN-CELLARS)
 - Mannstand Vineyards
 - Manresa
 - MarBeso
@@ -490,7 +480,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Miller Wine Works
 - [Miramar Vineyards](MIRAMAR-VINEYARDS)
 - [Mirassou Cellars](MIRASSOU-WINERY)
-- [Mirassou Vineyards](MIRASSOU-WINERY)
 - Mixed Bag Wines
 - Mixed Bag Wines Pinot Noir
 - MJA Vineyards
@@ -528,7 +517,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Nella Terra Cellars
 - New World Kosher
 - [Nicholson Ranch](NICHOLSON)
-- [Nicholson Vineyards](NICHOLSON)
 - Nina 26
 - Nom de Guerre
 - Nonno's Italian Cafe
@@ -569,7 +557,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 ## P
 
 - [P & V Winery](P-&-V-WINERY)
-- P&V Winery
 - [P. M. Staiger](P-&-M-STAIGER)
 - [Page Mill Winery](PAGE-MILL-WINERY)
 - Pancholy
@@ -625,7 +612,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Rains-Kingston
 - Rancho Diablo
 - [Rapazzini](RAPAZZINI-WINERY)
-- [Rapazzini Winery](RAPAZZINI-WINERY)
 - Rayfield Family Cellars
 - Read Holland
 - Red Setter Vineyards
@@ -643,7 +629,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - [Ridge](BLACK-RIDGE)
 - River Crest Vintners
 - [River Run](RIVER-RUN-VINTNERS)
-- [River Run Vineyards](RIVER-RUN-VINTNERS)
 - Roach Vineyards
 - Road 31 Wine Co.
 - [Roberts Ranch](ROBERTS-RANCH-VINEYARDS)
@@ -651,14 +636,12 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - [Ross Vineyards & Winery](ROSS-VINEYARDS)
 - [Rosscienda Vineyard](ROSSCIENDA-VINEYARD)
 - [Roudon Smith](ROUDON-SMITH)
-- [Roudon Smith Winery](ROUDON-SMITH)
 - Rough & Tumble
 - Roule Vineyards
 - Rowland Cellars
 - Rowland Tebb
 - Rubin and Spetzler
 - [Russian Ridge](RUSSIAN-RIDGE-WINERY)
-- [Russian Ridge Winery](RUSSIAN-RIDGE-WINERY)
 
 ## S
 
@@ -720,7 +703,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - [Solis Winery](SOLIS-WINERY)
 - [Sones Cellars](Michael-Sones)
 - [Sonnet](SONNET)
-- [Sonnet Wine Cellars](SONNET)
 - [Soquel Vineyards](SOQUEL)
 - Sotto Family Cellars
 - Souverain
@@ -758,7 +740,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 ## T
 
 - Tannura
-- Tass
 - [Tass Vineyard & Winery](TASS-VINEYARD-&-WINERY)
 - Terah Wine Co.
 - Terrane
@@ -863,7 +844,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Wonderwerk x Mas Vino Please
 - Woodenhead
 - [Woodside Farm Vineyard](WOODSIDE)
-- [Woodside Vineyards](WOODSIDE)
 - Wrath No Fault
 - Wrights Station
 
