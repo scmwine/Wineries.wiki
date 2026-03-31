@@ -79,6 +79,7 @@ Notable winemakers, vineyard owners, and wine pioneers of the Santa Cruz Mountai
 - [Daniel Shaw](Daniel-Shaw)
 - [Paul and Marjorie Staiger](Paul-and-Marjorie-Staiger)
 - [Dick Stark](Dick-Stark)
+- [Ken Swegles](people/KEN-SWEGLES) - Rhizos Viticulture, Madson Wines
 - [Nancy and Eddy Szyjewicz](Nancy-and-Eddy-Szyjewicz)
 
 ## W
