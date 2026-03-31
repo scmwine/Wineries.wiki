@@ -5,7 +5,7 @@
 | Winemaker | Rudolph Family |
 | Address | 13435 Chaparral Road, Morgan Hill, CA 95037 |
 | Phone | (408) 778-8512 (between 8am-5pm PST) |
-| Web Site | [http://www.milagrovina.com/](http://www.milagrovina.com/) 
+| Web Site | 
 | Email | [winesales@milagrovina.com](mailto:winesales@milagrovina.com) 
 | First Vintage | 2008 |
 | Current production |

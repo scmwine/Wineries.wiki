@@ -6,7 +6,7 @@
 | Winemaker | |
 | Address | 1645 SAN PEDRO AVE, MORGAN HILL, CA  95037-9667 |
 | Phone | (408) 779-7389 |
-| Web Site | [https://siliconvalleywineries.com/morgan-hill-cellars](https://siliconvalleywineries.com/morgan-hill-cellars) |
+| Web Site |
 | Email | |
 | First Vintage | |
 | Current Production | |

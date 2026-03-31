@@ -1,6 +1,5 @@
 # Mount Eden
 
-[http://www.mounteden.com](http://www.mounteden.com/) [Martin Ray](Martin-Ray))
 | Owners | Jeffrey Patterson |
 | --- | --- |
 | Winemaker | Jeffrey Patterson 1981 - present |
@@ -11,9 +10,10 @@
 | Fred Peterson |
 | Address | 22020 Mt. Eden Road, Saratoga, CA 95070-9729 |
 | Phone | (888) 865-9463 |
-| Web Site |
+| Web Site | http://www.mounteden.com |
+| Tasting Hours | By appointment only, Mon-Fri (groups of 6 or fewer, 21+) |
 | Email |
-| First Vintage | 1972 (previously |
+| First Vintage | 1972 (previously [Martin Ray](Martin-Ray), founded 1945) |
 | Current production |
 
 Mount Eden Vineyards was originally founded by the legendary Martin "Rusty" Ray. In the years after Prohibition, he began producing 100% varietal wines (though it has been suggested that the Pinot Noir vineyards he planted may also have included a small amount of Petite Sirah) which he believed could rival the best that the Old World had to offer. In 1942 sold the Paul Masson winery to Seagrams and with the proceeds purchased "his mountain", which he planted with Pinot Noir and Chardonnay, and later Cabernet Sauvignon. He built a winery at the top of the mountain, reachable only via a long, winding road and behind locked gates. During the 1960s Ray attempted to expand, but ended up being sued by his creditors and the investors eventually took over the entire estate. One version of the story is documented in Ray's biography,Vineyards in the Sky.

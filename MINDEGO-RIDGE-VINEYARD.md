@@ -13,6 +13,19 @@
 | CA ABC License | 616892 (Active) |
 | First Issued | 07/27/2020 |
 
-## History
+## Overview
+Owners: David & Stacey Gollnick. Winemaker: Ehren Jordan (Failla, former Turley Wine Cellars, Neyers Vineyards, SF Chronicle 2008 Winemaker of the Year).
+
+10-acre Santa Cruz Mountains vineyard on south-facing, shale-laced slope 8 miles from Pacific. Marine-influenced mountain terroir.
+
+## Winemaking
+100% estate grown, single vineyard wines. Small lot production with minimal intervention.
 
 ## Wines
+- **Pinot Noir** - Estate-grown Santa Cruz Mountains
+- **Chardonnay** - Estate-grown Santa Cruz Mountains
+
+Current releases: 2017 & 2018 Pinot Noir ($48-$58), 2018 Chardonnay ($48)
+
+## Allocation Program
+Members enjoy access to pre-release and library wines.
