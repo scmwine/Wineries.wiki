@@ -11,7 +11,7 @@
 | Current Production | |
 
 ## Overview
-Lexington is a brand owned by Thomas Fogarty Winery, producing wines from Gist Ranch Estate in the Santa Cruz Mountains.
+Lexington is a brand owned by [Thomas Fogarty Winery](THOMAS-FOGARTY), producing wines from Gist Ranch Estate in the Santa Cruz Mountains.
 
 ## Wines
 - **2022 Gist Ranch Estate 'Apex'** - $125

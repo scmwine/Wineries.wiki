@@ -26,6 +26,10 @@ The estate covers 325 acres at 2,000 feet elevation, with 25 acres planted prima
 ## Viticulture Innovation
 In the mid-1980s, the winery pioneered trellising systems in the Santa Cruz Mountains. When first planted, vineyards in the region were "California sprawl" with no trellising, yielding only 1 ton per acre. Introduction of proper trellising raised yields to 3-4 tons per acre while improving fruit quality, particularly for Chardonnay.
 
+## Brands
+- Thomas Fogarty Winery
+- [Lexington](LEXINGTON) - Estate wines from Gist Ranch
+
 ## Wines
 
 Links
