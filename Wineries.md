@@ -76,7 +76,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 
 ### B
 
-- [BALMASEDA WINERY](BALMASEDA-WINERY)
+- [BALMASEDA WINERY](BALMASEDA-WINERY) ⚫
 - [BAREBOTTLE BREWING COMPANY](BAREBOTTLE-BREWING-COMPANY) ✅
 - [BARGETTO](BARGETTO) ✅
 - [BARTERRA](BARTERRA) ✅

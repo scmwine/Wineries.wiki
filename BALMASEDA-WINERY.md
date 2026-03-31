@@ -1,24 +1,26 @@
-# Balmaseda Winery
+# Balmaseda Winery / Pandol Wines
 
-![external image image003.jpg](http://pandolwines.com/index_files/image003.jpg)
-[http://pandolwines.com/](http://pandolwines.com/) [Map](http://maps.google.com)
-| Owners | Pandol Family |
+| Field | Details |
 | --- | --- |
+| Owners | Pandol Family |
 | Winemaker | Jenny Pandol |
-| Address | 821 Hanover St. | Santa Cruz, Ca 95062 |
-| Phone | 831-466-9493 |
-| Web Site |
-| Email |
+| Address | 821 Hanover St, Santa Cruz, CA 95062 |
+| Phone | (831) 466-9493 |
+| Web Site | |
+| Email | |
 | First Vintage | 2006 |
-| Current production |
-| Location |
+| Last Vintage | ~2014 |
+| Current Production | CLOSED |
 
 ## History
 
-Winemaker Jenny Pandol has been making small quantities of Santa Cruz Mountains Pinot Noir since 2005.
-The winery is currently applying for the necessary licenses and the first commercial release is planned for summer of 2010.
+Winemaker Jenny Pandol made small quantities of Pinot Noir from various AVAs from 2012-2014.
+
+First vintage 2006. The winery applied for licenses with plans for first commercial release in summer 2010.
+
+Facebook page last updated in 2018. Appears to have ceased operations.
 
 ## Wines
 
-Pandol '06 Pinot Noir Schultze Family Vineyard
-Pandol '08 Pinot Noir Alfaro Family Vineyard
+- Pandol '06 Pinot Noir Schultze Family Vineyard
+- Pandol '08 Pinot Noir Alfaro Family Vineyard
