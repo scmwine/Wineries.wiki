@@ -5,9 +5,9 @@
 | --- | --- |
 | Winemaker | Alan Andersen |
 | Address | 830 Memory Lane, Boulder Creek, CA 95006 |
-| Phone | (831) 345-8225 |
-| Web Site | [http://www.andersenvineyards.com](http://www.andersenvineyards.com/) 
-| Email | [alan@andersenvineyards.com](mailto:alan@andersenvineyards.com) 
+| Phone | |
+| Web Site | |
+| Email | | 
 | First Vintage | 2000 |
 | Current production | 250 Cases |
 

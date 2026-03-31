@@ -281,7 +281,6 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 ### M
 
 - [M. Marion and Co.](M.-Marion-and-Co.)
-- [MADSEN](MADSEN) ✅
 - [MADSON WINES](MADSON-WINES) ✅
 - [MANCINI DI LUCCA WINERY](MANCINI-DI-LUCCA-WINERY) ✅
 - [MANN CELLARS](MANN-CELLARS) ✅

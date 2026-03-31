@@ -1,15 +1,15 @@
 # Alicats Winery
 
-| Owners | Alessio and Cathy Carli |
+| Field | Details |
 | --- | --- |
-| Winemaker |
+| Owners | Alessio and Cathy Carli |
+| Winemaker | Alessio Carli |
 | Address | 10 Nash Road, Hollister, CA 95023 |
-| Phone | (831) 636-7311 |
-| Web Site | [http://alicatswinery.com](http://alicatswinery.com) 
-| Email | [contact@alicatswinery.com](mailto:contact@alicatswinery.com) 
+| Phone | |
+| Web Site | |
+| Email | |
 | First Vintage | 2005 |
-| Current production |
-| Location |
+| Current Production | |
 
 ## History
 

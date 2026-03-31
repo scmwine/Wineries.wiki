@@ -6,7 +6,7 @@
 | Winemaker | |
 | Address | 1480 E MAIN AVE, MORGAN HILL, CA  95037-3201 |
 | Phone | |
-| Web Site | [http://www.anders-lane.com](http://www.anders-lane.com) |
+| Web Site | |
 | Email | |
 | First Vintage | |
 | Current Production | |
