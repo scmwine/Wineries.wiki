@@ -1,18 +1,30 @@
-# Fellom Ranch
+# Fellom Ranch Vineyards
 
-Owners: Roy "Bud" Fellom
-Winemaker: Roy "Bud" Fellom
-17075 Montebello Road, Cupertino
-(408) 741-0206
-[http://www.fellom.com](http://www.fellom.com)
+| Field | Details |
+| --- | --- |
+| Founder | Senator Roy Fellom (1928) |
+| Owner/Winemaker | Roy "Bud" Fellom |
+| Address | 17075 Montebello Road, Cupertino, CA |
+| Phone | (408) 741-0206 |
+| Web Site | http://www.fellom.com |
+| Email | Bfellom@gmail.com |
+| First Vintage | 1987 (bonded) |
+| Current Production | |
+| Estate Vineyard | 12 acres, Montebello Ridge |
 
-Background
-
-Fellom Ranch was founded in 1928 by Senator Roy Fellom. The land was already planted with vines, but prohibition was in effect at the time. According to reports the vines were tended by local families who harvested the grapes for their own use as payment. The 12 acre vineyard was eventually largely replanted and in 1987 the winery became bonded to sell wines.
+## History
+Founded 1928 by Senator Roy Fellom. Land already planted with vines, but Prohibition was in effect. Vines tended by local families who harvested grapes for own use as payment. 12-acre vineyard largely replanted. Bonded to sell wines in 1987.
 
 ## Wines
+**Santa Cruz Mountains (Estate):**
+- 2019 Cabernet Sauvignon (Montebello Ridge Estate) - Field blend: 85% Cab Sauv, 9% Cab Franc, 5% Merlot, 1% Petit Verdot. 24 months French oak. Gold Medal 2023 SF Chronicle.
 
-Fellom Ranch Cabernet Sauvignon,Montebello Ridge, Santa Cruz Mountains AVA
-Fellom Ranch Zinfandel, Saratoga Vineyard, Santa Clara Valley AVA
-Fellom Ranch Zinfandel Port, Saratoga Vineyard,Santa Clara Valley AVA
-Fellom Ranch Chardonnay, Russian River Valley AVA
+**Santa Clara County:**
+- 2018 Zinfandel (Bellicitti Vineyard, Saratoga) - SOLD OUT
+- 2018 Cabernet Franc (Church Creek Vineyard) - Silver Medal
+
+**Other:**
+- 2022 Chardonnay (Russian River Valley, Sonoma) - 12 months French oak
+- 2023 Late Harvest Zinfandel (Lime Kiln Vineyard, Gabilan Mountains) - 23 months French oak
+
+Award: 2023 Zinfandel Silver Medal SF Chronicle 2026 Wine Competition.
