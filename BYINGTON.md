@@ -1,27 +1,43 @@
-# Byington![Byington.jpg](images/Byington.jpg)
+# Byington Vineyard & Winery
 
-[Andrew Brenkwitz](Andrew-Brenkwitz) [http://www.byington.com](http://www.byington.com)
-| Owners | Bill and Mary Byington |
+![Byington.jpg](images/Byington.jpg)
+
+| Field | Details |
 | --- | --- |
-| Winemaker |
+| Owners | Bill and Mary Byington |
+| Winemaker | Daniel Negueruela |
 | Address | 21850 Bear Creek Road, Los Gatos, CA 95033 |
 | Phone | (408) 354-1111 |
-| Web Site |
-| Email |
+| Web Site | https://www.byington.com |
+| Email | |
 | First Vintage | 1987 |
-| Current Production |
+| Current Production | |
 
 ## History
+Founded 1987 by Bill Byington, who established steel treating company in 1950s. Purchased 95-acre property in Santa Cruz Mountains in 1958. Estate includes 8 acres of Pinot Noir in Santa Cruz Mountains at elevations from 2,000 to 2,200 feet.
 
-Bill Byington founded a [Steel treating company](http://www.byingtonsteel.com/)in the 1950s. In 1958 he bought a 95 acre property in the Santa Cruz Mountains. The winery was established in 1987 and has a very nice facility on Bear Creek Road with an estate vineyard growing Pinot Noir. They also make Cabernet Franc and Cabernet Sauvignon from [Bates Ranch](Bates-Ranch)as well as several other wines and blends. The facility is used to host weddings and other events.
+Also owns 36-acre Tin Cross Vineyards in Alexander Valley (Cabernet Sauvignon, Chardonnay, Merlot, Cabernet Franc, Petit Verdot).
 
-While generally not spectacular, I've found their wines to be consistent, under-rated and decent value.
+Uses sustainable farming and biodynamic methods. Event venue for weddings and gatherings.
 
-Byington is also home to [Downhill Winery](DOWNHILL-WINERY), run by general manager [Frank Ashton](Frank-Ashton).
+Home to [Downhill Winery](DOWNHILL-WINERY), run by general manager [Frank Ashton](Frank-Ashton).
+
+## Winemaking
+Winemaker Daniel Negueruela. Focus on sustainability and minimal intervention.
 
 ## Wines
+**Santa Cruz Mountains:**
+- Pinot Noir (estate vineyard, 8 acres)
+- Chardonnay
 
-Chardonnay, Santa Cruz Mountains
-Cabernet Sauvignon, Bates Ranch
-Cabernet Franc, Bates Ranch
-Pinot Noir, Estate Vineyard
+**Alexander Valley (Tin Cross Vineyards):**
+- Cabernet Sauvignon
+- Merlot
+- Cabernet Franc
+- Petit Verdot
+
+Also sources from other regions including [Bates Ranch](Bates-Ranch).
+
+## Tasting Locations
+- Byington Estate (21850 Bear Creek Road, Los Gatos)
+- Madsen Tasting Room (Los Altos)

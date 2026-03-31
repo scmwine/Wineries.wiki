@@ -1,24 +1,31 @@
-# Chaine d'Or![Chaine_dOr.jpg](images/Chaine_dOr.jpg)
+# Chaine d'Or / Maison Areion
 
-[Paul Romero](Paul-Romero) [http://www.chainedor.com](http://www.chainedor.com) [Map](http://tinyurl.com/2vh3cp)
-| Owners | Jerry and Anne Anderson |
+![Chaine_dOr.jpg](images/Chaine_dOr.jpg)
+
+**Note: Domain now hosts Maison Areion (Nicolas Vonderheyden)**
+
+| Field | Details |
 | --- | --- |
-| Winemaker | Anne Anderson |
+| Original Owners | Jerry and Anne Anderson (1987-2007) |
+| Winemaker (2007) | Anne Anderson |
+| Transferred to | Paul and Stefania Romero (2007) |
 | Address | 140 Sunrise Drive, Woodside, CA 94062 |
-| Phone | 650 851 8977 |
-| Web Site |
-| Email |
+| Phone | 650-851-8977 |
+| Web Site | http://www.chainedor.com (now Maison Areion) |
+| Email | |
 | First Vintage | 1987 |
-| Current Production | 400 cases |
-| Location |
+| Current Production | 400 cases (as of 2007) |
 
-## History
+## History - Chaine d'Or
+Jerry and Anne Anderson planted grapes on Woodside estate in 1987. Anne was winemaker.
 
-Jerry and Anne Anderson first planted grapes on their Woodside estate in 1987. Jerry drove the tractor and did the heavy lifting, while Anne took charge of the winemaking.
+In 2007, Jerry and Anne retired. Management transferred to [Paul and Stefania Romero](Paul-Romero) of [Stefania Wine](Stefania-Wine).
 
-In 2007 Jerry and Anne decided to retire. Management of the winery was turned over to [Paul and Stefania Romero](Paul-Romero)of [Stefania Wine](Stefania-Wine). The Chaine d'Or label will continue to be made under their stewardship.
+**Current status unclear** - domain now hosts Maison Areion winery.
 
-## Wines
+## Maison Areion (current occupant of domain)
+Nicolas Vonderheyden, French vigneron and vineyard consultant operating in Woodside. Makes Cabernet Franc, Pinot Noir, Chardonnay, Cabernet Sauvignon.
 
-Estate Chardonnay
-Estate Cabernet Sauvignon
+## Wines (original Chaine d'Or)
+- Estate Chardonnay
+- Estate Cabernet Sauvignon
