@@ -19,6 +19,7 @@ By its nature a project like this can never be complete, but I hope that people 
 
 - [Wineries](Wineries) - Full list of wineries (includes all active winegrower licences as of 2026)
 - [Vineyards](Vineyards) - Vineyard directory
+- [Acreage](Acreage) - USDA statistics about acres planted by variety and county 
 - [Vintages](Vintages) - Vintage information 
 - [People](People) - Winemakers and owners 
 - [Maps](Maps) - Location maps
