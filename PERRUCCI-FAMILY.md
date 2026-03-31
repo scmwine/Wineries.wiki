@@ -1,16 +1,18 @@
 # Perrucci Family
 
 ![Perrucci.jpg](images/Perrucci.jpg)
-| Owners | The Perrucci Family |
+| Field | Details |
 | --- | --- |
-| Winemaker | Andy and Greg Perrucci |
-| Address | 15050 Kennedy Road, Los Gatos, California 95032 |
-| Phone | (408) 275-0550 (office) |
-| Web Site | [http://perruccifamily.com](http://perruccifamily.com) 
-| Email | [wines@perruccifamily.com](mailto:wines@perruccifamily.com) 
+| Owners | The Perrucci Family |
+| Winemakers | Andy and Greg Perrucci |
+| Address | 15050 Kennedy Road, Los Gatos, CA 95032 |
+| Phone | (408) 356-7247 |
+| Web Site | http://perruccifamily.com |
+| Email | wines@perruccifamily.com |
 | First Vintage | 2003 |
-| Current production | 600-800 cases |
-| Location |
+| Current Production | 600-800 cases (boutique, limited production) |
+| AVA | Santa Cruz Mountains |
+| Tasting | Not open to public; public events a few times per year |
 
 ## History
 
@@ -18,10 +20,31 @@ Don Perrucci had been a fruit farmer in the Santa Clara Valley prior to moving t
 
 The brothers also operate a vineyard consultancy business and a mobile bottling service.
 
+## Operations
+
+Boutique winery with family involvement in all aspects from vineyard to bottling.
+
 ## Wines
 
-Cabernet Sauvignon, Santa Cruz Mountains $34
-Sangiovese, Estate, Santa Cruz Mountains $28
-Merlot, Santa Cruz Mountains $28
-Syrah, Santa Cruz Mountains $28
-Chardonnay, Santa Cruz Mountains $30
+**Estate Wines:**
+- Cabernet Sauvignon, Santa Cruz Mountains
+- Sangiovese, Estate, Santa Cruz Mountains
+- **Cento** ("one hundred" in Italian) - 100% estate grapes red wine
+- Merlot, Santa Cruz Mountains
+- Syrah, Santa Cruz Mountains
+- Chardonnay, Santa Cruz Mountains
+
+Also sources from nearby vineyards including Regan Vineyard.
+
+## Recent Awards
+
+**2026 San Francisco Chronicle Wine Competition:** Double Gold Medal
+
+**2025 National Small Producer Wine Invitational (Libation Awards):** Gold Medal
+
+**2025 Sonoma Harvest Terroir Challenge:** 97 Points, Double Gold Medal, Best in Class, Best in AVA
+
+## Sources
+- [Perrucci Family Vineyard](https://www.perruccifamily.com/)
+- [Perrucci Family Vineyard - Yelp](https://www.yelp.com/biz/perrucci-family-vineyard-los-gatos)
+- [Perrucci Family Vineyard - Good Times Santa Cruz](https://www.goodtimes.sc/perrucci-family-vineyard/)

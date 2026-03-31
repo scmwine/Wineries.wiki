@@ -1,22 +1,57 @@
-# Picchetti
+# Picchetti Winery
 
-| Owners | Leslie Pantling |
+| Field | Details |
 | --- | --- |
-| Winemakers | Michael Bruzus | Jeff Ritchie |
-| Address | 13100 Montebello Road, Cupertino |
+| Owner | Leslie Pantling (since 1998) |
+| Winemakers | Michael Bruzus |
+| Address | 13100 Montebello Road, Cupertino, CA |
 | Phone | (408) 741-1310 |
-| Web Site | [http://www.picchetti.com](http://www.picchetti.com) 
-| Email | [info@picchetti.com](mailto:info@picchetti.com) 
-| First Vintage | 1998 (see below) |
-| Current production | 9000 cases |
+| Web Site | http://www.picchetti.com |
+| Email | info@picchetti.com |
+| Original Bonding | 1896 (BW 148) |
+| Current Lease | 1998 (Leslie Pantling) |
+| Current Production | 9,000 cases annually |
+| AVA | Santa Cruz Mountains |
+| Tasting Hours | Daily 11am-4pm |
+| Additional Location | South Lake Tahoe tasting room |
 
 ## History
 
-The original Picchetti winery was bonded (BW 148) over a century ago in 1896. Vincenso and Secondo Picchetti purchased 160 acres of land and began farming Zinfandel, Carignane and Petite Sirah. Vincenso died in 1904 and was succeeded by two of his four sons - Antone and John. At first the ranch expanded to a peak of 500 acres of land, but with the coming of Prohibition they were forced to sell off acreage and some of the vineyards were replanted as fruit orchards. During the late 1950’s the ranch became unprofitable and commercial wine production stopped in 1963.
-In 1977 the ranch was sold to the Mid-Peninsula Open Space District. In 1982 it was leased to [Sunrise Winery](Sunrise-Winery)who operated until 1998.
+**1896:** Original Picchetti winery bonded (BW 148). Vincenso and Secondo Picchetti purchased 160 acres and began farming Zinfandel, Carignane and Petite Sirah.
 
-The present owner, Leslie Pantling took over the lease in 1998 and renamed it back to Picchetti Winery.
+**1904:** Vincenso died, succeeded by sons Antone and John. Ranch expanded to peak of 500 acres.
 
-Links
+**Prohibition:** Forced to sell acreage, vineyards replanted as fruit orchards.
 
-[http://picchettiwinery.stores.yahoo.net/history.html](http://picchettiwinery.stores.yahoo.net/history)
+**Late 1950s:** Ranch became unprofitable.
+
+**1963:** Commercial wine production stopped.
+
+**1977:** Ranch sold to Mid-Peninsula Open Space District.
+
+**1982-1998:** Leased to Sunrise Winery.
+
+**1998:** Leslie Pantling took over lease, renamed back to Picchetti Winery. Operates under lease from Midpeninsula Regional Open Space.
+
+## Wines
+
+Hand-crafted, award-winning wines:
+- Red wines
+- White wines
+- Sparkling wines
+- Dessert wines
+- Limited releases
+
+## Facilities
+
+- Tasting room (daily 11am-4pm)
+- Picnic grounds
+- Wine club
+- Event venue
+- South Lake Tahoe tasting room
+
+## Sources
+- [Picchetti Winery](http://www.picchetti.com)
+- [Picchetti Brothers Winery - Wikipedia](https://en.wikipedia.org/wiki/Picchetti_Brothers_Winery)
+- [Picchetti Winery - Silicon Valley Attractions](https://siliconvalleyattractions.com/attraction/picchetti-winery/)
+- [History - Picchetti Winery](https://www.picchetti.com/index.cfm?method=pages.showPage&pageid=178ea0ef-bd7c-b91a-0123-76d94530f776)
