@@ -1,42 +1,66 @@
-# Varner
+# Varner Wine
 
-[http://www.varnerwine.com](http://www.varnerwine.com)
-| Owners | Bob and Jim Varner |
+| Field | Details |
 | --- | --- |
-| Winemaker | Bob and Jim Varner |
+| Owners/Winemakers | Bob and Jim Varner (twin brothers) |
 | Address | 648 Menlo Avenue, Suite 5, Menlo Park, CA 94025 |
 | Phone | (650) 321-4894 |
-| Web Site |
-| Email |
-| First Vintage |
-| Current production | 2,000 cases |
+| Website | https://www.varnerwine.com |
+| Email | jv@varnerwine.com (Jim), bv@varnerwine.com (Bob) |
+| Founded | 1980 (planted Spring Ridge Vineyard) |
+| Production | ~2,000 cases |
+| Estate Vineyard | Spring Ridge Vineyard, Portola Valley |
+| AVA | Santa Cruz Mountains |
 
-In 1980, twin brothers Jim and Bob Varner began their labor of love when they planted [Spring Ridge Vineyard](Spring-Ridge-Vineyard)in Portola Valley in the northern part of the Santa Cruz Mountain Appellation. Spring Ridge is made up of several separate blocks of vines, each with its own microclimate and soil difference. The vineyard has been dry farmed since 1988. Insecticides have never been used. The grapes are hand-harvested only in the morning into small lug boxes to allow natural cooling of the juice.
+## History
 
-Bob works in the rows during each harvest, ensuring that sorting is done at the vine rather than at the winery. The wine is treated as naturally as possible, using indigenous yeast and malolactic bacteria from the vineyard. Rather than fining and filtering, the barrels are hand-racked and a hand-cranked barrel lifting device is used. With this method, the lees are not disturbed and the wine is clarified without filtration
+**1980:** Twin brothers Jim and Bob Varner planted [Spring Ridge Vineyard](SPRING-RIDGE-VINEYARD) in Portola Valley in the northern Santa Cruz Mountains. The vineyard is composed of several separate blocks, each with its own microclimate and soil differences.
 
-The Neely Chardonnay is a blend of Bob Varner's favorite barrels from the Home, Amphitheater and Bee blocks, named to recognize the owner of the property, Dr. Kirk Neely. Though the foil and label design are very similar, the Varner name doesn't actually appear anywhere on the label. The 2005 Neely vintage was designated "Holly's Cuvee", named after Dr. Neely's wife, Holly Myers, and introduced a Pinot Noir which was a blend of the "Hidden" and "Picnic" blocks.
+**1988:** Vineyard converted to dry farming. Insecticides have never been used.
 
-Wines which don't live up to their quality standards may occasionally be released under the "Spring Ridge Vineyard" label. As with the Neely label the design is similar but the Varner name doesn't appear anywhere on it.
+**2005:** Expanded production to include "Foxglove" label made with fruit from Edna Valley (San Luis Obispo) and Cabernet Sauvignon from Paso Robles.
 
-With the 2005 vintage they have expanded production to include a new label called "Foxglove" made with fruit from Edna Valley in San Luis Obispo, a source also favoured by Mount Eden. There is also a Cabernet Sauvignon from Paso Robles.
+**2021:** Wine & Spirits named Varner Chardonnay "Year's Best US Chardonnay."
 
-Recently the winery has attracted the attention of Robert Parker who has frequently rated the wines 90+, with the 2004 Neely and Home Vineyard each receiving 95 points.
+## Winemaking Philosophy
 
-## Wines
+Devoted to handmade, terroir-driven wines. Grapes are hand-harvested only in the morning into small lug boxes for natural cooling. Bob works in the rows during each harvest, sorting at the vine rather than at the winery.
 
-Varner Bee Block Chardonnay, Santa Cruz Mountain AVA
-Varner Ampitheater Block Chardonnay , Santa Cruz Mountain AVA
-Varner Home Vineyard Chardonnay, Santa Cruz Mountain AVA
-Varner Hidden Block Pinot Noir, Santa Cruz Mountain AVA
+Wine is treated as naturally as possible using indigenous yeast and malolactic bacteria from the vineyard. Barrels are hand-racked using a hand-cranked barrel lifting device, clarifying wine without fining or filtration.
 
-Neely Chardonnay, Santa Cruz Mountain AVA
-Neely Pinot Noir, Santa Cruz Mountain AVA
-Neely "Holly's Cuvee" Pinot Noir, Santa Cruz Mountain AVA
+## Labels & Vineyard Designations
 
-Spring Ridge Vineyard Chardonnay, Santa Cruz Mountain AVA
-Spring Ridge Vineyard Pinot Noir, Santa Cruz Mountain AVA
+**Varner Wine** (premium label):
+- **Home Block, Amphitheater Block, Bee Block** Chardonnay (Santa Cruz Mountains)
+- **Hidden Block, Picnic Block, Upper Picnic Block, Three Blocks** Pinot Noir (Santa Cruz Mountains)
+- Santa Barbara Chardonnay (El Camino Vineyard)
 
-Foxglove Chardonnay
-Foxglove Cabernet Sauvignon
-Foxglove Zinfandel
+**Neely** (named for property owner Dr. Kirk Neely):
+- Chardonnay: Blend of Bob's favorite barrels from Home, Amphitheater, and Bee blocks
+- Pinot Noir: Blend from Hidden and Picnic blocks
+- "Holly's Cuvée": Named for Dr. Neely's wife, Holly Myers
+
+**Spring Ridge Vineyard** (second label):
+- Wines that don't meet premium Varner standards
+
+**Foxglove** (value-oriented label):
+- Chardonnay (Central Coast)
+- Cabernet Sauvignon (Paso Robles)
+- Zinfandel
+
+## Recognition
+
+- Wine & Spirits: "Year's Best US Chardonnay" (2021)
+- Antonio Galloni (Vinous): Consistently 90+ scores
+- Eric Asimov (NY Times): Multiple Foxglove wines in "20 Wines Under $20"
+- Food & Wine: Foxglove in "50 Affordable Wines You Can Always Trust"
+- Robert Parker: Frequently rated 90+, with 2004 Neely and Home Vineyard each receiving 95 points
+
+## Related Entries
+
+- [Spring Ridge Vineyard](SPRING-RIDGE-VINEYARD) - estate vineyard
+- [Spring Ridge](SPRING-RIDGE) - second label
+
+## Sources
+
+- [Varner Wine](https://www.varnerwine.com/)

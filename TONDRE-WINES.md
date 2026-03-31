@@ -1,21 +1,31 @@
-# Tondré
+# Tondré Wines
 
-| Owners | Joe and Penny Alarid |
+| Field | Details |
 | --- | --- |
-| Winemaker | Anthony Craig |
-| Address |
-| Phone |
-| Web Site |
-| Email |
+| Owners | Joe and Penny Alarid |
+| Winemaker | Tony Craig (Anthony Craig) |
+| Vineyard Owner | Tondré Alarid (founder) |
 | First Vintage | 2003 |
-| Current production |
+| Production Location | [Silver Mountain](SILVER-MOUNTAIN-VINEYARDS) winery |
+| AVA | Santa Lucia Highlands |
 
 ## History
 
-Tondré Alarid, a vegetable farmer in the Salinas Valley, owned land in the Santa Lucia Highlands. He already had broccoli and lettuce fields, so when in 1997 he began planting Pinot Noir grapes, the family called it a grape field rather than a vineyard, and the name has stuck. At first the grapes were sold to [David Bruce](David-Bruce). When winemaker Anthony Craig left David Bruce he continued to take grapes from Tondré for his new employers. In 2003 he began to make small quantities of wine for the Alarid family to bottle under their own label.
+Tondré Alarid, a vegetable farmer in the Salinas Valley, owned land in the Santa Lucia Highlands with broccoli and lettuce fields.
 
-The wines are produced at the [Silver Mountain](SILVER-MOUNTAIN-VINEYARDS)winery in the Santa Cruz Mountains.
+**1997:** Began planting Pinot Noir grapes. The family called it a "grapefield" rather than a vineyard, and the name stuck. Initially sold grapes to [David Bruce](DAVID-BRUCE) Winery.
+
+**2003:** When winemaker Tony Craig left David Bruce, he continued sourcing grapes from Tondré for his new employers. Craig began making small quantities of wine for the Alarid family (Joe and Penny) to bottle under the Tondré label.
+
+The wines are produced at [Silver Mountain](SILVER-MOUNTAIN-VINEYARDS) winery in the Santa Cruz Mountains, where Craig is also winemaker.
 
 ## Wines
 
-Pinot Noir, Tondré Grapefield, Santa Lucia Highlands
+**Pinot Noir, Tondré Grapefield, Santa Lucia Highlands** - flagship wine from the estate "grapefield"
+
+## Related Entries
+
+- [Tony Craig](ANTHONY-CRAIG) - winemaker
+- [Silver Mountain](SILVER-MOUNTAIN-VINEYARDS) - production facility, Craig is winemaker
+- [Sonnet Wine Cellars](SONNET) - Craig's personal label
+- [Savannah-Chanelle](SAVANNAH-CHANELLE-VINEYARDS) - Craig is winemaker
