@@ -1,24 +1,30 @@
 # Hallcrest![Hallcrest.jpg](images/Hallcrest.jpg)
 
-[John Schumacher](John-Schumacher) [John Schumacher](John-Schumacher) [http://www.hallcrestvineyards.com](http://www.hallcrestvineyards.com/) [http://www.organicwineworks.com](http://www.organicwineworks.com/)
 | Field | Details |
 | --- | --- |
-| Owners | |
+| Founder | Chaffee Hall (1941) |
+| Current Owners | [John Schumacher](John-Schumacher) family (since 1987) |
 | Winemaker | |
-| Address | 379 Felton Empire Road, Felton |
+| Address | 379 Felton Empire Road, Felton, CA |
 | Phone | (831) 335-4441 |
 | Web Site | |
-| First Vintage | |
+| Email | |
+| First Vintage | 1946 |
 | Current Production | |
 
-Background
+## History
+Located at crest of small hill above old town of Felton. Retreat for Hall family until 1941 when Chaffee Hall (prominent San Francisco business attorney) planted first vineyard. Winery built 1945, first vintage 1946.
 
-From the [Hallcrest web site](http://www.hallcrestvineyards.com/)
-Hallcrest is at the crest of a small hill above the old town of Felton. It was a retreat for the Hall family until 1941 when Chaffee Hall, a prominent business attorney from San Francisco, acted on his obsession with wine and planted the first vineyard. The winery that is still in use today followed in 1945 with its first vintage in 1946. At the time, it was one of only three wineries in the Santa Cruz Mountains and the only one producing varietal wines from estate vineyards.
-Hallcrest gained a reputation for producing world class Cabernet Sauvignon and White Riesling.
-Chaffee Hall retired in the 1970s and the winery was taken over by a partnership who renamed it [Felton Empire](Felton-Empire).
-In 1987 John Schumacher and his family bought the Hallcrest site and restored the name “Hallcrest Vineyards”.
+One of only three wineries in Santa Cruz Mountains at the time, and only one producing varietal wines from estate vineyards.
 
-Hallcrest also produce true organic wines under theOrganic Wine Workslabel.
+Gained reputation for world-class Cabernet Sauvignon and White Riesling.
 
-The facility has also been home to several independent wineries, though currently only [Six Strings](Six-Strings)crush there.
+1970s: Chaffee Hall retired, winery taken over by partnership who renamed it [Felton Empire](Felton-Empire).
+
+1987: [John Schumacher](John-Schumacher) and family bought Hallcrest site and restored “Hallcrest Vineyards” name.
+
+## Organic Wine Works
+Hallcrest produces true organic wines under Organic Wine Works label.
+
+## Custom Crush
+Facility has been home to several independent wineries. Currently [Six Strings](Six-Strings) crushes there.
