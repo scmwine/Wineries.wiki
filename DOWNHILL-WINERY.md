@@ -1,19 +1,22 @@
-# Downhill
+# Downhill Winery
 
-Owner: Frank Ashton
-Winemaker: Frank Ashton
-16393 Bonnie Lane, Los Gatos, CA 95032
-(408) 358-8028
-[http://www.downhillwine.com](http://www.downhillwine.com/)
-[info@downhillwine.com](mailto:info@downhillwine.com)
+| Field | Details |
+| --- | --- |
+| Owner/Winemaker | Frank Ashton |
+| Address | 16393 Bonnie Lane, Los Gatos, CA 95032 |
+| Phone | (408) 358-8028 |
+| Web Site | |
+| Email | info@downhillwine.com |
+| First Vintage | |
+| Current Production | Small batches |
 
-Background
-
-Downhill is a small winery based in Los Gatos making small batches of wine with grapes from a variety of sources.
-Most of their wines are sourced from other regions and are priced under $20.
+## Overview
+Small winery based in Los Gatos. General manager at [Byington](BYINGTON), operates Downhill from Byington facilities.
 
 ## Wines
+Small-batch wines from variety of sources. Most wines sourced from other regions, priced under $20.
 
-2006[Peter Martin Ray](Peter-Martin-Ray-Vineyard)Chardonnay, Santa Cruz Mountains.
-2006 "Slippery Slope" Syrah & Grenache Blend, Santa Cruz Mountains
-2007 Pinot Noir Rose, Santa Cruz Mountains
+**Santa Cruz Mountains wines:**
+- Chardonnay ([Peter Martin Ray Vineyard](Peter-Martin-Ray-Vineyard))
+- "Slippery Slope" Syrah & Grenache Blend
+- Pinot Noir Rosé
