@@ -1,24 +1,33 @@
-![external image coterie.png](http://coteriecellars.com/images/coterie.png)
 # Coterie Cellars
 
-| Owners | Kyle Loudon & others |
+| Field | Details |
 | --- | --- |
+| Owners | Kyle Loudon & others |
 | Winemaker | Kyle Loudon |
-| Address | 1805 Little Orchard St, #110 | San Jose, CA 95125 |
+| Address | 885 West Julian St, San Jose, CA 95126 |
 | Phone | (408) 288-5553 |
-| Web Site | [http://www.coteriecellars.com](http://www.coteriecellars.com) 
-| Email | [info@coteriecellars.com](mailto:info@coteriecellars.com) 
+| Web Site | http://www.coteriecellars.com |
+| Email | info@coteriecellars.com |
 | First Vintage | 2007 |
-| Current production |
-| Location |
+| Current production | Small lots from tiny vineyard parcels |
+| Tasting Hours | Fri 5-8pm, Sat 1-5pm (reservations recommended) |
+
+## Overview
+Neighborhood winery near downtown San Jose, close to SAP Center and Historic Alameda. Converted warehouse into winery space.
 
 ## History
+Founded 2007. Owners previously part of group operating from Berkeley facility.
 
-A small winery that's opened up in Willow Glen, making Pinot Noir, Roussanne and Syrah from grapes purchased from the Russian River Valley and Santa Lucia Highlands. The owners used to be part of a group operating out of a facility in Berkeley. Very promising start; I hope to visit them soon.
+## Winemaking
+Berry-to-bottle handcrafted wines from tiny parcels within acclaimed vineyards. Non-interventional practices. Focus on expressing vineyard distinction.
 
 ## Wines
+Sources from Russian River Valley, Santa Lucia Highlands, Fiddletown:
+- Pinot Noir (Saralee's Vineyard Russian River Valley, Fairview Ranch Santa Lucia Highlands)
+- Roussanne (Saralee's Vineyard Russian River Valley)
+- Rosé of Syrah (Casatierra Vineyard Fiddletown)
+- Syrah
 
-Casatierra Vineyard Rosé of Syrah, Fiddletown$18
-Saralee's Vineyard Roussanne ,Russian River Valley$26
-Fairview Ranch Pinot Noir, Santa Lucia Highlands $35
-Saralee's Vineyard Pinot Noir, Russian River Valley $38
+Custom wine services available (custom labeling and custom crush).
+
+Events include food popups (Fridays) and cheese tastings.

@@ -5,8 +5,8 @@
 | Winemaker | Gregory Peterson |
 | Address | 12467 Creekview Court, San Martin, CA 95046 |
 | Phone | (408) 686-0534 |
-| Web Site | [http://creekviewvineyards.com](http://creekviewvineyards.com) 
-| Email | [info@creekviewvineyards.com](mailto:info@creekviewvineyards.com) 
+| Web Site | |
+| Email | info@creekviewvineyards.com 
 | First Vintage | 2005 |
 | Current production | 1000 cases |
 
