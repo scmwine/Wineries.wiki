@@ -1,16 +1,29 @@
 # Nicholson
 
-[http://www.nicholsonvineyards.com](http://www.nicholsonvineyards.com/)
 | Owners | Brian and Marguerite Nicholson |
 | --- | --- |
 | Winemaker | Ian Brand |
 | Address | 2800 Pleasant Valley Road, Aptos |
 | Phone | (831) 724-7071 |
-| Web Site |
+| Web Site | http://www.nicholsonvineyards.com |
+| Tasting Hours | Fri-Sat-Sun 11am-5pm (wine flights), 3pm-5pm (bottle service) |
 | Email |
 | First Vintage |
 | Current Production |
 
-Located in Pleasant Valley, Nicholson Vineyards is a small family owned wine and olive estate. The vineyards were planted with Chardonnay and Pinot Noir in 1996 and the olive grove with with five Italian varieties in 2005. Total case production is around 425 cases.
+## Overview
+Small family owned wine and olive estate in Pleasant Valley, Aptos. Women-led winery guided by Marguerite Nicholson. 11 generations on Central Coast. Rich in family tradition.
 
-Winemaker Ian Brand joined in 2008. He was formerly the assistant winemaker at [Big Basin](BIG-BASIN-VINEYARDS).
+## History
+Vineyards planted 1996 with Chardonnay and Pinot Noir. Olive grove planted 2005 with five Italian varieties. Total case production around 425 cases.
+
+## Winemaking
+**Winemaker:** Ellie (formerly Ian Brand, who joined 2008 from [Big Basin](BIG-BASIN-VINEYARDS))
+
+Small lot handcrafted wines representing California's unique mountain and coastal vineyards.
+
+## Wines
+Chardonnay, Pinot Noir, Barbera (barrel sample program), Viognier
+
+## Wine Club
+Legacy Wine Club - complimentary tastings, access to limited wines and estate celebrations.

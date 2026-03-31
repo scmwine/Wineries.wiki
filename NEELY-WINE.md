@@ -13,6 +13,15 @@
 | CA ABC License | 569961 (Active) |
 | First Issued | 09/19/2016 |
 
-## History
+## Overview
+Estate-grown, crafted, and bottled in Portola Valley. Where the Santa Cruz Mountains meet the Bay.
+
+## Vineyards
+- **Spring Ridge Vineyard** - Estate vineyard
+- **Sausal Creek Vineyard** - Estate vineyard
 
 ## Wines
+Library wines and current releases available.
+
+## Tasting
+Reservations available for tastings and private gatherings.
