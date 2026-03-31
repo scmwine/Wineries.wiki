@@ -843,7 +843,7 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Wonderwerk
 - Wonderwerk x Mas Vino Please
 - Woodenhead
-- [Woodside Farm Vineyard](WOODSIDE)
+- [Woodside Vineyards](WOODSIDE)
 - Wrath No Fault
 - Wrights Station
 
