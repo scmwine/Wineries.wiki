@@ -1,17 +1,21 @@
-# Sensorium
+# Sensorium Wines
 
 | Field | Details |
 | --- | --- |
-| Owner/Winemaker | Jeff Ritchey |
-| Former Address | Suite A, 501 N. Santa Cruz Avenue, Los Gatos, CA 95030 |
-| Founded | 2002 |
+| Owners | Lee Ritchey and John Zasio |
+| Winemaker | Jeff Ritchey |
+| Address | 501 N. Santa Cruz Ave, Suite A, Los Gatos, CA 95030 |
+| Phone | (408) 529-1780 |
+| First Vintage | 2002 |
 | AVA | Santa Cruz Mountains, Central Coast |
 | Specialty | Cabernet Sauvignon, Syrah |
 | Status | Possibly closed (no recent activity) |
 
 ## History
 
-**2002:** Jeff Ritchey founded Sensorium Wines, specializing in small lot, hand-crafted wines from select vineyards.
+**2002:** Lee Ritchey and John Zasio, with backgrounds in Silicon Valley's tech industry, launched Sensorium Wines. Lee's son Jeff, who obtained a Masters in Enology from UC Davis and was winemaker at Clos LaChance, became winemaker for the new label.
+
+Makes wines from fruit purchased from several appellations including the Uvas Creek vineyard in the southern Santa Cruz Mountains.
 
 Based in Los Gatos, California.
 
