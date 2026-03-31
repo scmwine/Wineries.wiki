@@ -5,7 +5,7 @@
 | --- | --- |
 | Winemaker | John Overstreet and Neil Perrelli |
 | Address | 23076 Summit Road, Los Gatos, CA |
-| Phone | (408) 353-0995 (888) 788-4583 |
+| Phone | |
 | Web Site | [http://villadelmontewinery.com](http://villadelmontewinery.com) 
 | Email | [info@villadelmontewinery.com](mailto:info@villadelmontewinery.com) 
 | First Vintage |

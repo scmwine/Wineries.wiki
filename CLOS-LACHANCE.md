@@ -5,8 +5,8 @@
 | Owners | |
 | Winemaker | |
 | Address | 1 Hummingbird Lane, San Martin |
-| Phone | |
-| Web Site | |
+| Phone | (408) 686-1050 |
+| Web Site | https://www.cordevallewinery.com |
 | Email | | 
 | First Vintage | 1992 |
 | Current Production | 60,000-80,000 |
