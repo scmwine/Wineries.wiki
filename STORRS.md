@@ -5,7 +5,7 @@
 | --- | --- |
 | Winemaker |
 | Address | Old Sash Mill, 303 Potrero St #35, Santa Cruz |
-| Phone | (831) 458-5030 |
+| Phone | |
 | Web Site |
 | Email |
 | First Vintage | 1988 |
