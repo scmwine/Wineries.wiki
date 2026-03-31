@@ -21,10 +21,9 @@
 **Note**: Saratoga tasting room (23000 Congress Springs Road) permanently closed as of March 31, 2025.
 
 ## Featured Wine
-**Mercury Rising** - Flagship award-winning Bordeaux blend. Best of Class 2026 SF Chronicle Wine Competition. Available on tap in tasting room.
+**Mercury Rising** - Flagship award-winning Bordeaux blend. Best of Class 2026 SF Chronicle Wine Competition. 
+The winery also sells refillable '[growlers](https://en.wikipedia.org/wiki/Growler_(jug))' 
 
-## Growlers
-Mercury Rising available on tap. First growler $55 (or $50), refills $40. Wine club members: refills $30. One growler holds 2.5 bottles. Growlers may not be consumed on premises.
 
 ## History
 (from the Cinnabar web site)
