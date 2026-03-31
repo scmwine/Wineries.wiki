@@ -1,14 +1,15 @@
-# Pinder
+# Pinder Winery
 
-| Owners | John and Marie Pinder |
+| Field | Details |
 | --- | --- |
-| Winemaker | John Pinder |
-| Address | 165 Cristich Lane, Campbell |
+| Owners | John and Marie Pinder |
+| Winemaker | John Pinder (engineer) |
+| Address | 165 Cristich Lane, Campbell, CA |
 | Phone | (877) 684-2601 |
-| Web Site | [http://www.pinderwinery.com](http://www.pinderwinery.com) 
-| Email | [info@pinderwinery.com](mailto:info@pinderwinery.com) 
-| First Vintage | Bonded in 2001 |
-| Current production |
+| Web Site | http://www.pinderwinery.com (inactive) |
+| Email | info@pinderwinery.com |
+| Bonded | 2001 |
+| Status | Unknown - website inactive |
 
 ## History
 
@@ -18,11 +19,11 @@ Pinder's facility also hosts [Stroth-Hall Cellars](Stroth-Hall-Cellars),[Travies
 
 ## Wines
 
-2006 Viognier
-2006 Pinot Noir
-2005 Syrah
-2003 Merlot, Lodi
-2004 Mourvedre, Contra Costa
-2002 Cabernet Sauvignon, Galloway
-2002 Cabernet Sauvignon, Hollister
-2002 Zinfandel
+Wide range of wines with fruit sourced from throughout California including:
+- Viognier
+- Pinot Noir (Santa Lucia Highlands)
+- Syrah
+- Merlot (Lodi)
+- Mourvèdre (Contra Costa)
+- Cabernet Sauvignon (Galloway, Hollister)
+- Zinfandel (original focus)
