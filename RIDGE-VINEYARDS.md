@@ -3,8 +3,11 @@
 | Field | Details |
 | --- | --- |
 | Owner | Otsuka Pharmaceutical Co. (Japan) |
-| Head Winemaker & COO | John Olney (since 2021) |
-| Monte Bello Head Winemaker | Trester Goetting (since 2022) |
+| CEO | John Olney (2026) |
+| Head Winemaker & COO | John Olney (2021-2026) |
+| Monte Bello Winemakers | Trester Goetting, Eric Baugher (former COO/Winemaker, departed) |
+| Monte Bello Assistant Winemaker | Lauren Lyall (promoted 2025, from Lab Manager) |
+| Lytton Springs Winemakers | Shauna Rosenblum, Michael Bairdsmith (since 2014) |
 | Monte Bello Address | 17100 Monte Bello Rd, Cupertino, CA 95014 |
 | Phone | (408) 867-3233 |
 | Web Site | http://www.ridgewine.com |
@@ -28,13 +31,38 @@ All with tasting rooms and event hosting.
 
 **1976:** 1971 Monte Bello Cabernet featured in famous Judgment of Paris tasting.
 
+**1994:** Eric Baugher joined Ridge.
+
+**1996:** John Olney joined Ridge.
+
 **1999:** John Olney became Assistant Winemaker/General Manager.
 
 **2001:** John Olney named VP of Winemaking at Lytton Springs.
 
+**2014:** Michael Bairdsmith started at Lytton Springs.
+
+**2016:** Eric Baugher promoted to COO and Winemaker for Monte Bello. Paul Draper retired after nearly 50 years.
+
 **2021:** John Olney named Head Winemaker & COO overseeing all operations.
 
-**2022:** Trester Goetting named Head Winemaker at Monte Bello (from Robert Biale Vineyards, Napa).
+**2022:** Eric Baugher departed Ridge (moved to Merus, Gali Vineyards).
+
+**2025:** Lauren Lyall promoted from Monte Bello Lab Manager to Assistant Winemaker.
+
+**2026:** John Olney named CEO.
+
+## Winemaking Team
+
+**Monte Bello:**
+- Trester Goetting, Winemaker
+- Lauren Lyall, Assistant Winemaker (promoted 2025)
+
+**Lytton Springs:**
+- Shauna Rosenblum, Winemaker (experienced in single-vineyard Zinfandel)
+- Michael Bairdsmith, Winemaker (since 2014)
+
+**Overall Leadership:**
+- John Olney, CEO (2026) / Head Winemaker & COO (2021-2026)
 
 ## Wines
 
