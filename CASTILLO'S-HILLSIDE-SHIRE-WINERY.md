@@ -6,7 +6,7 @@
 | --- | --- |
 | Winemaker | Jess Castillo |
 | Address | 2215 Liberata Drive, Morgan Hill |
-| Phone | (408) 778-0373 |
+| Phone | |
 | Web Site |
 | Email |
 | First Vintage | 2007 |

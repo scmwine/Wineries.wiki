@@ -5,9 +5,9 @@
 | Owners | |
 | Winemaker | |
 | Address | 1 Hummingbird Lane, San Martin |
-| Phone | (408) 686-1050 |
-| Web Site | [http://www.closlachance.com](http://www.closlachance.com) 
-| Email | [cheryl@clos.com](mailto:cheryl@clos.com) 
+| Phone | |
+| Web Site | |
+| Email | | 
 | First Vintage | 1992 |
 | Current Production | 60,000-80,000 |
 

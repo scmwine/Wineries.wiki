@@ -5,7 +5,7 @@
 | --- | --- |
 | Winemaker | Dave Estrada |
 | Address | 4 Kendall Lane, Santa Cruz, CA 95066 |
-| Phone | (831) 439-9235 |
+| Phone | |
 | Web Site |
 | Email |
 | First Vintage | 1997 |
