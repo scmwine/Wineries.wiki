@@ -1,22 +1,38 @@
 # Fernwood Cellars
 
-[http://www.fernwoodcellars.com](http://www.fernwoodcellars.com)
-| Owners | Matt and Tiffany Oetinger |
+| Field | Details |
 | --- | --- |
+| Owners | Matt and Tiffany Oetinger (family-owned) |
 | Winemaker | Matt Oetinger |
-| Address | 7137 Redwood Retreat Road, Gilroy |
+| Address | 7137 Redwood Retreat Rd, Gilroy, CA 95020 |
 | Phone | (408) 848-0611 |
-| Web Site |
-| Email |
+| Web Site | http://www.fernwoodcellars.com |
+| Email | |
 | First Vintage | 2001 |
-| Current production | 3,000 cases |
-| Location |
+| Current Production | 3,000 cases |
+| Established | 1863 (land worked by family for 150+ years) |
+| Tasting Hours | 1st & 3rd weekends monthly, 12pm-4:45pm (last pour 4:30pm) |
 
 ## History
+Family has worked this land for over 150 years (established 1863). Matt Oetinger is second-generation winemaker and UC Davis graduate. Former vineyard manager at [Clos LaChance](CLOS-LACHANCE).
 
-A second generation wine maker and Davis graduate, Matt Oetinger is also a former vineyard manager at [Clos LaChance](CLOS-LA-CHANCE-WINES).
-All the fruit comes from vineyards that they own or manage, mostly within the Santa Cruz Mountains AVA, apart from a Zinfandel vineyard owned by his father in the El Dorado foothills.
+## Vineyards
+100% estate-grown wines. All fruit from vineyards owned or managed, mostly within Santa Cruz Mountains AVA. Zinfandel vineyard owned by Matt's father in El Dorado foothills. Sustainable farming practices.
 
-External Links
+## Location
+Southern Santa Cruz Mountains. Tasting room surrounded by redwoods on estate property.
 
-[Interview with Matt Oetinger](http://www.gilroydispatch.com/lifestyles/contentview.asp?c=182275)in the Gilroy Dispatch.
+## Wines
+**White Wines:**
+- Chardonnay
+- Grüner Veltliner
+
+**Red Wines:**
+- Cabernet Sauvignon
+- Unique blends
+- Special limited production releases
+
+Quality-focused production using top-quality oak barrels.
+
+## Wine Club
+Includes access to limited wines, purchase discounts, free tastings for member + 3 guests, early event access.
