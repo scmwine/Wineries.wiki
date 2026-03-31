@@ -5,8 +5,8 @@
 | Winemaker | Steve Petersen |
 | Address | 2105 Dahlberg Drive, Morgan Hill, CA 95037 |
 | Phone | (408) 655-9195 |
-| Web Site | [http://emmalilyvineyards.com](http://emmalilyvineyards.com) 
-| Email | [orders@emmalilyvineyards.com](mailto:orders@emmalilyvineyards.com) 
+| Web Site | |
+| Email | orders@emmalilyvineyards.com 
 | First Vintage | 2005 |
 | Current production | Less than 100 cases |
 | Location |
