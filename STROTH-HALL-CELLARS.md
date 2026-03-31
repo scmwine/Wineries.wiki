@@ -1,27 +1,31 @@
 # Stroth-Hall Cellars
 
-| Owners | Paul and Jennifer Stroth, Sequoia Hall and Mindy Pelz-Hall, Stu Slack |
+| Field | Details |
 | --- | --- |
+| Owners | Paul and Jennifer Stroth, Sequoia Hall and Mindy Pelz-Hall, Stu Slack |
 | Winemakers | Paul Stroth, Stu Slack |
 | Address | 165 Cristich Lane, Campbell, CA 95008 |
-| Phone |
-| Web Site | [http://www.strothhallcellars.com/](http://www.strothhallcellars.com/) 
-| Email | [paul@strothhallcellars.com](mailto:paul@strothhallcellars.com) 
+| Email | paul@strothhallcellars.com |
 | First Vintage | 2004 |
-| Current production |
+| Status | Closed |
 
 ## History
 
-Stroth-Hall leases space at [Pinder Winery](Pinder-Winery), which also hosts [Travieso](Travieso)and [Heart's Fire Winery](Heart's-Fire-Winery).
+**2004:** Founded by Paul and Jennifer Stroth, Sequoia Hall and Mindy Pelz-Hall, and Stu Slack. Leased space at [Pinder Winery](PINDER-WINERY) in Campbell, which also hosted [Travieso](TRAVIESO) and [Heart's Fire Winery](HEARTS-FIRE-WINERY).
 
-The winery focuses on Syrah, making vineyard-designated wines from several sources of which the [Nelson Family Vineyard](Nelson-Family-Vineyard)and [Zayante Vineyard](Zayante-Estate-Vineyard)are located in the Santa Cruz Mountains AVA; the remainder are located in Calistoga, Russian River Valley and Eldorado County.
+Focused on vineyard-designated Syrah from multiple appellations including:
+- Santa Cruz Mountains: [Nelson Family Vineyard](NELSON-FAMILY-VINEYARD), [Zayante Vineyard](ZAYANTE-ESTATE-VINEYARD)
+- Calistoga
+- Russian River Valley
+- Eldorado County
 
-Stroth-Hall Cellars closed. Paul Stroth is now with Silvertip Vineyards.
+**Closed.** Paul Stroth later became involved with [Silvertip Vineyards](SILVERTIP-VINEYARDS).
 
 ## Wines
 
-Syrah
+Vineyard-designated Syrah
 
-Links
+## Related Entries
 
-[Article on metroactive.com](http:// http://www.metroactive.com/metro/03.14.07/stroth-hall-0711)
+- [Silvertip Vineyards](SILVERTIP-VINEYARDS) - where first vintages of Silvertip were made; Paul Stroth co-owner
+- [Pinder Winery](PINDER-WINERY) - production facility

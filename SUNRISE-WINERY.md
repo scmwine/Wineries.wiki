@@ -1,14 +1,27 @@
-# Sunrise
+# Sunrise Winery
 
-Owners: Ron and Rolayne Stortz
-Winemaker: Rolayne Stortz
-Now Closed
+| Field | Details |
+| --- | --- |
+| Owners | Ron and Rolayne Stortz (plus 3 others initially) |
+| Winemaker | Rolayne Stortz |
+| Location | Monte Bello Road (old Picchetti property) |
+| Founded | 1976 (Ben Lomond) |
+| Closed | 1998 |
+| Status | Closed |
+| AVA | Santa Cruz Mountains |
 
-Background
+## History
 
-Sunrise Winery was founded in 1976 in Ben Lomond by a group of five, including Ron and Rolayne Stortz. In 1982 they moved in to the old Picchetti property on Monte Bello Road. As time went by three of the original five sold their shares. Rolayne worked as the winemaker, while Ron helped run the business side of the operation. They continued putting out several varieties of wine until 1998, when they decided they'd been in the wine business long enough. "We decided it was just time to move on," says Ron Stortz, who now has an accounting practice in Los Gatos. "We had other things to do in life." The property was taken over by Leslie Pantling in July 1998 who renamed it [Picchetti Winery](Picchetti-Winery).
+**1976:** Founded in Ben Lomond by a group of five, including Ron and Rolayne Stortz.
 
-External Links
+**1982:** Moved to the old Picchetti property on Monte Bello Road.
 
-Article in the [Cupertino Courier](http://www.svcn.com/archives/cupertinocourier/07.30.97/CoverStory)from 1997 which talks about the wineries on Monte Bello Road, including Sunrise Winery (and referred to in the photograph as Sunset winery).
-Article in the [Cupertino Courier](http://www.community-newspapers.com/archives/cupertinocourier/10.06.99/cover-9940)from 1998 about Leslie Pantling's purchase.
+Over time, three of the original five partners sold their shares. Rolayne Stortz worked as winemaker, while Ron helped run the business side, producing several varieties of wine.
+
+**1998:** Decided to close after 22 years. "We decided it was just time to move on," said Ron Stortz, who later had an accounting practice in Los Gatos. "We had other things to do in life."
+
+**July 1998:** Property taken over by Leslie Pantling, who renamed it [Picchetti Winery](PICCHETTI-WINERY).
+
+## Related Entries
+
+- [Picchetti Winery](PICCHETTI-WINERY) - successor at same location
