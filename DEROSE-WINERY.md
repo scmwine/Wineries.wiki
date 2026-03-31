@@ -1,22 +1,39 @@
 # DeRose Vineyards
 
-| Owners | DeRose Family |
+| Field | Details |
 | --- | --- |
+| Owners | DeRose and Cedolini families |
 | Winemaker | Pat DeRose |
-| Address | 9970 Cienega Road, Hollister 95023 |
-| Phone | |
-| Web Site | [http://www.derosewine.com](http://www.derosewine.com) 
-| Email | [info@derosewine.com](mailto:info@derosewine.com) 
+| Address | 9970 Cienega Road, Hollister, CA 95023 |
+| Phone | (831) 636-9143 |
+| Web Site | http://www.derosewine.com |
+| Email | info@derosewine.com |
 | First Vintage | 1854 |
-| Current production | 5,000 cases |
-| Location |
+| Current Production | 5,000 cases |
+| Tasting Hours | Mon-Fri 11am-5pm, Sat-Sun 11am-4pm |
+| Second Tasting Room | San Martin (Fri 4-8pm, Sat-Sun 12-5pm) |
 
 ## History
+Oldest existing winery in California. Founded 1854 by French immigrant [Theophile Vaché](Theophile-Vaché), two years after [Almaden Winery](ALMADEN-VINEYARDS).
 
-DeRose winery is considered the oldest existing winery in California. It was founded by French immigrant [Theophile Vaché](Theophile-Vaché)in 1854, two years after the [Almaden Winery](ALMADEN-VINEYARDS). In 1880 it was sold to William Palmtag, whose wines won silver medals at the 1900 World Exposition in Paris. It survived prohibition, eventually being purchased by [Almaden](Almaden-Vineyards)in 1953 who ran it until 1987 when the property was sold to [Heublein](Heublein). The property included a cellar covering four acres, capable of storing around 37,000 hogsheads, that was listed in the Guinness Book of World Records as “the world’s largest covered wine cellar”. However it seems that such a large winery did not fit with Heublein's plans so the following year it was sold to a partnership of the DeRose and Cedolini families together with Ernie Miller.
+1880: Sold to William Palmtag (wines won silver at 1900 Paris World Exposition). Survived Prohibition. 1953: Purchased by [Almaden](Almaden-Vineyards). 1987: Sold to [Heublein](Heublein). 1988: Sold to DeRose and Cedolini families with Ernie Miller.
 
-The property includes around 100 acres of head-pruned vines, including about 40 acres planted before 1900, which were overgrown and abandoned. Among them were 3 acres of Viognier planted prior to 1900, and 10 acres of ungrafted Negrette, previously also known as Pinot St. George which are at least 115 years old. There was also around 10-15 acres of ungrafted Zinfandel vines, interspersed with Alicante Bouchet and [Rose of Peru](Mission), planted in the late 1890s. Rose of Peru, properly known as [Listan Prieto](Mission), is the original [Mission](Mission)grape. These were restored and the winery switched from mass production to quality wines, with production slowly increasing to 5,000 cases. Initially the wines were released under the Cienega Valley Winery label, with the DeRose label being introduced for the 1993 vintage.
+Cellar covering four acres was in Guinness Book of World Records as “world’s largest covered wine cellar” (capacity ~37,000 hogsheads).
 
-The main winery building sits astride the San Andreas Fault, and includes seismographic instruments installed and monitored by seismologists from UC Berkeley. A plaque declares the site a National Natural Landmark for its strategic positioning.
+Initial wines released as Cienega Valley Winery. DeRose label introduced 1993 vintage.
+
+Main building straddles San Andreas Fault. Seismographic instruments monitored by UC Berkeley. Site designated National Natural Landmark.
+
+## Vineyards
+100 acres of head-pruned vines, ~40 acres planted before 1900. Dry-farmed.
+
+Historic ungrafted vines:
+- 3 acres Viognier (pre-1900)
+- 10 acres ungrafted Negrette/Pinot St. George (115+ years old)
+- 10-15 acres ungrafted Zinfandel (late 1890s) interspersed with Alicante Bouchet and Mission (Listan Prieto/Rose of Peru)
 
 ## Wines
+**San Benito County (Cienega Valley):**
+Focus on estate fruit from historic vineyards.
+
+Wine club available.

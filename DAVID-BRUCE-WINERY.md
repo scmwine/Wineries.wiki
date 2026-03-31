@@ -4,21 +4,37 @@
 
 | Field | Details |
 | --- | --- |
-| Owners | |
+| Founder | Dr. David Bruce (dermatologist) |
 | Winemaker | |
-| Address | 21439 Bear Creek Road, Los Gatos, CA |
+| Address | 21439 Bear Creek Road, Los Gatos, CA 95033 |
 | Phone | (408) 354-4214 |
-| Web Site | [http://www.davidbrucewinery.com](http://www.davidbrucewinery.com) |
-| Email | [DBW@davidbrucewinery.com](mailto:dbw@davidbrucewinery.com) |
+| Web Site | http://www.davidbrucewinery.com |
+| Email | dbw@davidbrucewinery.com |
 | First Vintage | 1964 |
 | Current Production | 60,000 cases |
+| Tasting Hours | Thu-Sun 11am-4pm (reservations required) |
 
 ## History
+Founded 1964 by Dr. David Bruce, dermatologist who apprenticed under [Martin Ray](Martin-Ray). Established 1961, bonded 1964. Planted 25 acres of vineyards in hills above Los Gatos.
 
-David Bruce is one of the biggest, oldest and most famous wineries in the Santa Cruz Mountains. After apprenticing under [Martin Ray](Martin-Ray), dermatologist Dr Bruce planted 25 acres of his own vineyards in the hills above Los Gatos. The winery was established in 1961 and was bonded in 1964.
+One of oldest and largest wineries in Santa Cruz Mountains. Participated in 1976 "Judgement of Paris" tasting.
 
-Total production is 60,000 cases per year. The winery's main focus is estate Pinot Noir and Chardonnay, but also produces Petite Syrah, Cabernet Sauvignon and Zinfandel. The Estate Vineyard is at 2,200 feet and now consists of 16 acres, with 9 planted to Pinot Noir and the remainder mainly to Chardonnay.
+## Vineyards
+**Estate Vineyard** - 45 acres at 2,200 feet elevation in Santa Cruz Mountains:
+- 9 acres Pinot Noir
+- Remainder mainly Chardonnay
 
-The winery was one of those invited to participate in the "Judgement of Paris" wine tasting event in 1976, though unfortunately the bottle used for that historic tasting appeared to be flawed.
+## Winemaking
+International reputation for Pinot Noir and Chardonnay since 1964. Sources from estate vineyard and other California appellations.
 
 ## Wines
+**Santa Cruz Mountains Estate:**
+- Pinot Noir (primary focus)
+- Chardonnay (primary focus)
+
+**Other offerings:**
+- Petite Sirah
+- Cabernet Sauvignon
+- Zinfandel
+
+Also produces Appellation Select and Central Coast wines.
