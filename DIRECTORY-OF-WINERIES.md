@@ -227,7 +227,6 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 - Dorsa Family
 - Douglas Crest Vineyard
 - [Downhill Winery](DOWNHILL-WINERY)
-- Dragonfly Cellars
 - Drawbridge
 - Drinjk Eezy
 - Drytown Cellars
