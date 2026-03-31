@@ -293,9 +293,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 - [MARTIN RAY](MARTIN-RAY) ✅
 - [MCHENRY](MCHENRY) ✅
 - [MESA](MESA)
-- [Michael Sones](Michael-Sones) ✅
 - [MILAGRO VINEYARDS](MILAGRO-VINEYARDS) 🟡
-- [Milan Maximovich](Milan-Maximovich)
 - [MINDEGO RIDGE VINEYARD](MINDEGO-RIDGE-VINEYARD) ✅
 - [MIRASSOU WINERY](MIRASSOU-WINERY)
 - [MIZKAN AMERICA](MIZKAN-AMERICA) ✅
