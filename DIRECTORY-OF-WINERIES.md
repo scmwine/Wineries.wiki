@@ -22,10 +22,8 @@ This directory lists wineries that may have made wines from Santa Cruz or Santa 
 
 - [A Tribute to Grace Wine Company](A-TRIBUTE-TO-GRACE)
 - Abbey Hill
-- [ahl](AHLGREN)
 - [Ahlgren](AHLGREN)
 - [Aimee June](AIMEE-JUNE-WINERY)
-- AL FARO
 - Alamitos Vineyard
 - [Alara Cellars](ALARA-CELLARS)
 - Albatross Ridge
