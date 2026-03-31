@@ -1,21 +1,42 @@
 # Thomas Kruse Winery
 
-| Owners | Thomas and Karen Kruse |
+| Field | Details |
 | --- | --- |
+| Owners | Thomas and Karen Kruse |
 | Winemaker | Thomas Kruse |
 | Address | 3200 Dryden Avenue, Gilroy, CA 95020 |
 | Phone | (408) 842-7016 |
-| Web Site | [http://thomaskrusewinery.com](http://thomaskrusewinery.com) 
-| Email | [Krusewine@aol.com](mailto:Krusewine@aol.com) 
+| Email | Krusewine@aol.com |
 | First Vintage | 1971 |
-| Current production | 2500 cases |
+| Production | ~2,500 cases |
+| Estate Vineyard | 12 acres (of 20-acre property) |
+| Status | Closed |
+| AVA | Santa Clara Valley |
 
 ## History
 
-Born in Chicago, Tom Kruse moved to San Jose in the 1960s and soon began making wine at home. He opened a winemaking supply store and began teaching classes to other local enthusiasts.
+Born in Chicago, Tom Kruse moved to San Jose in the 1960s and began making wine at home. He opened a winemaking supply store and taught classes to local enthusiasts.
 
-In 1971 he purchased a small house with an old barn and small house on Hecker Pass Highway and founded the winery. Like many others in the area he experimented with various varietals, including obscure grapes like [Grignolino](http://en.wikipedia.org/wiki/Grignolino)and table grapes such as [Thompson Seedless](http://en.wikipedia.org/wiki/Thompson_Seedless).
+**1971:** Purchased a small house with an old barn on Hecker Pass Highway and founded the winery. Experimented with various varietals including obscure grapes like Grignolino and table grapes such as Thompson Seedless.
 
-In 1997 he purchased 20 acre property across the valley, of which 12 acres are planted with traditional varietals - Cabernet Sauvignon, Merlot, Zinfandel and Chardonnay. All the winery's fruit now comes from the estate vineyards.
+**1997:** Purchased 20-acre property in the foothills of east Gilroy, with 12 acres planted to traditional varietals: Cabernet Sauvignon, Merlot, Zinfandel, and Chardonnay. All winery fruit came from estate vineyards.
+
+Known for laid-back, cottage industry approach. Thomas and Karen Kruse lived and worked on their 20-acre farm property.
+
+**Closed.**
 
 ## Wines
+
+Estate-grown:
+- Cabernet Sauvignon
+- Merlot
+- Zinfandel
+- Chardonnay
+
+Experimental varietals:
+- Grignolino
+- Thompson Seedless
+
+## Sources
+
+- [Thomas Kruse Winery - Yelp](https://www.yelp.com/biz/thomas-kruse-winery-gilroy)
