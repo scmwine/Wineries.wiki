@@ -5,8 +5,8 @@
 | Owners | PRIVATE VINE WINES, LLC |
 | Winemaker | |
 | Address | 815 ALMAR AVE, UNIT H,SANTA CRUZ, CA  95060-5873 |
-| Phone | |
-| Web Site | |
+| Phone | (831) 600-5773 |
+| Web Site | [https://privatevinewines.com/](https://privatevinewines.com/) |
 | Email | |
 | First Vintage | |
 | Current Production | |

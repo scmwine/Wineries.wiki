@@ -5,8 +5,8 @@
 | Owners | LOKTEFF WINERY & VINEYARDS LLC |
 | Winemaker | |
 | Address | 24250 LOMA PRIETA AVE, LOS GATOS, CA  95033-8187 |
-| Phone | |
-| Web Site | |
+| Phone | (408) 560-9343 |
+| Web Site | [https://www.wrightsstation.com](https://www.wrightsstation.com) |
 | Email | |
 | First Vintage | |
 | Current Production | |

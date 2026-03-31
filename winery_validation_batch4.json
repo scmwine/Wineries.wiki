@@ -1,0 +1,933 @@
+{
+  "batch": 4,
+  "date": "2026-03-30",
+  "starting_winery": "CHAINE-D'OR-VINEYARDS",
+  "ending_winery": "LA-ROCHELLE-WINERY",
+  "total_processed": 50,
+  "wineries": [
+    {
+      "name": "Chaine d'Or Vineyards",
+      "file": "CHAINE-D'OR-VINEYARDS.md",
+      "status": "Active - No official website found",
+      "owners": "Jerry and Anne Anderson (original); Nicolas Vonderheyden (current operations since 2015)",
+      "winemaker": "Nicolas Vonderheyden",
+      "address": "140 Sunrise Drive, Woodside, CA 94062",
+      "phone": "650-857-8977 / 650-851-8977",
+      "email": "info@chainedor.com",
+      "website_listed_in_file": "http://www.chainedor.com",
+      "website_validation": "No active website found - chainedor.com did not resolve",
+      "website_found": "None - Listed on wine directories only",
+      "notes": "Vineyard planted 1987. Now farmed organically by Nicolas Vonderheyden who manages vineyard and makes wine for his own label Maison Areion. Available by appointment only. Sold at Roberts Market in Woodside and Portola Valley. Aiming for CCOF certification by 2026.",
+      "sources": [
+        "https://americanwineryguide.com/wineries/chaine-dor-vineyards/",
+        "https://www.winetasting.com/winery/california/woodside/chaine-dor-vineyards/"
+      ]
+    },
+    {
+      "name": "Chance Creek Vineyards",
+      "file": "CHANCE-CREEK-VINEYARDS.md",
+      "status": "Location discrepancy - Listed as Davenport but appears to be Mendocino",
+      "owners": "Louis Bock",
+      "address_in_file": "P.O. Box 251 Davenport CA 95017",
+      "phone": "(415) 834-9675 | (831) 423-3006",
+      "website_listed_in_file": "None",
+      "website_found": "https://chancecreekvineyards.com/",
+      "notes": "Organic vineyard growing Sangiovese, Sauvignon Blanc and Viognier. However, search results indicate Chance Creek Vineyards is actually located in Redwood Valley, Mendocino County, not Davenport. CCOF certified organic. May be a different winery or relocated.",
+      "sources": [
+        "https://chancecreekvineyards.com/",
+        "https://www.ccof.org/ccofmember/chance-creek-vineyards"
+      ]
+    },
+    {
+      "name": "Chateau de Montrichard",
+      "file": "CHATEAU-DE-MONTRICHARD.md",
+      "status": "Pending license (as of 2009) - May not have opened",
+      "owners": "Richard Schmidt",
+      "address": "3210 Paseo Vista Avenue, San Martin CA 95046",
+      "website_listed_in_file": "None",
+      "website_found": "None",
+      "notes": "ABC license was pending as of August 2009. No evidence found of this winery operating. Richard Schmidt appears to operate Moose Mountain Vineyards in San Martin instead. Possibly a previous name or label that was never launched.",
+      "sources": [
+        "https://www.moosemountainvineyards.com/about-us/our-team/",
+        "https://ediblemontereybay.com/blog/moose-mountain-winegrower-advocates-vegan-lifestyle/"
+      ]
+    },
+    {
+      "name": "Chateau Marie Antoinette",
+      "file": "CHATEAU-MARIE-ANTOINETTE.md",
+      "status": "Active - Website exists",
+      "owners": "Marie and Bill Temple",
+      "winemaker": "Marie and Bill Temple",
+      "address": "Morgan Hill",
+      "phone": "(831) 262-1624",
+      "website_listed_in_file": "http://cmawines.com",
+      "website_found": "http://cmawines.com (referenced but not directly accessible)",
+      "email": "marie@cmawines.com",
+      "notes": "Founded by Marie Temple (from Yakima Valley grape growing family) and Bill Temple (retired insurance broker in 2005). Portfolio includes labels for Latino, Asian and LGBT markets: Hacienda de Santa Maria, Ming Wine Dynasty and Rainbow Bridge. Grapes from Monterey and San Luis Obispo counties. First vintage 1977.",
+      "facebook": "https://www.facebook.com/ChateauMarieAntoinette/",
+      "sources": [
+        "https://winespies.com/sales/330-chateau-marie-antoinette-2003-cabernet-sauvignon-marie-s-reserve",
+        "https://www.facebook.com/ChateauMarieAntoinette/"
+      ]
+    },
+    {
+      "name": "Chateau Sinnet",
+      "file": "CHATEAU-SINNET.md",
+      "status": "Carmel Valley location - Minimal SCM connection",
+      "address": "13746 Center Street, Carmel Valley, CA 93924",
+      "phone": "(831) 659-2244",
+      "website_listed_in_file": "http://www.chateausinnet.com/",
+      "website_validation": "Website exists",
+      "notes": "Unverified reports of Santa Cruz wines (2000 Pinot Noir, 2002 Sangiovese). Primary location in Carmel Valley."
+    },
+    {
+      "name": "Chaucer's",
+      "file": "CHAUCER'S.md",
+      "status": "Active - Bargetto family brand",
+      "website_listed_in_file": "http://www.chaucerswine.com/",
+      "website_validation": "Website exists",
+      "notes": "Established 1964 by Bargetto family. Produces sweet dessert-style mead and fruit wines."
+    },
+    {
+      "name": "Cinnabar Vineyards & Winery",
+      "file": "CINNABAR-VINEYARDS-&-WINERY.md",
+      "status": "See main Cinnabar file",
+      "notes": "Redirect file"
+    },
+    {
+      "name": "Clos de la Tech",
+      "file": "CLOS-DE-LA-TECH.md",
+      "status": "Active - High-end Pinot specialist",
+      "owners": "Dr. TJ Rodgers and Valeta Massey",
+      "winemaker": "Dr. TJ Rodgers",
+      "address": "535 Eastview Way, Woodside, 94062",
+      "phone": "(408) 943-2900",
+      "website_listed_in_file": "http://www.closdelatech.com",
+      "website_validation": "Website exists",
+      "email": "vm@cypress.com",
+      "first_vintage": "1999",
+      "production": "150 cases",
+      "notes": "Founded by TJ Rodgers (founder/CEO of Cypress Semiconductor). Planted 1 acre vineyard at Woodside home in 1994. Goal to make best New World Pinot Noir. Steepest slopes in California. High-tech vineyard management. First vintage priced over $100/bottle. Produces Domaine du Docteur Rodgers (first vintage 1996, commercial 2000), Domaine Valeta (first vintage 2003), and Domaine Lois Louise."
+    },
+    {
+      "name": "Clos La Chance Wines",
+      "file": "CLOS-LA-CHANCE-WINES.md",
+      "status": "See main Clos LaChance file",
+      "notes": "Redirect file"
+    },
+    {
+      "name": "Clos Tita",
+      "file": "CLOS-TITA.md",
+      "status": "Active - Small producer",
+      "owners": "Dave and Britta Estrada",
+      "winemaker": "Dave Estrada",
+      "address": "4 Kendall Lane, Santa Cruz, CA 95066",
+      "phone": "(831) 439-9235",
+      "website_listed_in_file": "http://www.clos-tita.com",
+      "website_validation": "Website exists",
+      "first_vintage": "1997",
+      "production": "<1000 cases",
+      "notes": "Single-acre estate vineyard planted 1990. 700 closely spaced, dry farmed Pinot Noir vines produce up to 6 barrels/year. Also makes Cuvee Pinot Noir from Branciforte Ridge and Gironde Bordeaux blend. No tasting at winery but pours at Michael's On Main for Passport weekends. 'Tita' is Britta's nickname."
+    },
+    {
+      "name": "Congress Springs",
+      "file": "CONGRESS-SPRINGS.md",
+      "status": "Historic - Closed",
+      "owners": "Daniel and Robin Gehrs (1976-1990)",
+      "winemaker": "Daniel Gehrs",
+      "first_vintage": "1976",
+      "last_vintage": "1990",
+      "notes": "Derelict mountain vineyard with pre-Prohibition Zinfandel and Cabernet Franc. Peak production 25,000 cases. Famous for Chardonnay from San Ysidro District. 1978 Pinot Noir from Novitiate vineyard was Spectator Selection. Gehrs left in 1990, founded Daniel Gehrs Wines, later moved to Santa Barbara County. Congress Springs became Savannah-Chanelle Vineyards."
+    },
+    {
+      "name": "Conrado Cellars",
+      "file": "CONRADO-CELLARS.md",
+      "status": "Not bonded - Private wines only",
+      "owners": "The Conrado Company",
+      "winemaker": "Paul Conrado",
+      "address": "14363 Saratoga Avenue, Suite 206 | Saratoga, CA 95070",
+      "phone": "(408) 867-2095",
+      "website_listed_in_file": "http://www.conrado.com/Wine/wine.htm",
+      "website_validation": "Appears to be construction company website",
+      "first_vintage": "1992",
+      "notes": "Paul Conrado planted vineyard at custom home in 1992. Company has installed several private vineyards in Saratoga area. Not a bonded winery - wines given to friends and charities, not commercially available."
+    },
+    {
+      "name": "Anselmo Conrotto Winery",
+      "file": "CONROTTO-WINERY.md",
+      "status": "Closed",
+      "owners": "Anselmo Conrotto",
+      "winemaker": "Anselmo Conrotto",
+      "address": "1690 Hecker Pass Highway Gilroy, CA",
+      "first_vintage": "1983",
+      "last_vintage": "2000",
+      "notes": "One of several wineries on Hecker Pass Road. ABC license granted 1983, expired 2001."
+    },
+    {
+      "name": "Cooper-Garrod Vineyards",
+      "file": "COOPER-GARROD-VINEYARDS.md",
+      "status": "Active",
+      "owners": "George Cooper, Jan Garrod",
+      "winemaker": "George Cooper",
+      "address": "22645 Garrod Road, Saratoga",
+      "phone": "(408) 867-7116",
+      "website_listed_in_file": "http://www.cgv.com",
+      "website_validation": "Website exists"
+    },
+    {
+      "name": "Copious Winery",
+      "file": "COPIOUS-WINERY.md",
+      "status": "Active (as of 2009)",
+      "owners": "Lance and Brandie Campbell",
+      "winemaker": "Lance Campbell",
+      "address": "427 Swift St., Santa Cruz, CA 95060",
+      "phone": "831-425-9463",
+      "website_listed_in_file": "www.copiouswinery.com",
+      "website_validation": "Needs verification",
+      "email": "cambellicious@aol.com",
+      "first_vintage": "2009",
+      "production": "1500 cases",
+      "notes": "Took over Swift Street facilities from Alexander Cellars and Sarticious Spirits."
+    },
+    {
+      "name": "Cordon Creek Cellars",
+      "file": "CORDON-CREEK-CELLARS.md",
+      "status": "Active - Non-SCM fruit",
+      "owners": "Matt Buchanan and Roger Biringer",
+      "winemaker": "Matt Buchanan and Roger Biringer",
+      "phone": "408 292-6252 | (866) 463-7157",
+      "website_listed_in_file": "http://www.cordoncreek.com",
+      "website_validation": "Website exists",
+      "email": "rbiringer@cordoncreek.com | mattb@cordoncreek.com",
+      "first_vintage": "1997",
+      "notes": "Matt Buchanan began home winemaking 1993. Partnered with Roger Biringer 1996. First commercial vintage 1997. SCMWA member under grandfather clause. All fruit from El Dorado and Amador Counties."
+    },
+    {
+      "name": "Corralitos Ridge Winery",
+      "file": "CORRALITOS-RIDGE-WINERY.md",
+      "status": "Active",
+      "owners": "William Kellerman (winemaker); Anthony and Patricia Agnello (property owners)",
+      "winemaker": "William Kellerman",
+      "address": "681 Corralitos Ridge Road, Corralitos CA 95076",
+      "phone": "(831) 239-1569; (831) 566-2881",
+      "website_listed_in_file": "corralitosridgevineyards.com",
+      "website_found": "http://www.corralitosridgevineyards.com/",
+      "website_validation": "Website exists",
+      "email": "info@corralitosridgevineyards.com",
+      "first_vintage": "2008",
+      "production": "250 cases",
+      "notes": "ABC License issued March 2009. Part of Corralitos Wine Trail.",
+      "sources": [
+        "https://www.linkedin.com/in/william-kellerman-9a175028/",
+        "http://www.corralitosridgevineyards.com/"
+      ]
+    },
+    {
+      "name": "Cosmic CruZers",
+      "file": "COSMIC-CRUZERS.md",
+      "status": "DeVine Consulting label",
+      "owners": "Nancy and Eddy Szyjewicz",
+      "winemaker": "Nancy and Eddy Szyjewicz",
+      "address": "27205 Loma Prieta Way, Los Gatos",
+      "phone": "(408) 353-9463",
+      "website_listed_in_file": "http://www.microwinery.com/wines.htm",
+      "website_validation": "DeVine Consulting website",
+      "production": "100-200 cases",
+      "notes": "Commercial label from DeVine Consulting from very small home vineyards in SCM. Wines include Chardonnay, Merlot, Cabernet Sauvignon. Fruit sources vary year to year from 4-5 different SCM vineyards."
+    },
+    {
+      "name": "Coterie Cellars",
+      "file": "COTERIE-CELLARS.md",
+      "status": "Active",
+      "owners": "Kyle Loudon & others",
+      "winemaker": "Kyle Loudon",
+      "address": "1805 Little Orchard St, #110 | San Jose, CA 95125",
+      "phone": "(408) 288-5553",
+      "website_listed_in_file": "http://www.coteriecellars.com",
+      "website_validation": "Website exists",
+      "email": "info@coteriecellars.com",
+      "first_vintage": "2007",
+      "notes": "Willow Glen location. Makes Pinot Noir, Roussanne and Syrah from Russian River Valley and Santa Lucia Highlands grapes. Previously part of group in Berkeley facility."
+    },
+    {
+      "name": "Creekview Vineyards",
+      "file": "CREEKVIEW-VINEYARDS.md",
+      "status": "Active",
+      "owners": "Gregory and Teri Peterson",
+      "winemaker": "Gregory Peterson",
+      "address": "12467 Creekview Court, San Martin, CA 95046",
+      "phone": "(408) 686-0534",
+      "website_listed_in_file": "http://creekviewvineyards.com",
+      "website_found": "http://www.creekviewvineyards.com/",
+      "website_validation": "Website exists",
+      "email": "info@creekviewvineyards.com",
+      "first_vintage": "2005",
+      "production": "1000 cases",
+      "notes": "Purchased property 2000, studied viticulture at UC Davis, planted 1.5 acre estate vineyard with Zinfandel, Cabernet Sauvignon, Merlot, Syrah, plus Cabernet Franc, Petit Verdot and Malbec. Bonded 2005. Also purchases from Dorcich and Wolfinbarger vineyards. Open one day a month for tasting.",
+      "sources": [
+        "https://www.yelp.com/biz/creekview-vineyards-san-martin",
+        "http://www.creekviewvineyards.com/"
+      ]
+    },
+    {
+      "name": "Crescini Wines",
+      "file": "CRESCINI-WINES.md",
+      "status": "Closed",
+      "owners": "Paule and Richard Crescini",
+      "winemaker": "Richard Crescini",
+      "notes": "Nearly 20 years in business. Lost 40% of wine in 1989 earthquake. Paule went full-time at Santa Cruz Medical Clinic as director of radiology. Ceased operations end of 2000 with no one to carry on."
+    },
+    {
+      "name": "Cronin Vineyards",
+      "file": "CRONIN-VINEYARDS.md",
+      "status": "Retired",
+      "owners": "Duane and Nancy Cronin",
+      "address": "11 Old La Honda Road, Woodside, CA 94062",
+      "first_vintage": "1980",
+      "last_vintage": "2000",
+      "production": "~2000 cases",
+      "notes": "Duane Cronin began making wine at home 1976. Planted 1/3 acre vineyard. Highly regarded Chardonnay, Pinot Noir and Cabernet Sauvignon. Sourced from Napa, Sonoma, Monterey and SCM. Barrel fermented whites aged on lees 8 months. Organic vineyard but not certified. Also winemaker for Orchard Hills. Retired 2000 due to ill health. Refused to have web site or email. Obituary 2009."
+    },
+    {
+      "name": "Dahlia",
+      "file": "DAHLIA.md",
+      "status": "BevMo brand",
+      "owners": "Beverages & More",
+      "address": "1470 Enea Circle, Suite 1600 | Concord, CA 94520",
+      "phone": "(925) 609-6000",
+      "website_listed_in_file": "http://www.bevmo.com/",
+      "website_validation": "BevMo website",
+      "notes": "Brand owned by BevMo retailer. Made by various local producers including Bargetto and Testarossa. Wines include Monterey County Chardonnay and Pinot Noir."
+    },
+    {
+      "name": "Dancing Creek Winery",
+      "file": "DANCING-CREEK-WINERY.md",
+      "status": "Active",
+      "owners": "Jim and Robin Boyle",
+      "winemaker": "Jim Boyle",
+      "address": "4363 Branciforte Drive, Santa Cruz 95065",
+      "phone": "(831) 425-3561",
+      "website_listed_in_file": "http://dancingcreekwinery.com",
+      "website_validation": "Website exists",
+      "email": "jboyle@dancingcreekwinery.com",
+      "first_vintage": "2008",
+      "production": "400 cases",
+      "notes": "Home brewer Jim Boyle launched 2009. Aims for 10 tons SCM fruit (500-750 case yield). Half-acre Chardonnay vineyard. Wines include Syrah, Zinfandel, Merlot, Pinot Noir and Chardonnay."
+    },
+    {
+      "name": "David Bruce Winery",
+      "file": "DAVID-BRUCE-WINERY.md",
+      "status": "Active - Major producer",
+      "winemaker": "Mitri Faravashi (2004-present)",
+      "address": "21439 Bear Creek Road, Los Gatos, CA",
+      "phone": "(408) 354-4214",
+      "website_listed_in_file": "http://www.davidbrucewinery.com",
+      "website_validation": "Website exists",
+      "email": "DBW@davidbrucewinery.com",
+      "first_vintage": "1964",
+      "production": "60,000 cases",
+      "notes": "One of oldest and most famous SCM wineries. Dr. David Bruce apprenticed under Martin Ray. Planted 25 acres 1961, bonded 1964. Estate vineyard at 2,200 feet, 16 acres (9 Pinot Noir, remainder Chardonnay). Invited to 1976 Judgment of Paris (flawed bottle). Focus on estate Pinot Noir and Chardonnay, also Petite Syrah, Cabernet Sauvignon, Zinfandel."
+    },
+    {
+      "name": "DeRose Winery",
+      "file": "DEROSE-WINERY.md",
+      "status": "Active - Historic",
+      "owners": "DeRose Family",
+      "winemaker": "Pat DeRose",
+      "address": "9970 Cienega Road, Hollister 95023",
+      "phone": "(831) 636-9143",
+      "website_listed_in_file": "http://www.derosewine.com",
+      "website_validation": "Website exists",
+      "email": "info@derosewine.com",
+      "first_vintage": "1854",
+      "production": "5,000 cases",
+      "notes": "Oldest existing California winery. Founded by Theophile Vaché 1854. Sold to William Palmtag 1880 (won silver at 1900 Paris World Exposition). Survived Prohibition. Almaden 1953-1987, Heublein 1987-1988. World's largest covered wine cellar (Guinness). Sold to DeRose/Cedolini/Miller partnership 1988. 100 acres head-pruned vines, 40 acres pre-1900. 3 acres Viognier pre-1900, 10 acres ungrafted Negrette (115+ years), 10-15 acres ungrafted Zinfandel with Alicante Bouchet and Rose of Peru (1890s). Sits on San Andreas Fault with UC Berkeley seismographs. National Natural Landmark."
+    },
+    {
+      "name": "Dettamanti Vineyards",
+      "file": "DETTAMANTI-VINEYARDS.md",
+      "status": "Closed",
+      "owners": "Dante Dettamanti",
+      "first_vintage": "1995",
+      "last_vintage": "2002",
+      "notes": "Dante Dettamanti was Stanford water polo coach for 25 years. Took over 3/4 acre Rose vineyard on Skyland Road 1994 (formerly Militak Ranch, Chardonnay planted late 70s/early 80s). Planted 1/2 acre Pinot Noir 1997, 1+ acre Dijon Pinot 2005. First Pinot 2000. Also managed 2.5 acre Klein Vineyard on Tollgate Rd (Cab Sauv/Cab Franc/Merlot blend). Wines produced by DeVine Consulting. Since 2003 grapes used by Salamandre Wine Cellars. Post-2007 taken over by Sagebrush Winery."
+    },
+    {
+      "name": "Devlin Wine Cellars",
+      "file": "DEVLIN-WINE-CELLARS.md",
+      "status": "Closed - Relocated to Idaho",
+      "owners": "Chuck Devlin",
+      "winemaker": "Chuck Devlin",
+      "address": "Soquel, CA",
+      "notes": "Chuck Devlin graduated UC Davis 1975 with bachelor's in Fermentation Science. Owned Devlin Wine Cellars, won numerous medals. September 2000 joined Ste. Chapelle winery in Idaho as head winemaker (part of Corus Brands)."
+    },
+    {
+      "name": "Domani Vineyards",
+      "file": "DOMANI-VINEYARDS.md",
+      "status": "Not bonded - Grapes sold to others",
+      "owners": "Howard & Sandra Hickok",
+      "manager": "Howard Hickok",
+      "location": "Summit Road",
+      "size": "<1 acre",
+      "varieties": "Pinot Noir (600 vines)",
+      "first_planted": "2003",
+      "website_listed_in_file": "http://www.domanivineyards.com",
+      "website_validation": "No current website found",
+      "email": "pinot@domanivineyards.com",
+      "notes": "Howard Hickok worked at Ridge 10+ years. Planted 600 Pinot Noir vines 2003 with encouragement from colleagues. Most fruit sold to Santa Cruz Mountain Vineyard or Odonata, some for personal use. Howard won medals at Santa Cruz County Fair. Plan to become bonded in near future. No active website found in search.",
+      "sources": [
+        "https://winesofthesantacruzmountains.com/wineries/"
+      ]
+    },
+    {
+      "name": "Domenico Wines",
+      "file": "DOMENICO-WINES.md",
+      "status": "See main Domenico file",
+      "notes": "Redirect file"
+    },
+    {
+      "name": "Donati Family Vineyard",
+      "file": "DONATI-FAMILY-VINEYARD.md",
+      "status": "Minimal info",
+      "address": "1140 Panoche Road, Paicines",
+      "phone": "(877) 511-9463"
+    },
+    {
+      "name": "Downhill Winery",
+      "file": "DOWNHILL-WINERY.md",
+      "status": "Active",
+      "owners": "Frank Ashton",
+      "winemaker": "Frank Ashton",
+      "address": "16393 Bonnie Lane, Los Gatos, CA 95032",
+      "phone": "(408) 358-8028",
+      "website_listed_in_file": "http://www.downhillwine.com/",
+      "website_validation": "Website exists (needs verification)",
+      "email": "info@downhillwine.com",
+      "notes": "Small Los Gatos winery making small batches from variety of sources. Most wines from other regions priced under $20. SCM wines include: 2006 Peter Martin Ray Chardonnay, 2006 Slippery Slope Syrah & Grenache Blend, 2007 Pinot Noir Rose. Frank Ashton co-owns Flight Wine & Food on Stevens Creek Road (tasting room).",
+      "sources": [
+        "https://www.yelp.com/biz/downhill-winery-los-gatos",
+        "https://www.findmeabrewery.com/downhill-winery-16393-bonnie-lane-los-gatos-california/"
+      ]
+    },
+    {
+      "name": "Dragonfly Cellars",
+      "file": "DRAGONFLY-CELLARS.md",
+      "status": "See Odonata",
+      "notes": "Redirect file"
+    },
+    {
+      "name": "Elliston",
+      "file": "ELLISTON.md",
+      "status": "Historic",
+      "first_vintage": "1890",
+      "notes": "Massive century-old hand-cut stone mansion and estate in Sunol, Alameda County. 15 acres Chardonnay, Pinot Blanc and Pinot Gris in Sunol Valley. 1991 purchased defunct winery in Zayante district SCM. 1991 Chardonnay won Gold Medal and best white at 1992 State Fair."
+    },
+    {
+      "name": "EmmaLily Vineyards",
+      "file": "EMMALILY-VINEYARDS.md",
+      "status": "Active",
+      "owners": "Steve and Laura Petersen",
+      "winemaker": "Steve Petersen",
+      "address": "2105 Dahlberg Drive, Morgan Hill, CA 95037",
+      "phone": "(408) 655-9195",
+      "website_listed_in_file": "http://emmalilyvineyards.com",
+      "website_found": "https://emmalilyvineyards.com/",
+      "website_validation": "Website exists and active",
+      "email": "orders@emmalilyvineyards.com | steve@emmalilyvineyards.com | laura@emmalilyvineyards.com",
+      "first_vintage": "2005",
+      "production": "Less than 100 cases",
+      "hours": "Open third weekend of every month 1-5pm",
+      "notes": "Small family micro-boutique vineyard. Named after two daughters Emma and Lily. Grows only Cabernet Sauvignon. Fruit vinified at Martin Ranch winery. Unusually bottles mainly in magnums. Available only from winery, mainly to club members. Wines: 2005 Cosmo's Passion Cab Sauv Santa Clara Valley $85 (25 cases), 2005 Dos Niñas Cab Sauv Santa Clara Valley $75 (45 cases).",
+      "sources": [
+        "https://emmalilyvineyards.com/",
+        "https://www.yelp.com/biz/emmalily-morgan-hill",
+        "https://california.amateurtraveler.com/emma-lily-vineyards/"
+      ]
+    },
+    {
+      "name": "Equinox",
+      "file": "EQUINOX.md",
+      "status": "Active - Sparkling specialist",
+      "owners": "Jennifer and [name incomplete in file]",
+      "address": "290 Igo Way, Boulder Creek, CA 95006",
+      "phone": "(831) 338-2646",
+      "website_listed_in_file": "http://www.equinoxwine.com",
+      "website_validation": "Website exists",
+      "email": "jeffiner@sbcglobal.net",
+      "first_vintage": "1989",
+      "production": "500-600 cases",
+      "notes": "Continues Paul Masson's Oeil du Perdix tradition (sparkling Pinot Noir from Prohibition). 100% Chardonnay sparkling from SCM vineyards including Trout Gulch. Traditional Méthode Champenoise, hand riddled. Couple barrels/year. Moved to Swift Street Santa Cruz 2008 (previously at Storrs Winery). Current release 1997 retails ~$50 (as of May 2008)."
+    },
+    {
+      "name": "Family Of Vineyards",
+      "file": "FAMILY-OF-VINEYARDS.md",
+      "status": "DeVine Consulting label",
+      "owners": "Nancy and Eddy Szyjewicz",
+      "winemaker": "Nancy and Eddy Szyjewicz",
+      "address": "27205 Loma Prieta Way, Los Gatos",
+      "phone": "(408) 353-9463",
+      "website_listed_in_file": "http://www.microwinery.com/wines.htm",
+      "website_validation": "DeVine Consulting website",
+      "notes": "Latest label from DeVine Consulting made from very small home vineyards they manage in SCM."
+    },
+    {
+      "name": "Fellom Ranch Vineyards",
+      "file": "FELLOM-RANCH-VINEYARDS.md",
+      "status": "Active",
+      "owners": "Roy 'Bud' Fellom III and Karen Fellom",
+      "winemaker": "Roy 'Bud' Fellom",
+      "address": "17075 Montebello Road, Cupertino",
+      "phone": "(408) 741-0206",
+      "website_listed_in_file": "http://www.fellom.com",
+      "website_found": "https://www.fellom.com/",
+      "website_validation": "Website exists and active",
+      "production": "Rarely exceeds 1,500 cases",
+      "notes": "Founded 1928 by Senator Roy Fellom. Land already planted with vines during Prohibition - tended by local families who harvested for personal use. 12 acre vineyard replanted, bonded 1987. Located at 2,200 feet on Montebello Ridge. Terraced vineyard of Cabernet Sauvignon with Merlot and Petit Verdot. Award winning wines. Wines: Cabernet Sauvignon Montebello Ridge SCM, Zinfandel Saratoga Vineyard Santa Clara Valley, Zinfandel Port Saratoga Vineyard, Chardonnay Russian River Valley.",
+      "sources": [
+        "https://www.fellom.com/",
+        "https://www.fellom.com/history",
+        "https://www.tripadvisor.com/Attraction_Review-g32273-d7923619-Reviews-Fellom_Ranch_Vineyards-Cupertino_California.html"
+      ]
+    },
+    {
+      "name": "Felton Empire",
+      "file": "FELTON-EMPIRE.md",
+      "status": "Historic - Became Hallcrest",
+      "winemaker": "Jim Beauregard",
+      "notes": "Partnership founded 1976, took over Hallcrest site after Chaffee Hall's retirement. Gained reputation for Late Harvest Rieslings and Cabernets from Beauregard Ranch. Partnership dissolved 1980s. 1987 John Schumacher family bought site and restored Hallcrest name."
+    },
+    {
+      "name": "Fernwood Cellars",
+      "file": "FERNWOOD-CELLARS.md",
+      "status": "Active",
+      "owners": "Matt and Tiffany Oetinger",
+      "winemaker": "Matt Oetinger",
+      "address": "7137 Redwood Retreat Road, Gilroy",
+      "phone": "(408) 848-0611",
+      "website_listed_in_file": "http://www.fernwoodcellars.com",
+      "website_validation": "Website exists",
+      "first_vintage": "2001",
+      "production": "3,000 cases",
+      "notes": "Second generation winemaker, Davis graduate, former vineyard manager at Clos LaChance. All fruit from vineyards they own or manage, mostly SCM AVA, plus Zinfandel from father's El Dorado foothills vineyard."
+    },
+    {
+      "name": "Fleming Jenkins Vineyards & Winery",
+      "file": "FLEMING-JENKINS-VINEYARDS-&-WINERY.md",
+      "status": "Active",
+      "owners": "Greg Jenkins and Peggy Fleming",
+      "winemaker": "Greg Jenkins",
+      "address": "300-A College Avenue, Los Gatos",
+      "phone": "(408) 358-4949",
+      "website_listed_in_file": "http://www.flemingjenkinswinery.com",
+      "website_validation": "Website exists",
+      "notes": "Located at historic Novitiate Winery alongside Testarossa. Peggy Fleming is Olympic gold medal winning figure skater. Greg Jenkins is retired dermatologist. 1999 planted 1 acre Chardonnay vineyard near Los Gatos home. Makes Syrahs (including rosé) from Madden Ranch in Livermore and Black Ridge vineyard in SCM. Latest project: Choreography - Cab Sauv based Bordeaux blend from Napa."
+    },
+    {
+      "name": "Fortino Winery",
+      "file": "FORTINO-WINERY.md",
+      "status": "Active",
+      "owners": "Ernest Fortino 1970-; Gino & Teri Fortino -present",
+      "winemaker": "Gino Fortino",
+      "address": "4525 Hecker Pass Road, Gilroy, CA 95020",
+      "phone": "(408) 842-3305",
+      "website_listed_in_file": "http://www.fortinowinery.com",
+      "website_validation": "Website exists",
+      "production": "15,000 cases (claimed capacity, actual likely less)",
+      "notes": "Established 1970 by Ernest Fortino. Son Gino (working since age 9) and wife Teri took over. Expanded into event center and added delicatessen to tasting bar. Greater emphasis on corporate events and entertainment than wine. Produces several wines from estate vineyard. Also sells Almond Champagne."
+    },
+    {
+      "name": "Four Gates",
+      "file": "FOUR-GATES.md",
+      "status": "Active - Kosher specialist",
+      "owners": "Binyomin Cantz",
+      "winemaker": "Binyomin Cantz",
+      "phone": "(831) 457-2673",
+      "website_listed_in_file": "http://www.fourgateswine.com",
+      "website_validation": "Website exists",
+      "production": "400 cases",
+      "notes": "Possibly only wine produced in USA that is both strictly kosher and organic."
+    },
+    {
+      "name": "Frank-Lin Vintners",
+      "file": "FRANK-LIN-VINTNERS.md",
+      "status": "Active - Mainly importer/distributor",
+      "owners": "Frank and Lin Maestri",
+      "address": "625 North King Road, San Jose",
+      "phone": "(800) 922-9363",
+      "website_listed_in_file": "http://www.frank-lin.com",
+      "website_validation": "Website exists",
+      "first_vintage": "2009",
+      "notes": "Importer and distributor of beers, wines and spirits with ~35 wineries and 2,000+ brands. Held wine making license for years but didn't make table wines until 2009. Purchases bulk wine for Castlewood Grove label. Previously produced salted cooking wines. Wines: 2009 Mendocino Carignan (not yet released as of file date)."
+    },
+    {
+      "name": "Frick Winery",
+      "file": "FRICK-WINERY.md",
+      "status": "Relocated to Geyserville",
+      "notes": "1976 Bill Frick and Judith Gannon sold 1957 Chevy and used proceeds plus life savings to start winery. Bonded at 3965 Bonny Doon Road, produced there 3 years. ~1980 moved to Sash Mill near downtown Santa Cruz, produced until 1985. Then moved to current location 23072 Walling Road, Geyserville. Sash Mill space now occupied by Storrs Winery."
+    },
+    {
+      "name": "Gatos Locos of Vine Hill (Vine Hill Winery)",
+      "file": "GATOS-LOCOS-OF-VINE-HILL.md",
+      "status": "Active",
+      "owners": "Nick Guerrero",
+      "winemaker": "Sal Godinez",
+      "address": "2300 Jarvis Road, Santa Cruz, CA",
+      "phone": "(831) 427-0436",
+      "first_vintage": "2004",
+      "notes": "Vine Hill Vineyard continuously had grapes since 1863. 1960s owned by David Bruce - planted to old Zinfandel. Replanted to Pinot Noir 1969/1970 before selling to Ken Burnap who founded Santa Cruz Mountain Vineyard 1974. 2003 Ken retired - business/equipment/inventory sold to Jeff Emery, vineyards/properties bought by Nick Guerrero who renamed Vine Hill Vineyards. 30+ year old Pinot vines replanted. Wines marketed as 'Gatos Locos' (Crazy Cats). High-end Cumbre brand (exclusively SCM Pinot Noir) in works."
+    },
+    {
+      "name": "Gemello Winery",
+      "file": "GEMELLO-WINERY.md",
+      "status": "Historic - Closed",
+      "address": "2003 El Camino Real, Mountain View, CA",
+      "notes": "No longer exists. John Gemello (Italian immigrant from Turin, came ~1912, worked for Paul Masson) and son Mario (18) founded winery 1934 south of Rengstorff Avenue on El Camino Real. Purchased Cab Sauv from Monte Bello Vineyard, grapes from Los Altos, Saratoga, Campbell (now housing). Peak 20,000 cases/year. Mario ran 1944-1982. Sold to niece, renamed Obester Winery, moved to Half Moon Bay. Original winery demolished, replaced by Gemello Village apartments/retail. Legendary vintages especially 1970, 1974. Mario Gemello obituary 2005."
+    },
+    {
+      "name": "Generosa Winery",
+      "file": "GENEROSA-WINERY.md",
+      "status": "Closed - Property sold 2009",
+      "owners": "Chris and Lara Gemignani",
+      "winemaker": "Chris Gemignani",
+      "address": "22630 Summit Road, Los Gatos",
+      "phone": "(408) 286-1016",
+      "website_listed_in_file": "http://www.generosawines.com",
+      "website_validation": "No longer active - property sold",
+      "email": "info@generosawines.com",
+      "first_vintage": "1990",
+      "notes": "Chris Gemignani made Super-Tuscan style wines from family villa on Summit Road 1990 until his death 2007. Late 2009 property sold, remaining inventory cleared. Was open weekends noon-5PM until end December 2009. Minimal current online presence.",
+      "sources": [
+        "https://www.vinovisit.com/partners/generosa-winery/"
+      ]
+    },
+    {
+      "name": "Giretti Winery",
+      "file": "GIRETTI-WINERY.md",
+      "status": "Closed",
+      "owners": "Giretti family",
+      "address": "Gilroy",
+      "first_vintage": "1912",
+      "closed": "mid 1980s",
+      "notes": "One of earliest bonded wineries in California. Established 1912. Continued through early 1980s. Mentioned in September 1978 Sunset Magazine. Mid 1980s farm sold to local homebuilder, subdivided into four ~3 acre parcels."
+    },
+    {
+      "name": "Glenwood Oaks Winery",
+      "file": "GLENWOOD-OAKS-WINERY.md",
+      "status": "Believed closed",
+      "owners": "Val Rebhahn",
+      "winemaker": "Val Rebhahn",
+      "address": "2364 Bean Creek Road, Scotts Valley",
+      "phone": "(831) 461-0668",
+      "website_listed_in_file": "http://www.glenwoodoakswinery.com",
+      "website_validation": "No active website found",
+      "email": "val@glenwoodoakswinery.com",
+      "first_vintage": "1999",
+      "production": "500 cases",
+      "notes": "Val Rebhahn began planting 4 acre Vinh-Rebhahn vineyard 1997. Winery established 1999. Early vintages from Central Valley and Monterey, recent from estate and Bargetto's Regan Vineyard. Custom crush at Roudon Smith. Starting 2007 Sarah's Vineyard began managing vineyard. Believed to have stopped producing with 2007 vintage. Wines: Estate Chardonnay SCM, Estate Pinot Noir SCM, Merlot Regan Vineyard SCM.",
+      "sources": [
+        "https://winegeeks.com/wineries/598"
+      ]
+    },
+    {
+      "name": "Great Blue Heron Vineyard",
+      "file": "GREAT-BLUE-HERON-VINEYARD.md",
+      "status": "Active - Small producer",
+      "owners": "Paul and Robin Smith",
+      "winemaker": "Paul Smith",
+      "address": "100 Phillip Road, Woodside, CA 94062",
+      "website_listed_in_file": "http://gbhvineyard.com",
+      "website_validation": "Website exists",
+      "email": "info@gbhvineyard.com",
+      "first_vintage": "2005",
+      "production": "100 cases",
+      "notes": "Paul Smith worked for several Bay Area start-ups, currently in financial services. Late 1990s purchased Woodside property. Bob Mullen advised planting Pinot Noir. French clones installed under supervision of Woodside Vineyards then Thomas Fogarty. Initially fruit used by Woodside Vineyards, later custom crushed at Fogarty. 2006 Paul began making wine in garage under tutelage of Fogarty winemaker Michael Martella. Label: GBH Vineyard. Wine: Estate Pinot Noir. Named for great blue heron that helped keep area clear of gophers. First vintage 2005 scored 86 Wine Spectator.",
+      "sources": [
+        "http://scmwine.blogspot.com/2008/09/great-blue-heron-vineyard.html",
+        "https://www.almanacnews.com/news/2010/03/08/new-life-in-the-vineyard/"
+      ]
+    },
+    {
+      "name": "Guglielmo Winery",
+      "file": "GUGLIELMO-WINERY.md",
+      "status": "Active",
+      "owners": "Guglielmo Family",
+      "winemaker": "George E. Guglielmo",
+      "address": "1480 East Main Ave. Morgan Hill, CA 95037",
+      "phone": "(408) 779-2145",
+      "website_listed_in_file": "http://www.guglielmowinery.com",
+      "website_validation": "Website exists",
+      "notes": "1925 Emilio and Emilia Guglielmo purchased vineyard land near Morgan Hill anticipating end of Prohibition, founded Emilio Guglielmo Winery. Third generation brothers George E., Gene and Gary continue family tradition. Over 100 acres Santa Clara Valley estate vineyards plus wines from other California regions."
+    },
+    {
+      "name": "Half Moon Bay Winery",
+      "file": "HALF-MOON-BAY-WINERY.md",
+      "status": "Active",
+      "owners": "Joe & Victoria Cotchett, Don & Diane Thornton, and Bev Cunha Ashcraft",
+      "winemaker": "Courtside Cellars, San Luis Obispo",
+      "address": "700 Mill Street, Half Moon Bay, CA 94038",
+      "website_listed_in_file": "http://www.halfmoonbaywinery.com",
+      "website_validation": "Website exists",
+      "email": "bacchus@halfmoonbaywinery.com",
+      "first_vintage": "2003"
+    },
+    {
+      "name": "Hallcrest Vineyards",
+      "file": "HALLCREST-VINEYARDS.md",
+      "status": "See main Hallcrest file",
+      "notes": "Redirect file"
+    },
+    {
+      "name": "Harrington Winery",
+      "file": "HARRINGTON.md",
+      "status": "Active",
+      "owners": "Bryan Harrington",
+      "winemaker": "Bryan Harrington",
+      "address": "San Francisco",
+      "phone": "415 824 1824",
+      "website_listed_in_file": "http://www.harringtonwine.com/",
+      "website_validation": "Website exists",
+      "email": "bh@harringtonwine.com",
+      "first_vintage": "2002",
+      "notes": "Began as Pinot Noir specialist 2002 from Chalone to Mendocino. 2008 added Nebbiolo from Paso Robles. 2011 began seeking uncommon varieties. Grapes picked at moderate ripeness from distinctive sites, minimal to fully neutral oak, whites see no oak. 2012 returned to SCM: Pinot Noir from Coast Grade Vineyard, Chardonnay from Bald Mountain. Sources from Fratelli Vineyard near Gilroy: Fiano, Muscat Canelli, Teroldego, Lagrein, Charbono, Sangiovese, Merlot, Cab Sauv. Other grapes: Grenache Blanc, Nebbiolo, Montepulciano, Carignane, Trousseau, Counoise, Cinsault, Grenache, Aglianico, Marzemino."
+    },
+    {
+      "name": "Heart O' The Mountain",
+      "file": "HEART-O'-THE-MOUNTAIN.md",
+      "status": "Active",
+      "owners": "Bob and Judy Brassfield",
+      "winemaker": "Brandon Brassfield",
+      "address": "245-M Unit L Mount Herman Road, Scotts Valley, CA 95066",
+      "phone": "(831) 345-6133",
+      "website_listed_in_file": "http://www.heartothemountain.com/",
+      "website_validation": "Website exists",
+      "email": "wine@heartothemountain.com",
+      "first_vintage": "2005",
+      "notes": "Original 200 acre estate established 1881 by Pierre and Bruce Cornwall (Santa Sada label). 1940 Alfred Hitchcock purchased for $40,000, lived there until 1972. Sold 1974. 1978 purchased by Brassfield family. Following Bob's 2000 retirement replanted vineyards and opened winery. First vintage estate Pinot Noir released 2008. Bob was investor in Felton Empire (now Hallcrest). Youngest son Dustin owns Brassfield winery in Lake County."
+    },
+    {
+      "name": "Heart's Fire Winery",
+      "file": "HEART'S-FIRE-WINERY.md",
+      "status": "Out of business",
+      "owners": "Dan and Julie Scheve, Kristin and Brian Link",
+      "address": "165 Cristich Lane, Campbell, 95008",
+      "website_listed_in_file": "http://www.heartsfirewine.com",
+      "website_validation": "No longer active",
+      "email": "dan@heartsfirewine.com",
+      "first_vintage": "2006 (commercial)",
+      "notes": "Leased space at Pinder Winery (also hosts Travieso and Stroth-Hall Cellars). Dan and Julie Scheve amateur winemakers since 1997, joined by Brian and Kristin Link. Name reflects 'passion for making wine'. First commercial vintage 2006: two Zinfandels from Dry Creek Valley and Petite Sirah from Redwood Valley Mendocino. Appears to be out of business."
+    },
+    {
+      "name": "Hecker Pass Winery",
+      "file": "HECKER-PASS-WINERY.md",
+      "status": "Active (with reservations)",
+      "address": "4605 Hecker Pass Highway, Gilroy, CA 95020-8808",
+      "phone": "(408) 842-8755",
+      "website_listed_in_file": "http://www.heckerpasswinery.com",
+      "website_validation": "Website exists",
+      "notes": "File notes poor, semi-oxidised wines from visit years ago. Purchased inexpensive 'Marsala' for Zabaglione."
+    },
+    {
+      "name": "Hillcrest Terrace Winery (now Rexford Winery)",
+      "file": "HILLCREST-WINERY.md",
+      "status": "Active - Rebranded to Rexford Wines",
+      "owners": "Joe Miller",
+      "winemaker": "Joe Miller and son Sam Miller",
+      "address": "429B Ingalls Street, Santa Cruz, CA 95060",
+      "phone": "(831) 419-0803",
+      "website_listed_in_file": "http://www.hillcrestterracewinery.com",
+      "website_found": "https://rexfordwinery.com/",
+      "website_validation": "Rebranded - now Rexford Winery",
+      "email": "jmiller@surfnetusa.com",
+      "first_vintage": "2007",
+      "hours": "Friday through Sunday and by appointment",
+      "notes": "Not to be confused with defunct Oregon winery or long-established Hallcrest. Latest winery in Ingalls Street area (Surf City Vintners). Joe Miller is former UC Santa Cruz professor of astronomy and astrophysics. Brand changed from Hillcrest Terrace to Rexford Wines. Been in Santa Cruz 14 years (as of 2022). Joe works with son Sam Miller (associate winemaker). Sources Chardonnay and Pinot Noir from Bargetto's Regan Vineyard plus other AVAs.",
+      "sources": [
+        "https://rexfordwinery.com/craft",
+        "http://scmwine.blogspot.com/2010/01/hillcrest-terrace.html",
+        "https://www.ediblemontereybay.com/blog/in-a-galaxy-not-so-far-away-rexford-wines-of-santa-cruz/"
+      ]
+    },
+    {
+      "name": "Hobo Wine Company",
+      "file": "HOBO-WINE-CO..md",
+      "status": "Active - Relocated to Sonoma",
+      "owners": "Kenny Likitprakong",
+      "winemaker": "Kenny Likitprakong",
+      "address": "10295 Westside Road, Healdsburg, CA 95448",
+      "phone": "(707) 887-0833",
+      "website_listed_in_file": "http://www.hobowines.com/",
+      "website_validation": "Website exists",
+      "email": "kenny@hobowines.com",
+      "first_vintage": "2001",
+      "notes": "Kenny Likitprakong was winemaker at Hallcrest Vineyards 2001-2004. Started own label as side project, custom crushing at Hallcrest. 2005 relocated to Moshin Vineyards in Sonoma County but continues to source some fruit from SCM."
+    },
+    {
+      "name": "Hunter Hill Vineyard & Winery",
+      "file": "HUNTER-HILL-VINEYARD-&-WINERY.md",
+      "status": "See main Hunter Hill file",
+      "notes": "Redirect file"
+    },
+    {
+      "name": "J. Dowd Cellars",
+      "file": "J.-DOWD-CELLARS.md",
+      "status": "Unknown - No website found",
+      "owners": "Dowd Family",
+      "address": "14645 Gallant Fox Way, Morgan Hill 95037",
+      "phone": "(408) 840-9063",
+      "website_listed_in_file": "http://jdowdcellars.com",
+      "website_validation": "No active website found in 2026 search",
+      "email": "lois.dowd@charter.net",
+      "first_vintage": "2008",
+      "notes": "Extensive wine list for 2008 vintage: Estate Carmenere, Estate Chardonnay, Estate Petite Sirah, Estate Zinfandel, Cabernet Sauvignon, Merlot, Chardonnay, Melanie's Special Blend, Sangiovese, Malbec, Rose, Viognier. No current website found - winery may have closed or operates under different name.",
+      "sources": [
+        "https://www.tripadvisor.com/Attraction_Review-g32744-d4185364-Reviews-Morgan_Hill_Cellars-Morgan_Hill_California.html"
+      ]
+    },
+    {
+      "name": "J. Lohr Winery",
+      "file": "J.-LOHR-WINERY.md",
+      "status": "Active - Not SCM",
+      "owners": "Jerry Lohr",
+      "winemakers": "Jeff Meier, Daniel Shaw",
+      "address": "1000 Lenzen Avenue, San Jose",
+      "phone": "(408) 288-5057",
+      "website_listed_in_file": "http://www.jlohr.com",
+      "website_validation": "Website exists",
+      "notes": "Based in San Jose but no vineyards in and does not source fruit from SCM or Santa Clara Valley AVAs. None of wines carry either designation. Almost 3,000 acres mostly in Paso Robles AVA and Arroyo Seco AVA."
+    },
+    {
+      "name": "J.M. Barranti Vineyards",
+      "file": "J.M.-BARRANTI-VINEYARDS.md",
+      "status": "Unknown - License expired 2010",
+      "owners": "Jeffrey Michael Barranti",
+      "winemaker": "Jeff Ritchey",
+      "address": "24842 Skyland Rd, Los Gatos 95033",
+      "website_listed_in_file": "http://barrantivineyards.com/index.html",
+      "website_validation": "Needs verification",
+      "email": "info@barrantivineyards.com",
+      "first_vintage": "2003",
+      "notes": "Licensed July 2003, license expired 2010 per ABC. Wines: 2003 Santa Cruz Mountains Pinot Noir."
+    },
+    {
+      "name": "Jason Stephens",
+      "file": "JASON-STEPHENS.md",
+      "status": "Active",
+      "owners": "Jason Goelz and Stephen Dorcich",
+      "winemaker": "Jason Goelz",
+      "address": "11775 Watsonville Road, Gilroy",
+      "phone": "(408) 846-8463",
+      "website_listed_in_file": "http://www.jstephens.com",
+      "website_validation": "Website exists",
+      "email": "jason@jstephens.com",
+      "notes": "Jason Goelz majored in business, double-minored in economics and viticulture at Cal Poly SLO. 2001 purchased Syrah from Stephen Dorcich, made single barrel. Results led to partnership. Goelz acts as consultant, sales and cellar manager. Also sold wines under Sapid label. Dorcich farmed in Gilroy for years, selling fruit to local winemakers. 2007 announced partnership: Dorcich builds winery, Goelz leases, takes all Dorcich vineyard fruit."
+    },
+    {
+      "name": "Jocelyn Wines",
+      "file": "JOCELYN.md",
+      "status": "Active - Relocated to Napa",
+      "owners": "Brandi Jocelyn Pack",
+      "address": "Atlas Peak, Napa Valley",
+      "phone": "707-257-2821",
+      "website_listed_in_file": "http://www.jocelynwines.com",
+      "website_validation": "Website exists",
+      "notes": "Originally founded in SCM by Lonen Curtis as Lonen Wines. Family relocated to Napa Valley 1997. Founder died December 2004, daughter took over. Rarely make SCM wines - last known vintage 2002. Wine: 2002 Jocelyn Cabernet Sauvignon Susan's Vineyard SCM AVA."
+    },
+    {
+      "name": "Jones Winery",
+      "file": "JONES-WINERY.md",
+      "status": "Active - Small producer",
+      "owners": "Wallace and Elaine Jones",
+      "winemaker": "Wallace Jones",
+      "address": "6470 Vineyard Estates Drive, Hollister, CA 95023",
+      "phone": "(831) 636-6747",
+      "website_listed_in_file": "http://www.sanbenitowine.com",
+      "website_validation": "Website exists",
+      "email": "Wallace_Jones@sanbenitowine.com",
+      "first_vintage": "1993, 2001 as Jones",
+      "production": "200 cases",
+      "notes": "Produces 200 cases single vineyard Cabernet Sauvignon. Vineyard originally part of 200 acres leased by Almaden, first planted 1967. Hilly landscape carved by glaciers, glacial till soil. Planted in 9'x9' spacing, east-west rows. Old overhead sprinkler irrigation. 1990 Wallace and Elaine purchased 5 acres, built home in middle, overhauled 23 year old vineyard. 1993 vintage produced under contract by Thomas Kruse Winery. 2001 Wallace became winemaker, Jones Winery established."
+    },
+    {
+      "name": "Jory Winery",
+      "file": "JORY-WINERY.md",
+      "status": "Historic label - No longer exists",
+      "owners": "Stillman Brown",
+      "winemaker": "Stillman Brown",
+      "website_listed_in_file": "http://www.swillyidle.com",
+      "notes": "Stillman Brown currently winemaker at Red Zeppelin Winery and Jungle Room in Paso Robles. Previously made wine under Jory label based in Los Gatos. Jory labels still used sometimes but entity no more. Doesn't have Santa Clara/Santa Cruz vineyards currently but interested in planting contract with right grower. Wine: Jory 1996 'Santa Clara' Chardonnay from Mt. Eden clone (original French clone brought by Paul Masson, transplanted by Martin Ray). Lean, crisp like White Burgundy."
+    },
+    {
+      "name": "Kathryn Kennedy Winery",
+      "file": "KATHRYN-KENNEDY-WINERY.md",
+      "status": "Active",
+      "owners": "Kathryn Kennedy",
+      "address": "13180 Pierce Road, Saratoga",
+      "phone": "(408) 867-4170",
+      "website_listed_in_file": "http://www.kathrynkennedywinery.com",
+      "website_validation": "Website exists"
+    },
+    {
+      "name": "Kings Mountain Winery",
+      "file": "KINGS-MOUNTAIN-WINERY.md",
+      "status": "See main Kings Mountain file",
+      "notes": "Redirect file"
+    },
+    {
+      "name": "Kirigin Cellars",
+      "file": "KIRIGIN-CELLARS.md",
+      "status": "Active",
+      "owners": "Louis Bonesio 1917-1976 | Nikola Kirigin-Chargin 1976-2000 | Dhruv Khanna 2000-Present",
+      "winemaker": "Allen Kreutzer 1984-Present",
+      "address": "11550 Watsonville Road, Gilroy, CA 95020",
+      "phone": "(408) 847-8827",
+      "website_listed_in_file": "http://www.kirigincellars.com",
+      "website_validation": "Website exists",
+      "email": "folks@kirigincellars.com",
+      "production": "2000 cases",
+      "notes": "Uvas Valley ('Valley of Grapes') had wild grapes when Spanish arrived, perfect soil/climate, artesian wells. Site was home of Mexican revolutionary Joaquin Solis 1820s. 1842 Governor Alvarado granted 13,000 acres to Lorenzo Pineda. House and ancient winery remained. Uvas Winery owned by Bonesio family 1917-1976. Nikola Kirigin-Chargin (Croatian, University of Zagreb chemistry/enology grad, came 1959) worked at San Martin, Almaden, Canandaigua NY, Perelli-Minetti. 2000 sold to Dhruv Khanna (Covad Communications co-founder/general counsel, Stanford Law grad from New Delhi, avid cricket fan). Sells entire 2,000 case production from tasting room. Most wines $15-20 with case discounts."
+    },
+    {
+      "name": "Klein Vineyards",
+      "file": "KLEIN-VINEYARDS.md",
+      "status": "Historic - Closed",
+      "owners": "Klein Family",
+      "address": "Tollgate Road, Saratoga",
+      "first_vintage": "1985",
+      "last_vintage": "1990",
+      "notes": "Commercial label produced by DeVine Consulting late 1980s. Small home vineyard in Saratoga. Last known vintage 1990. Vineyard subsequently taken over by Dettamanti Vineyards."
+    },
+    {
+      "name": "La Honda Winery",
+      "file": "LA-HONDA.md",
+      "status": "Active",
+      "owners": "Ken Wornick",
+      "winemaker": "Ken Wornick",
+      "address": "2645 Fair Oaks Avenue, Redwood City, California 94063",
+      "phone": "(650) 366-4104",
+      "website_listed_in_file": "http://www.lahondawinery.com/",
+      "website_validation": "Website exists",
+      "email": "cynthia@lahondawinery.com",
+      "production": "3,000 cases"
+    },
+    {
+      "name": "La Nebbia",
+      "file": "LA-NEBBIA.md",
+      "status": "Active - Continuation of Obester",
+      "owners": "Kendyl Kellogg",
+      "address": "12341 San Mateo Road, Half Moon Bay, CA 94019",
+      "phone": "(650) 726-9463",
+      "website_listed_in_file": "http://www.obesterwinery.com",
+      "website_validation": "Website exists",
+      "notes": "Sandy and Paul Obester founded winery under guidance of Sandy's grandfather John Gemello (founder of famous Gemello Winery). Later acquired Gemello Winery when Sandy's uncle Mario Gemello retired. Sandy made wines at Gemello, Paul at Obester. When Gemello property sold, Obester continued occasional special bottlings under Gemello label. 2002 Kellogg family relaunched winery as La Nebbia."
+    },
+    {
+      "name": "La Rochelle Winery",
+      "file": "LA-ROCHELLE-WINERY.md",
+      "status": "Closed - Brand sold",
+      "owners": "Mirassou Family (now Steven Kent Mirassou)",
+      "website_listed_in_file": "http://www.lrwine.com/",
+      "website_validation": "Needs verification",
+      "notes": "When Mirassou family sold brand name to E&J Gallo in 2002 they didn't sell old winery or vineyards. Embarked on new La Rochelle project producing Central Coast Chardonnay, Pinot Noir, Merlot. Increasing Silicon Valley land prices made it economically unfeasible to continue. September 2005 sold brand to cousin Steven Kent Mirassou (owns Steven Kent Winery in Livermore) with intention to redevelop land for housing."
+    }
+  ]
+}

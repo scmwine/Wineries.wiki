@@ -1,0 +1,164 @@
+{
+  "batch": 6,
+  "date_processed": "2026-03-30",
+  "range": "NAUMANN-VINEYARDS through P wineries",
+  "wineries_processed": [
+    {
+      "name": "NAVE",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/NAVE.md",
+      "abc_license": "659630 (Active)",
+      "website_found": "None - appears to be hotel cafe, not winery",
+      "phone": "",
+      "email": "",
+      "hours": "",
+      "notes": "Address at 242 Powell St, San Francisco is Hotel 242/Hotel Stratford with Cafe NAVE. No evidence of wine production or tasting room. ABC license may be for hotel restaurant service."
+    },
+    {
+      "name": "OLD WORLD SPIRITS DBA KUCHAN CELLARS",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/OLD-WORLD-SPIRITS-DBA-KUCHAN-CELLARS.md",
+      "abc_license": "646230 (Active)",
+      "website_found": "https://oldworldspirits-684845.square.site/",
+      "phone": "",
+      "email": "",
+      "hours": "",
+      "notes": "Located at 12595 Watsonville Rd, Morgan Hill. Distillery and winery operation. Master distiller Davorin Kuchan. Produces award-winning Blade Gin, brandies, whiskies, absinthe, and vodka. Also has vineyard operations. Founded 2005, expanded to Morgan Hill site in 2017."
+    },
+    {
+      "name": "ONE ACRE ESTATES WINERY",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/ONE-ACRE-ESTATES-WINERY.md",
+      "abc_license": "651541 (Active)",
+      "website_found": "None found",
+      "phone": "",
+      "email": "",
+      "hours": "",
+      "notes": "No online presence found. Very new license (issued 09/24/2025). Owner: Phuong Kim Nguyen. Address: 9548 Estates Dr, Gilroy."
+    },
+    {
+      "name": "ORDER AND CHAOS",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/ORDER-AND-CHAOS.md",
+      "abc_license": "666444 (Active)",
+      "website_found": "https://www.orderandchaos.wine/",
+      "phone": "",
+      "email": "",
+      "hours": "",
+      "notes": "Very new license (issued 10/27/2025). Produces fewer than 50 cases per year. First shipments starting Spring 2025. Accepting allocation notifications. Owner: Deepwater Oak LLC. Address: 13630 Sycamore Dr, Morgan Hill."
+    },
+    {
+      "name": "ORGANIC WINE WORKS THE",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/ORGANIC-WINE-WORKS-THE.md",
+      "abc_license": "241517 (Active)",
+      "website_found": "https://www.hallcrestvineyards.com/organicwineworks",
+      "phone": "(831) 335-4441 | (800) 699-9463",
+      "email": "marketing@hallcrestvineyards.com",
+      "hours": "Mon 12-5pm, Thu-Sun 12-5pm, Closed Tue-Wed",
+      "notes": "Part of Hallcrest Vineyards at 379 Felton Empire Rd, Felton. America's first certified organic wines. Pioneer in ecological movement, first CA Certified Organic vineyard on Central Coast. Produces unsulfited wines."
+    },
+    {
+      "name": "OUROBOROS WINES",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/OUROBOROS-WINES.md",
+      "abc_license": "629867 (Active)",
+      "website_found": "https://ouroboroswines.com/ (site appears down)",
+      "phone": "",
+      "email": "",
+      "hours": "",
+      "notes": "Address: 495 Barneveld Ave, San Francisco. This is a shared winery facility with multiple tenants (Cellars 33, Fallon Place, Mansfield-Dunne). Website currently not accessible. Unable to verify active operations."
+    },
+    {
+      "name": "OVERSHINE WINE CO",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/OVERSHINE-WINE-CO.md",
+      "abc_license": "653781 (Active)",
+      "website_found": "https://www.overshinewines.com/",
+      "phone": "Capitola: (831) 462-1065 | Healdsburg: (707) 433-2222",
+      "email": "",
+      "hours": "Capitola: Daily 11am-6pm | Healdsburg: Daily 11am-5pm",
+      "notes": "Capitola tasting room at 103 Stockton Ave, Capitola Village. Main winery in Healdsburg at 2201 Westside Rd. Cozy, intimate tasting room close to ocean in Capitola."
+    },
+    {
+      "name": "OZEKI SAKE USA",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/OZEKI-SAKE-USA.md",
+      "abc_license": "80282 (Active)",
+      "website_found": "http://www.ozekisake.com/",
+      "phone": "(831) 637-9217",
+      "email": "",
+      "hours": "Not publicly listed",
+      "notes": "249 Hillcrest Rd, Hollister. Founded 1979, first Japanese sake brewer in U.S. Produces 1 million gallons/year. Chose Hollister for locally grown rice and Sierra Nevada water access. Tasting room availability unknown."
+    },
+    {
+      "name": "P & V WINERY",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/P-&-V-WINERY.md",
+      "abc_license": "602950 (Active)",
+      "website_found": "https://pandvwinery.com/",
+      "phone": "(408) 465-2580",
+      "email": "",
+      "hours": "Sat 11am-5pm, Sun 12pm-5pm, Closed Mon-Fri",
+      "notes": "10155 Dougherty Ave, Morgan Hill. Named after founders Paul and Vicki Kermoyan. Estate Zinfandel and Cabernet Sauvignon. Paul is self-taught winemaker. Family and dog friendly outdoor wine garden. Live music on sunny days. Hosts weddings/events."
+    },
+    {
+      "name": "PARADISE VALLEY VINEYARDS",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/PARADISE-VALLEY-VINEYARDS.md",
+      "abc_license": "None listed",
+      "website_found": "http://paradisevalleyvineyards.com/",
+      "phone": "(408) 779-1208",
+      "email": "solanas@garlic.com",
+      "hours": "First weekend of every month",
+      "notes": "2129 Louis Holstrom Drive, Morgan Hill. Owners: Claude and Evelyn Solanas. Family owned estate at 500ft elevation. Specializes in Bordeaux varietals (Cabernet Sauvignon, Merlot). Tastings at Hiram Morgan Hill house first weekend monthly."
+    },
+    {
+      "name": "PARTAGE WINE",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/PARTAGE-WINE.md",
+      "abc_license": "636247 (Active)",
+      "website_found": "https://www.passaggiowines.com/ (Different business - Saison Cellar connection)",
+      "phone": "",
+      "email": "",
+      "hours": "",
+      "notes": "346 N Santa Cruz Ave, Los Gatos. Appears connected to Saison Cellar tasting room (Mark Bright, sommelier/restaurateur). Partage Cellars winery in Ben Lomond. Name means 'to share' in French. Boutique family-owned Santa Cruz Mountains producer."
+    },
+    {
+      "name": "PASSAGGIO WINES",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/PASSAGGIO-WINES.md",
+      "abc_license": "624773 (Active)",
+      "website_found": "https://www.passaggiowines.com/",
+      "phone": "Treasure Island: (707) 548-5366 | Glen Ellen: (707) 719-9813",
+      "email": "Carole@passaggiowines.com",
+      "hours": "Treasure Island: Sat-Sun 1pm-5pm | Glen Ellen location also available",
+      "notes": "Treasure Island at 995 Ninth St, Bldg 201 Rm 104, San Francisco. Also Glen Ellen location at 14301 Arnold Drive. Owner/winemaker Cindy Cosco (former cop). Founded 2007, moved to Treasure Island 2021. Produces 1,750 cases, 15 wines. Rhone/European varieties. Outdoor picnic seating available."
+    },
+    {
+      "name": "PELAYO CIDER",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/PELAYO-CIDER.md",
+      "abc_license": "632822 (Active)",
+      "website_found": "https://www.pelayocider.com/",
+      "phone": "",
+      "email": "",
+      "hours": "",
+      "notes": "3761 Fairview Rd, Hollister. Founders: Anthony and Natalie Copriviza. Asturian-style cider made from 100% Pajaro Valley apples. Bulk aged 6+ months, no additives, dry and unfiltered, spontaneous ferment with native yeast. Available at Windmill Market (San Juan Bautista) and Crave Wine Company (Hollister)."
+    },
+    {
+      "name": "PELIO VINEYARD",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/PELIO-VINEYARD.md",
+      "abc_license": "607900 (Active)",
+      "website_found": "https://www.pelioestatewines.com/",
+      "phone": "(831) 298-7402",
+      "email": "contact@pelioestatewines.com",
+      "hours": "Thu-Sun 11am-6pm, Closed Mon-Wed",
+      "notes": "Business address: 14573 Big Basin Way, Saratoga (LLC registration). Actual vineyard/tasting room: 25 Pilot Rd, Carmel Valley. Boutique winery, sustainably/organically farmed. Winemakers: Greg and Chris Vita (father-son). Produces 1,000 cases annually: Pinot Noir, Chardonnay, Rosé, Sparkling. Started bottling 2016."
+    },
+    {
+      "name": "PINNACLES BREWING COMPANY",
+      "file": "/Users/dtong/Documents/Wineries/wiki_markdown/PINNACLES-BREWING-COMPANY.md",
+      "abc_license": "616696 (Active)",
+      "website_found": "None (operates at Damm Vineyards)",
+      "phone": "",
+      "email": "",
+      "hours": "Sun 12pm-4pm",
+      "notes": "3028 Cienega Rd, Hollister. Brewery/winery/event venue at Damm Vineyards. Brewers: Ralph Chavez and Jared Gill. Established 2019. 6-7 beers on tap. Open Sundays only. Also has Facebook/Instagram presence."
+    }
+  ],
+  "summary": {
+    "total_wineries_checked": 15,
+    "websites_found": 13,
+    "websites_active": 12,
+    "no_website": 2,
+    "notes": "NAVE appears to be hotel cafe rather than winery. ONE ACRE ESTATES has no online presence (very new). Several wineries have active websites with full contact info. Ouroboros website currently down but exists. Pinnacles Brewing operates at Damm Vineyards location."
+  }
+}

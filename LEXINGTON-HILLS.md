@@ -6,7 +6,7 @@
 | Winemaker | |
 | Address | 19800 OLD SANTA CRUZ HWY, LOS GATOS, CA  95033-8843 |
 | Phone | |
-| Web Site | |
+| Web Site | [https://www.lexingtonhillsestate.com/](https://www.lexingtonhillsestate.com/) |
 | Email | |
 | First Vintage | |
 | Current Production | |

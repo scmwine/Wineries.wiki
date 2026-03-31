@@ -6,7 +6,7 @@
 | Winemaker | |
 | Address | 309 CAPITOLA AVE, CAPITOLA, CA  95010-3206 |
 | Phone | |
-| Web Site | |
+| Web Site | [https://rexfordwinery.com/](https://rexfordwinery.com/) |
 | Email | |
 | First Vintage | |
 | Current Production | |

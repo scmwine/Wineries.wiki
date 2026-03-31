@@ -5,9 +5,9 @@
 | Owners | REDWOOD RIDGE ESTATE LLC |
 | Winemaker | |
 | Address | 21435 SUMMIT RD, LOS GATOS, CA  95033-8400 |
-| Phone | |
-| Web Site | |
-| Email | |
+| Phone | (408) 888-8881 |
+| Web Site | [http://www.redwoodridgeestate.com/](http://www.redwoodridgeestate.com/) |
+| Email | [info@redwoodridgeestate.com](mailto:info@redwoodridgeestate.com) |
 | First Vintage | |
 | Current Production | |
 | CA ABC License | 465484 (Active) |

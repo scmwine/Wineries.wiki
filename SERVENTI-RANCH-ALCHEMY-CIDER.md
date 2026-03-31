@@ -6,7 +6,7 @@
 | Winemaker | |
 | Address | 65 LITCHFIELD LN, WATSONVILLE, CA  95076-0617 |
 | Phone | |
-| Web Site | |
+| Web Site | [https://serventiranch.com/](https://serventiranch.com/) |
 | Email | |
 | First Vintage | |
 | Current Production | |

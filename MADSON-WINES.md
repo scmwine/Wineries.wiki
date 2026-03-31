@@ -5,8 +5,8 @@
 | Owners | MADSON WINES, LLC |
 | Winemaker | |
 | Address | 328 INGALLS ST, G,SANTA CRUZ, CA  95060-5882 |
-| Phone | |
-| Web Site | |
+| Phone | (831) 204-0343 |
+| Web Site | [https://www.madsonwines.com/](https://www.madsonwines.com/) |
 | Email | |
 | First Vintage | |
 | Current Production | |

@@ -13,7 +13,7 @@ Notable winemakers, vineyard owners, and wine pioneers of the Santa Cruz Mountai
 - [Dave Bennion](Dave-Bennion)
 - [Ian Brand](Ian-Brand)
 - [Bradley Brown](Bradley-Brown)
-- [Ken Burnap](Ken-Burnap)
+- [Ken Burnap](people/KEN-BURNAP) - Santa Cruz Mountain Vineyard (1931-2025)
 
 ## C
 - [Binyomin Cantz](Binyomin-Cantz)
@@ -31,6 +31,7 @@ Notable winemakers, vineyard owners, and wine pioneers of the Santa Cruz Mountai
 ## F
 - [Daniel Farber](Daniel-Farber)
 - [Roy "Bud" Fellom](Roy-Bud-Fellom)
+- [Dr. Thomas Fogarty](people/DR-THOMAS-FOGARTY) - Thomas Fogarty Winery (1934-2025)
 - [Nancy Freire](Nancy-Freire)
 
 ## G
@@ -50,10 +51,10 @@ Notable winemakers, vineyard owners, and wine pioneers of the Santa Cruz Mountai
 - [Katy Lovell](Katy-Lovell)
 
 ## M
-- [Michael Martella](Michael-Martella)
+- [Michael Martella](people/MICHAEL-MARTELLA) - Thomas Fogarty Winery (1981-2019), Martella Wines
 - [Paul Masson](Paul-Masson) (1859-1940) - Historic wine pioneer
 - [Jeff Meier](Jeff-Meier)
-- [Bob Mullen](Bob-Mullen)
+- [Bob Mullen](people/BOB-MULLEN) - Woodside Vineyards (1926-2025)
 - [Bill Murphy](Bill-Murphy)
 
 ## N

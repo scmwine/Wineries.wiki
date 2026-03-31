@@ -5,8 +5,8 @@
 | Owners | PLACEHOLDER RANCH LLC |
 | Winemaker | |
 | Address | 9645 ALPINE RD, LA HONDA, CA  94020-9763 |
-| Phone | |
-| Web Site | |
+| Phone | (650) 749-0059 |
+| Web Site | [https://www.mindegoridge.com/](https://www.mindegoridge.com/) |
 | Email | |
 | First Vintage | |
 | Current Production | |

@@ -1,0 +1,546 @@
+{
+  "batch": 3,
+  "date_processed": "2026-03-30",
+  "starting_winery": "APTOS-CREEK-VINEYARD",
+  "wineries_processed": 32,
+  "findings": [
+    {
+      "name": "APTOS CREEK VINEYARD",
+      "file": "APTOS-CREEK-VINEYARD.md",
+      "status": "Has website listed",
+      "current_website": "http://www.aptoscreekvineyard.com/",
+      "validation": "Website already listed in file",
+      "notes": "Email and phone already listed"
+    },
+    {
+      "name": "APTOS VINEYARD",
+      "file": "APTOS-VINEYARD.md",
+      "status": "Website found - UPDATE NEEDED",
+      "current_website_in_file": "No Web Site",
+      "found_website": "https://www.aptosvineyard.com/",
+      "contact_info": {
+        "phone": "(831) 688-3856",
+        "email": "Not listed publicly",
+        "address": "7278 Mesa Drive, Aptos, CA 95003",
+        "tasting_room": "105 C Post Office Drive, Aptos Village",
+        "hours": "Saturday and Sunday 12-6pm"
+      },
+      "notes": "Winery was revived by James Baker family after Judge John Marlo's passing. Now works with winemaker John Benedetti. Original Patti & John Marlo still listed as owners in file but may need updating.",
+      "recommended_action": "Update website field and verify current ownership"
+    },
+    {
+      "name": "ARMITAGE WINERY / ARMITAGE WINES",
+      "file": "ARMITAGE-WINERY.md and ARMITAGE-WINES.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "545153 (Active)",
+      "current_website_in_file": "No website",
+      "found_website": "https://www.armitagewines.com/",
+      "contact_info": {
+        "phone": "(831) 204-8815",
+        "email": "Not listed publicly",
+        "address": "705 Canham Rd, Scotts Valley, CA 95066-2729",
+        "winemaker": "Brandon Armitage",
+        "hours": "Tasting room CLOSED - check Events page for wine festivals"
+      },
+      "notes": "Brandon Armitage is President and Winemaker. Started in 2008, took over Heart O' The Mountain Estate in 2013. Tasting room closed but online store open through Feb 2026. Also winemaker for Roudon-Smith.",
+      "recommended_action": "Update both files with website and note that tasting room is closed"
+    },
+    {
+      "name": "ATELIER DES SAVANTS FOUS",
+      "file": "ATELIER-DES-SAVANTS-FOUS.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "624052 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.asfwine.com/",
+      "contact_info": {
+        "phone": "(669) 306-8866",
+        "email": "Not listed publicly",
+        "address": "6500 Brem Ln, Gilroy, CA 95020-7001",
+        "founder": "Tim Slater"
+      },
+      "notes": "Co-op and custom crush winery. 'Mad Scientists Workshop'. Multi-user facility hosting 10+ small wineries. 40,000 sq ft of temperature controlled winemaking space. Started 2021. New Type 93 Estate Tasting Event Permit in 2026.",
+      "recommended_action": "Add website and updated facility information"
+    },
+    {
+      "name": "AUGUST WEST",
+      "file": "AUGUST-WEST.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "544533 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.augustwestwine.com/",
+      "contact_info": {
+        "phone": "(415) 225-2891",
+        "email": "Not listed publicly",
+        "address": "540 Barneveld Ave, Suite K, San Francisco, CA 94124-1800",
+        "hours": "Thursday-Sunday 10-5"
+      },
+      "notes": "Started with 2002 vintage. Produces Pinot Noir and Chardonnay from Rosella's Vineyard (Santa Lucia Highlands) and Graham Family Vineyards (Russian River Valley). Located in SF produce district.",
+      "recommended_action": "Add website and contact information"
+    },
+    {
+      "name": "ASIAGO VINEYARDS",
+      "file": "ASIAGO-VINEYARDS.md",
+      "status": "No website found",
+      "current_website_in_file": "Empty",
+      "found_website": "None",
+      "contact_info": {
+        "phone": "(408) 867-2503",
+        "email": "Not found",
+        "address": "17659 Montebello Road, Cupertino",
+        "owner": "Tony Rigoni"
+      },
+      "notes": "ABC license granted April 2009. Address confirmed. No active website or social media presence found. Tony G Rigoni confirmed as resident at this address.",
+      "recommended_action": "No website to add - appears to be private operation"
+    },
+    {
+      "name": "BALMASEDA WINERY",
+      "file": "BALMASEDA-WINERY.md",
+      "status": "No current website found",
+      "current_website_in_file": "Empty (references pandolwines.com in text)",
+      "found_website": "None active",
+      "contact_info": {
+        "phone": "(831) 466-9493",
+        "address": "821 Hanover St, Santa Cruz, CA 95062",
+        "winemaker": "Jenny Pandol",
+        "owner": "Pandol Family"
+      },
+      "notes": "First vintage 2006, planned first commercial release summer 2010. No current web presence found. May no longer be operating under this name.",
+      "recommended_action": "Verify if still operating - no website found"
+    },
+    {
+      "name": "BAREBOTTLE BREWING COMPANY",
+      "file": "BAREBOTTLE-BREWING-COMPANY.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "557382 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.barebottle.com/",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "1525 Cortland Ave, San Francisco, CA 94110-5714",
+        "additional_locations": "Santa Clara, Menlo Park, Walnut Creek"
+      },
+      "notes": "Primarily brewery but licensed to make wine since 2019. Multiple taproom locations across Bay Area.",
+      "recommended_action": "Add website and note wine production capability"
+    },
+    {
+      "name": "BARTOLO",
+      "file": "BARTOLO.md",
+      "status": "Website found - UPDATE NEEDED",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.facebook.com/equinoxwinery/",
+      "contact_info": {
+        "phone": "(831) 338-2646",
+        "email": "jeffiner@sbcglobal.net",
+        "address": "427-C Swift Street, Santa Cruz, CA 95060",
+        "winemaker": "Barry Jackson (deceased Sept 2024)",
+        "owner": "Jennifer and Barry Jackson"
+      },
+      "notes": "Barry Jackson passed away September 2024. Made under same facility as Equinox Champagne Cellars. Still wines from Italian varietals. Current status uncertain after Jackson's passing.",
+      "recommended_action": "Update with social media link and note about Barry Jackson's passing - verify current operating status"
+    },
+    {
+      "name": "BELLA MONTAGNA",
+      "file": "BELLA-MONTAGNA.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "641826 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.bellamontagna.net/",
+      "contact_info": {
+        "phone": "(408) 274-3900",
+        "email": "info@bellamontagna.net",
+        "address": "3786 Quimby Rd, San Jose, CA 95148-3201",
+        "owners": "Victor and Stacie Klee",
+        "hours": "By appointment only"
+      },
+      "notes": "Property purchased 2001, historic Mirassou Winery property dating to mid-1800s. First bottling 2007. 12+ acre property. Hosts events and weddings.",
+      "recommended_action": "Add website and contact information"
+    },
+    {
+      "name": "BENT DIME",
+      "file": "BENT-DIME.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "671973 (Active, issued Feb 2026)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://bentdimewinery.com/",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "6500 Brem Ln, Gilroy, CA 95020-7001 (ABC license) / Scotts Valley (actual location)",
+        "specialty": "Lemoncello and Orancello (wine-based liqueurs)"
+      },
+      "notes": "Located in Scotts Valley, not Gilroy. Brem Lane address may be shared facility (same as Atelier des Savants Fous). Specializes in wine-based products and traditional liqueur-making.",
+      "recommended_action": "Add website and clarify actual location vs ABC license address"
+    },
+    {
+      "name": "BERGIN WINE COMPANY",
+      "file": "BERGIN-WINE-COMPANY.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "658921 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.berginsipila.com",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "585 Fitzgerald Ave, San Martin, CA 95046-9431 (Also listed as 255 Fitzgerald Ave)",
+        "owners": "Rich and Rosy Bergin",
+        "also_known_as": "Little Uvas Vineyards"
+      },
+      "notes": "Operates as Little Uvas Vineyards. Shares tasting lounge with DeRose Winery. Estate-grown Sauvignon Blanc, Merlot, Syrah, Barbera, Cabernet Sauvignon. Offers wood-fired pizza and pasta nights.",
+      "recommended_action": "Add website and note connection to Little Uvas Vineyards"
+    },
+    {
+      "name": "BIRICHINO",
+      "file": "BIRICHINO.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "573068 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.birichino.com",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "204 Church St, Santa Cruz, CA 95060-3810",
+        "founders": "Alex Krause and John Locke",
+        "hours": "Wed-Sun (specific hours on website)"
+      },
+      "notes": "Founded 2008. Low-intervention wines from historic vineyards (19th-20th century). Downtown Santa Cruz location, one block west of Pacific Ave.",
+      "recommended_action": "Add website and contact information"
+    },
+    {
+      "name": "BLACK RIDGE",
+      "file": "BLACK-RIDGE.md",
+      "status": "Website found - UPDATE NEEDED",
+      "current_website_in_file": "Empty (http://www.blackridgevineyards.com mentioned but not in website field)",
+      "found_website": "https://blackridgevineyards.com/",
+      "contact_info": {
+        "phone": "(408) 399-6396",
+        "email": "Not listed",
+        "address": "18550 Black Road, Los Gatos, CA 95033",
+        "owners": "Fred Faltersack and Jim Landes (partners)",
+        "vineyard_manager": "Bill Brosseau"
+      },
+      "notes": "21 acres, multiple varietals. 70 acre ranch. First vintage 2005. Tasting room shows as CLOSED on Yelp (March 2026).",
+      "recommended_action": "Add website to proper field and verify current tasting room status"
+    },
+    {
+      "name": "BLADE & TALON WINE",
+      "file": "BLADE-&-TALON-WINE.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "644608 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.bladeandtalon.com/",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "6500 Brem Ln, Gilroy, CA 95020-7001 (ABC) / Actual location: Tres Pinos, San Benito County"
+      },
+      "notes": "Located in Tres Pinos, not Gilroy. Brem Lane is likely shared facility address. Small batch wines from San Benito County. Native yeast, unfiltered, minimal intervention. Inspired by history, science, creativity.",
+      "recommended_action": "Add website and clarify actual location"
+    },
+    {
+      "name": "BOCCAROSSA",
+      "file": "BOCCAROSSA.md",
+      "status": "Limited info found",
+      "abc_license": "516188 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "None (Yelp page only)",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "19620 Redberry Dr, Los Gatos, CA 95030-2944",
+        "owner": "Jim Schwabe & Doug Aumack (spelled BACCAROSSA in some sources)",
+        "winemaker": "Jim Schwabe"
+      },
+      "notes": "Micro winery, garage-style operation. No tasting room. 'Baccarossa means redberry in Italian'. Traditional techniques, 2-3 year barrel aging. Depends on local wine merchants for distribution.",
+      "recommended_action": "Verify spelling (Boccarossa vs Baccarossa) and note no website/tasting room"
+    },
+    {
+      "name": "BONNY DOON VINEYARD",
+      "file": "BONNY-DOON-VINEYARD.md",
+      "status": "Has website listed",
+      "current_website": "http://www.bonnydoonvineyard.com",
+      "validation": "Website already listed in file",
+      "notes": "Owner/Winemaker: Randall Grahm. 328 Ingalls Street, Santa Cruz. Phone already listed."
+    },
+    {
+      "name": "BOTTLE JACK WINES",
+      "file": "BOTTLE-JACK-WINES.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "607273 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.bottlejackwines.com/",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "328 Ingalls St, D, Santa Cruz, CA 95060-5882 (tasting room)",
+        "main_winery": "1088 La Madrona Drive, Santa Cruz, CA 95060",
+        "winemaker": "John Ritchey IV"
+      },
+      "notes": "Started by John Ritchey during enology degree at Fresno State. Name from Moldova Peace Corps experience. Part of Surf City Vintners Collective. Two Santa Cruz locations.",
+      "recommended_action": "Add website and contact information"
+    },
+    {
+      "name": "BOZZANO & CO",
+      "file": "BOZZANO-&-CO.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "622918 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://bozzanoandcompany.com/",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "1480 E Main Ave, Morgan Hill, CA 95037-3201 (ABC license)",
+        "actual_location": "San Luis Obispo, California",
+        "owner": "Anthony Bozzano"
+      },
+      "notes": "Wine business solutions - grape and bulk wine sourcing/sales, custom brand development. Based in San Luis Obispo, not Morgan Hill. Morgan Hill address may be mailing/licensing only.",
+      "recommended_action": "Add website and clarify business type (not traditional winery)"
+    },
+    {
+      "name": "BRUZZONE FAMILY VINEYARDS",
+      "file": "BRUZZONE-FAMILY-VINEYARDS.md",
+      "status": "Has website listed",
+      "current_website": "http://www.bruzzonevineyards.com",
+      "validation": "Website already listed in file",
+      "notes": "Owners: John and Berna Bruzzone. 433 Sunridge Drive, Scotts Valley. Phone and email already listed."
+    },
+    {
+      "name": "BURRELL SCHOOL",
+      "file": "BURRELL-SCHOOL.md",
+      "status": "Website found - UPDATE NEEDED",
+      "current_website_in_file": "Empty (http://www.burrellschool.com mentioned in text)",
+      "found_website": "https://burrellschool.com/",
+      "contact_info": {
+        "phone": "(408) 353-6290",
+        "email": "info@burrellschool.com",
+        "address": "24060 Summit Road, Los Gatos",
+        "owners": "Anne and Dave Moulton",
+        "winemaker": "Dave Moulton",
+        "hours": "Friday 1-6pm, Saturday 12-6pm, Sunday 1-6pm (March 2026)"
+      },
+      "notes": "Historic property. Vineyard established 1973. Phone already listed in file. Website mentioned in text but not in website field.",
+      "recommended_action": "Add website to proper field and email"
+    },
+    {
+      "name": "BYINGTON",
+      "file": "BYINGTON.md",
+      "status": "Website found - UPDATE NEEDED",
+      "current_website_in_file": "Empty (http://www.byington.com mentioned in text)",
+      "found_website": "https://byington.com/",
+      "contact_info": {
+        "phone": "(408) 354-1111",
+        "email": "operations@byington.com",
+        "address": "21850 Bear Creek Road, Los Gatos, CA 95033",
+        "owners": "Bill and Mary Byington",
+        "hours": "Fri 1-6pm, Sat 12-6pm, Sun 1-6pm"
+      },
+      "notes": "Established 1987. 95 acre property. Hosts weddings and events. Home to Downhill Winery. Phone already in file.",
+      "recommended_action": "Add website to proper field and email"
+    },
+    {
+      "name": "CALERA WINE COMPANY",
+      "file": "CALERA-WINE-COMPANY.md",
+      "status": "Has website listed",
+      "current_website": "http://www.calerawine.com",
+      "validation": "Website already listed in file",
+      "notes": "11300 Cienega Road, Hollister. Phone already listed."
+    },
+    {
+      "name": "CALERRAIN",
+      "file": "CALERRAIN.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "625375 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://calerrainwine.com/",
+      "contact_info": {
+        "phone": "(408) 856-9033",
+        "email": "Not listed",
+        "address": "6500 Brem Ln, Gilroy, CA 95020-7001 (production)",
+        "tasting_room": "10220 Jean Ellen Ct, Gilroy, CA 95020",
+        "owner": "LCGM LLC",
+        "hours": "Saturday-Sunday 12-5pm"
+      },
+      "notes": "Founded 2016. Produces ~1700 cases/year. Has production facility at Brem Lane and separate tasting room.",
+      "recommended_action": "Add website and contact information"
+    },
+    {
+      "name": "CAMEL HILL VINEYARD",
+      "file": "CAMEL-HILL-VINEYARD.md",
+      "status": "Has website listed",
+      "current_website": "http://camelhillvineyard.com/",
+      "validation": "Website already listed in file",
+      "notes": "Owners: Jon & BJ Anderson. 18951 Bear Creek Road, Los Gatos. Phone and email already listed."
+    },
+    {
+      "name": "CARDELLA WINERY",
+      "file": "CARDELLA-WINERY.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "514673 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "http://www.cardellawinery.com/",
+      "contact_info": {
+        "phone": "(559) 996-0011",
+        "email": "Not listed",
+        "address": "10034 Cienega Rd, Hollister, CA 95023-9617 (ABC license)",
+        "actual_location": "41424 W. Panoche Rd, Mendota, CA",
+        "hours": "Monday-Saturday by appointment only"
+      },
+      "notes": "Family owned boutique winery in San Joaquin Valley, NOT Hollister. Cienega Rd address is licensing only. Actual winery in Mendota.",
+      "recommended_action": "Add website and clarify actual location in Mendota vs ABC license address"
+    },
+    {
+      "name": "CARINI WINERY",
+      "file": "CARINI-WINERY.md",
+      "status": "Has website listed",
+      "current_website": "http://www.cariniwine.com",
+      "validation": "Website already listed in file",
+      "notes": "Based in Hayfork, Trinity County. Made wine from Pinnacle Vineyard in Santa Cruz Mountains (last release 2001)."
+    },
+    {
+      "name": "CASA DE FRUTA WINERY",
+      "file": "CASA-DE-FRUTA-WINERY.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "603307 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.casadefruta.com/",
+      "contact_info": {
+        "phone": "800-543-1702 (online sales), 408-842-7282 (business)",
+        "email": "info@casadefruta.com",
+        "address": "9840 Pacheco Pass Hwy, Hollister, CA 95023 (ABC) / 10021 Pacheco Pass Highway (main)"
+      },
+      "notes": "Award winning wines from Zanger Vineyards. Classic Cabernet and unique fruit wines. Complimentary wine tasting at Casa de Wine or Fruit Stand. Large tourist attraction with RV park, cabins, etc.",
+      "recommended_action": "Add website and contact information"
+    },
+    {
+      "name": "CASTILLOS HILLSIDE SHIRE WINERY",
+      "file": "CASTILLOS-HILLSIDE-SHIRE-WINERY.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "485388 (Active)",
+      "current_website_in_file": "Empty (CASTILLO'S file has http://castilloshillsideshirewinery.com/)",
+      "found_website": "https://www.castilloshillsideshirewinery.com/",
+      "contact_info": {
+        "phone": "(408) 776-8200 (ABC listing) / (408) 778-0373 (other file)",
+        "email": "Not listed",
+        "address": "2215 Liberata Dr, Morgan Hill, CA 95037-9347",
+        "winemaker": "Jess Castillo",
+        "owner": "Castillo family"
+      },
+      "notes": "First vintage 2007. Two files exist (with and without apostrophe). Website listed in CASTILLO'S file but not CASTILLOS file.",
+      "recommended_action": "Consolidate duplicate files and ensure website in both"
+    },
+    {
+      "name": "CENTAMO",
+      "file": "CENTAMO.md",
+      "status": "Limited info found",
+      "abc_license": "654896 (Active, issued Feb 2025)",
+      "current_website_in_file": "Empty",
+      "found_website": "None found",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "3055 School Rd, San Juan Bautista, CA 95045-9614",
+        "owner": "Vicente Martin Sandoval",
+        "winemaker": "Vince Sandoval"
+      },
+      "notes": "Newly opened winery (debut 2025). Makes Centamo Apricot Wine and Apricot Imperial Cider using B&R Farms Blenheim apricots. Featured at 69th Annual Gabilan Seneca Wine & Food Tasting Sept 2025.",
+      "recommended_action": "Monitor for website launch - very new operation"
+    },
+    {
+      "name": "CHAINE D'OR VINEYARDS",
+      "file": "CHAINE-D'OR-VINEYARDS.md",
+      "status": "Website found - UPDATE NEEDED",
+      "current_website_in_file": "Empty (http://www.chainedor.com mentioned in text)",
+      "found_website": "http://www.chainedor.com (appears dormant)",
+      "contact_info": {
+        "phone": "(650) 851-8977",
+        "email": "Not listed",
+        "address": "140 Sunrise Drive, Woodside, CA 94062",
+        "original_owners": "Jerry and Anne Anderson (retired 2007)",
+        "current_operators": "Paul and Stefania Romero (2007-2014)"
+      },
+      "notes": "Original owners retired 2007, turned over to Romeros. Romeros moved to Gilroy 2014 to open Stefania Winery. Current status of Chaine d'Or label uncertain. Website mentioned but not in website field.",
+      "recommended_action": "Verify current status and update accordingly"
+    },
+    {
+      "name": "CHANCE CREEK VINEYARDS",
+      "file": "CHANCE-CREEK-VINEYARDS.md",
+      "status": "Website found - UPDATE NEEDED",
+      "current_website_in_file": "None",
+      "found_website": "https://chancecreekvineyards.com/",
+      "contact_info": {
+        "phone": "(415) 834-9675 / (831) 423-3006",
+        "email": "Not listed",
+        "address": "P.O. Box 251 Davenport CA 95017",
+        "actual_location": "Redwood Valley, Mendocino County",
+        "owner": "Louis Bock",
+        "winemaker": "Lou Bock"
+      },
+      "notes": "File says Davenport address but winery is actually in Redwood Valley, Mendocino County (not Santa Cruz area). CCOF certified organic. Purchased 1979. Sangiovese, Sauvignon Blanc, Viognier.",
+      "recommended_action": "Add website and clarify location - may not belong in Santa Cruz Mountains wiki"
+    },
+    {
+      "name": "CHAPTER 11 MEADERY",
+      "file": "CHAPTER-11-MEADERY.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "632694 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "https://www.chapter11cellars.net",
+      "contact_info": {
+        "phone": "(408) 659-6440",
+        "email": "info@chapter11cellars.net",
+        "address": "460 Lincoln Ave, Ste 55, San Jose, CA 95126-3888",
+        "hours": "Wed-Fri 4-10pm, Sat 12-10pm, Sun 12-9pm"
+      },
+      "notes": "South Bay's only meadery. Makes hard ciders and cysers (mead + cider). Willow Glen neighborhood. Trivia Night Wednesdays 7:30-9pm.",
+      "recommended_action": "Add website and contact information"
+    },
+    {
+      "name": "CHARLES USHER",
+      "file": "CHARLES-USHER.md",
+      "status": "Website found - UPDATE NEEDED",
+      "abc_license": "489164 (Active)",
+      "current_website_in_file": "Empty",
+      "found_website": "http://www.usherwines.com/",
+      "contact_info": {
+        "phone": "Not listed",
+        "email": "Not listed",
+        "address": "24110 Congress Springs Rd, Saratoga, CA 95070-9706",
+        "owner": "Kathleen Ann James and husband",
+        "winemaker": "Owner (Charles Zemenick)"
+      },
+      "notes": "Family owned winery. Named Charles Usher in memory of owner's father Charles Zemenick. Small-lot handcrafted wines, custom blends. By appointment only. Owner and wife Kathleen host all tastings.",
+      "recommended_action": "Add website and contact information"
+    }
+  ],
+  "summary": {
+    "total_reviewed": 32,
+    "already_had_websites": 7,
+    "websites_found_to_add": 21,
+    "no_website_found": 4,
+    "notes": "Processed wineries from APTOS-CREEK-VINEYARD through CHARLES-USHER alphabetically. Several wineries share the 6500 Brem Lane, Gilroy address which appears to be a shared production facility (Atelier des Savants Fous). Some wineries have ABC license addresses that differ from their actual operating locations. Barry Jackson (Bartolo/Equinox) passed away Sept 2024 - status needs verification. Chance Creek Vineyards appears to be in Mendocino County, not Santa Cruz area."
+  },
+  "sources": [
+    "https://www.aptosvineyard.com/",
+    "https://www.armitagewines.com/",
+    "https://www.asfwine.com/",
+    "https://www.augustwestwine.com/",
+    "https://www.barebottle.com/",
+    "https://www.bellamontagna.net/",
+    "https://bentdimewinery.com/",
+    "https://www.berginsipila.com/",
+    "https://www.birichino.com/",
+    "https://blackridgevineyards.com/",
+    "https://www.bladeandtalon.com/",
+    "https://www.bottlejackwines.com/",
+    "https://bozzanoandcompany.com/",
+    "https://burrellschool.com/",
+    "https://byington.com/",
+    "https://calerrainwine.com/",
+    "http://www.cardellawinery.com/",
+    "https://www.casadefruta.com/",
+    "https://www.castilloshillsideshirewinery.com/",
+    "https://chancecreekvineyards.com/",
+    "https://www.chapter11cellars.net/",
+    "http://www.usherwines.com/"
+  ]
+}

@@ -6,7 +6,7 @@
 | Winemaker | |
 | Address | 3761 FAIRVIEW RD, HOLLISTER, CA  95023-9323 |
 | Phone | |
-| Web Site | |
+| Web Site | [https://www.pelayocider.com/](https://www.pelayocider.com/) |
 | Email | |
 | First Vintage | |
 | Current Production | |

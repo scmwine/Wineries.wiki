@@ -1,0 +1,5310 @@
+{
+  "total": 480,
+  "with_websites": 91,
+  "without_websites": 389,
+  "priority_count": 168,
+  "wineries": [
+    {
+      "name": "Page Mill Winery",
+      "filename": "PAGE-MILL-WINERY.md",
+      "address": "1960 S. Livermore Avenue, Livermore, CA 94550",
+      "website": "http://www.pagemillwinery.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Varieties: Cabernet Sauvignon",
+      "filename": "Betchart-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Elliston",
+      "filename": "ELLISTON.md",
+      "address": "|",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Mirassou Winery",
+      "filename": "MIRASSOU-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Zanger Vineyards",
+      "filename": "ZANGER-VINEYARDS.md",
+      "address": "10021 Pacheco Pass Highway, Hollister",
+      "website": "http://www.casadefruta.com/wine.aspx",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "DeRose Vineyards",
+      "filename": "DEROSE-WINERY.md",
+      "address": "9970 Cienega Road, Hollister 95023",
+      "website": "http://www.derosewine.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Dunne-Ranch",
+      "filename": "Dunne-Ranch.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "DISCOVINO",
+      "filename": "DISCOVINO.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "626653 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "PRIVATE VINE WINES",
+      "filename": "PRIVATE-VINE-WINES.md",
+      "address": "815 ALMAR AVE, UNIT H,SANTA CRUZ, CA  95060-5873",
+      "website": "",
+      "has_website": false,
+      "abc_status": "556005 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "NEELY WINE",
+      "filename": "NEELY-WINE.md",
+      "address": "555-575 PORTOLA RD, PORTOLA VALLEY, CA  94028",
+      "website": "",
+      "has_website": false,
+      "abc_status": "569961 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "WOLFF AND FATHER WINES",
+      "filename": "WOLFF-AND-FATHER-WINES.md",
+      "address": "514 CALABASAS RD, WATSONVILLE, CA  95076-0412",
+      "website": "",
+      "has_website": false,
+      "abc_status": "513006 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Hecker Pass Winery",
+      "filename": "HECKER-PASS-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "HARRINGTON.md",
+      "address": "San Francisco",
+      "website": "http://www.harringtonwine.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "[Vineyards](Vineyards)",
+      "filename": "space.menu.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Valley Vista Vineyard",
+      "filename": "Valley-Vista-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Dettamanti Vineyards![Dettamanti1.JPG](images/Dettamanti1.JPG)",
+      "filename": "DETTAMANTI-VINEYARDS.md",
+      "address": "| Phone",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "MANCINI DI LUCCA WINERY",
+      "filename": "MANCINI-DI-LUCCA-WINERY.md",
+      "address": "1480 E MAIN AVE, MORGAN HILL, CA  95037-3201",
+      "website": "",
+      "has_website": false,
+      "abc_status": "619237 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "PARTAGE WINE",
+      "filename": "PARTAGE-WINE.md",
+      "address": "346 N SANTA CRUZ AVE, LOS GATOS, CA  95030-7243",
+      "website": "",
+      "has_website": false,
+      "abc_status": "636247 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "La Rusticana d'Orsa",
+      "filename": "LA-RUSTICANA-D'ORSA.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Annamaria's Vineyard",
+      "filename": "Annamaria's-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ONE ACRE ESTATES WINERY",
+      "filename": "ONE-ACRE-ESTATES-WINERY.md",
+      "address": "9548 ESTATES DR, GILROY, CA  95020-9192",
+      "website": "",
+      "has_website": false,
+      "abc_status": "651541 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Aptos Vineyard",
+      "filename": "APTOS-VINEYARD.md",
+      "address": "7278 Mesa Drive, Aptos, CA 95003",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "TEAM-ZIN.md",
+      "address": "Unit 3 830 Jury Court, San Jose",
+      "website": "http://www.teamzin.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Ross Vineyards",
+      "filename": "ROSS-VINEYARDS.md",
+      "address": "17520 Oak Glen Ave., Morgan Hill 95037",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Muns Vineyard",
+      "filename": "Muns-Vineyard.md",
+      "address": "PO Box 1877, Los Gatos, CA 95031-1877",
+      "website": "http://munsvineyard.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Bonny Doon",
+      "filename": "BONNY-DOON-VINEYARD.md",
+      "address": "328 Ingalls Street, Santa Cruz",
+      "website": "http://www.bonnydoonvineyard.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Bell Wine Cellars",
+      "filename": "Bell-Wine-Cellars.md",
+      "address": "6200 Washington Street, Yountville, CA.",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "STOCKWELL CELLARS",
+      "filename": "STOCKWELL-CELLARS.md",
+      "address": "1100 FAIR AVE, A,SANTA CRUZ, CA  95060-5855",
+      "website": "",
+      "has_website": false,
+      "abc_status": "531232 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "CASTILLOS HILLSIDE SHIRE WINERY",
+      "filename": "CASTILLOS-HILLSIDE-SHIRE-WINERY.md",
+      "address": "2215 LIBERATA DR, MORGAN HILL, CA  95037-9347",
+      "website": "",
+      "has_website": false,
+      "abc_status": "485388 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Regan Estate Vineyard",
+      "filename": "Regan-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Burrell School",
+      "filename": "BURRELL-SCHOOL.md",
+      "address": "24060 Summit Road, Los Gatos",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "SILVERTIP-VINEYARDS.md",
+      "address": "16644 Upper East Zayante Road, Los Gatos",
+      "website": "http://silvertipvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Family Of Vineyards",
+      "filename": "FAMILY-OF-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "EAST BROTHER BEER COMPANY",
+      "filename": "EAST-BROTHER-BEER-COMPANY.md",
+      "address": "135 4TH ST, #FC08,SAN FRANCISCO, CA  94103",
+      "website": "",
+      "has_website": false,
+      "abc_status": "666837 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "[Cooper-Garrod's](COOPER-GARROD-VINEYARDS)estate Chardonnay vineyard.",
+      "filename": "Gravel-Ridge-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Chaine d'Or![Chaine_dOr.jpg](images/Chaine_dOr.jpg)",
+      "filename": "CHAINE-D'OR-VINEYARDS.md",
+      "address": "140 Sunrise Drive, Woodside, CA 94062",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "LACUNA",
+      "filename": "LACUNA.md",
+      "address": "2059 15TH AVE, SAN FRANCISCO, CA  94116",
+      "website": "",
+      "has_website": false,
+      "abc_status": "619029 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "J WINSTON WINERY",
+      "filename": "J-WINSTON-WINERY.md",
+      "address": "536 LIVE OAK AVE, MORGAN HILL, CA  95037-9240",
+      "website": "",
+      "has_website": false,
+      "abc_status": "613211 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ALARA CELLARS",
+      "filename": "ALARA-CELLARS.md",
+      "address": "90 E 3RD ST, STE 70,MORGAN HILL, CA  95037-3517",
+      "website": "",
+      "has_website": false,
+      "abc_status": "626917 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Frank-Lin Vintners",
+      "filename": "FRANK-LIN-VINTNERS.md",
+      "address": "625 North King Road, San Jose",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "MOUNTAIN VIEW WINERY",
+      "filename": "MOUNTAIN-VIEW-WINERY.md",
+      "address": "1480 E MAIN AVE, STE 1,MORGAN HILL, CA  95037",
+      "website": "",
+      "has_website": false,
+      "abc_status": "551759 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Trout Gulch Vineyards",
+      "filename": "TROUT-GULCH.md",
+      "address": "414 Avalon Avenue, Santa Cruz, California 95060",
+      "website": "http://www.troutgulchvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "R. E. SUMMER RANCH",
+      "filename": "R-E-SUMMER-RANCH.md",
+      "address": "3200 DRYDEN AVE, GILROY, CA  95020-9072",
+      "website": "",
+      "has_website": false,
+      "abc_status": "619945 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "CENTAMO",
+      "filename": "CENTAMO.md",
+      "address": "3055 SCHOOL RD, SAN JUAN BAUTISTA, CA  95045-9614",
+      "website": "",
+      "has_website": false,
+      "abc_status": "654896 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Thomas Fogarty",
+      "filename": "THOMAS-FOGARTY.md",
+      "address": "19501 Skyline Boulevard, Woodside",
+      "website": "http://www.fogartywinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Blossom Hill",
+      "filename": "BLOSSOM-HILL-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ANATUM WINERY",
+      "filename": "ANATUM-WINERY.md",
+      "address": "371 FALCON VIEW TERR, WATSONVILLE, CA  95076",
+      "website": "",
+      "has_website": false,
+      "abc_status": "569037 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "The Mountain Winery",
+      "filename": "THE-MOUNTAIN-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Mission",
+      "filename": "Mission.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Andersen Vineyards",
+      "filename": "ANDERSEN-VINEYARDS.md",
+      "address": "830 Memory Lane, Boulder Creek, CA 95006",
+      "website": "http://www.andersenvineyards.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "BAREBOTTLE BREWING COMPANY",
+      "filename": "BAREBOTTLE-BREWING-COMPANY.md",
+      "address": "1525 CORTLAND AVE, SAN FRANCISCO, CA  94110-5714",
+      "website": "",
+      "has_website": false,
+      "abc_status": "557382 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Olive Hill Lane Press",
+      "filename": "OLIVE-HILL-LANE-PRESS.md",
+      "address": "2995 Woodside Road, Suite 400",
+      "website": "http://www.olivehilllanepress.com/wine/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Andersen Vineyard",
+      "filename": "Andersen-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Fellom Ranch",
+      "filename": "FELLOM-RANCH-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "THREE MONKEYS WINE",
+      "filename": "THREE-MONKEYS-WINE.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "612818 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LIGHTPOST WINERY",
+      "filename": "LIGHTPOST-WINERY.md",
+      "address": "900 LIGHTPOST WY, MORGAN HILL, CA  95037",
+      "website": "",
+      "has_website": false,
+      "abc_status": "589930 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Clos Tita",
+      "filename": "CLOS-TITA.md",
+      "address": "4 Kendall Lane, Santa Cruz, CA 95066",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Conrado Cellars",
+      "filename": "CONRADO-CELLARS.md",
+      "address": "14363 Saratoga Avenue, Suite 206",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Martin Ranch",
+      "filename": "MARTIN-RANCH-WINERY.md",
+      "address": "6675 Redwood Retreat Road, Gilroy",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Felton Empire",
+      "filename": "FELTON-EMPIRE.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Hobo Wine Company",
+      "filename": "HOBO-WINE-CO..md",
+      "address": "10295 Westside Road, Healdsburg, CA 95448",
+      "website": "http://www.hobowines.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "WILDEYE WINERY",
+      "filename": "WILDEYE-WINERY.md",
+      "address": "60 BROWN RD, SAN JUAN BAUTISTA, CA  95045-9603",
+      "website": "",
+      "has_website": false,
+      "abc_status": "482690 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Pessagno",
+      "filename": "PESSAGNO.md",
+      "address": "1645 River Road, Salinas",
+      "website": "http://www.pessagnowines.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Chateau de Montrichard",
+      "filename": "CHATEAU-DE-MONTRICHARD.md",
+      "address": "3210 Paseo Vista Avenue, San Martin CA 95046",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Big Basin Vineyard",
+      "filename": "Big-Basin-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Martin Alfaro",
+      "filename": "MARTIN-ALFARO-WINES.md",
+      "address": "420 Hames Road, Corralitos, CA 95076",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Natal",
+      "filename": "NATAL-VINEYARD.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Troquato Vineyard",
+      "filename": "TROQUATO-VINEYARDS.md",
+      "address": "24130 Big Basin Way, Saratoga",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ERISTAVI WINERY",
+      "filename": "ERISTAVI-WINERY.md",
+      "address": "1300 POTRERO AVE, SAN FRANCISCO, CA  94110-3525",
+      "website": "",
+      "has_website": false,
+      "abc_status": "564512 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Nicasio Vineyards",
+      "filename": "NICASIO-VINEYARD.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "RUSSIAN RIDGE WINERY",
+      "filename": "RUSSIAN-RIDGE-WINERY.md",
+      "address": "919 WASHINGTON ST, SAN CARLOS, CA  94070-5316",
+      "website": "",
+      "has_website": false,
+      "abc_status": "545824 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "DEAURATUS",
+      "filename": "DEAURATUS.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "648646 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Winery",
+      "filename": "Templates.md",
+      "address": "|",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Ahlgren",
+      "filename": "AHLGREN.md",
+      "address": "20320 Highway 9, Boulder Creek, CA 95006",
+      "website": "http://www.ahlgrenvineyard.com/index",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Pinnacle Vineyard",
+      "filename": "Pinnacle-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Elandrich Vineyard",
+      "filename": "Elandrich-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Vanumanutagi Vineyard",
+      "filename": "Vanumanutagi-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Fleming Jenkins",
+      "filename": "FLEMING-JENKINS-VINEYARDS-&-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Savannah-Chanelle",
+      "filename": "SAVANNAH-CHANELLE-VINEYARDS.md",
+      "address": "23600 Congress Springs Road, Saratoga",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Dave Tong",
+      "filename": "Dave-Tong.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Odonata",
+      "filename": "ODONATA.md",
+      "address": "334 Ingalls Street, Santa Cruz, CA 95060",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Atherton Vineyard",
+      "filename": "Atherton-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TMR CELLARS",
+      "filename": "TMR-CELLARS.md",
+      "address": "416 BAHR DR, BEN LOMOND, CA  95005-9643",
+      "website": "",
+      "has_website": false,
+      "abc_status": "591277 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "SERVENTI RANCH ALCHEMY CIDER",
+      "filename": "SERVENTI-RANCH-ALCHEMY-CIDER.md",
+      "address": "65 LITCHFIELD LN, WATSONVILLE, CA  95076-0617",
+      "website": "",
+      "has_website": false,
+      "abc_status": "572136 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Thunder Mountain Winery",
+      "filename": "THUNDER-MOUNTAIN-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CORDEVALLE WINERY",
+      "filename": "CORDEVALLE-WINERY.md",
+      "address": "13800 HUMMINGBIRD LN, SAN MARTIN, CA  95046",
+      "website": "",
+      "has_website": false,
+      "abc_status": "668163 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "STAGIAIRE WINE",
+      "filename": "STAGIAIRE-WINE.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "627650 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Congress Springs",
+      "filename": "CONGRESS-SPRINGS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Uvas Creek Cellars",
+      "filename": "UVAS-CREEK-CELLARS.md",
+      "address": "PO Box 2514, Morgan Hill CA 95038",
+      "website": "http://www.uvascreekcellars.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Silver Mountain",
+      "filename": "Silver-Mountain.md",
+      "address": "PO Box 3636, Santa Cruz Mountains, CA 95063",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Santa Cruz Mountain Vineyard",
+      "filename": "SANTA-CRUZ-MOUNTAIN-VINEYARD.md",
+      "address": "334-A Ingalls, Santa Cruz, CA 95060",
+      "website": "http://www.santacruzmountainvineyard.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CULTIVAR GHIRARDELLI",
+      "filename": "CULTIVAR-GHIRARDELLI.md",
+      "address": "900 NORTH POINT ST, STE E-211,SAN FRANCISCO, CA  94109-1154",
+      "website": "",
+      "has_website": false,
+      "abc_status": "650773 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "The [Varner](Varner)s released a Chardonnay under this label in 2001, made from younger estate grapes from the Bee Block.",
+      "filename": "SPRING-RIDGE.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "P&M Staiger",
+      "filename": "P-&-M-STAIGER.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Bargetto",
+      "filename": "BARGETTO.md",
+      "address": "3535 North Main Street, Soquel CA 95073",
+      "website": "http://www.bargetto.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Woodside Vineyards",
+      "filename": "WOODSIDE.md",
+      "address": "205 Constitution Drive, Menlo Park, CA 94025",
+      "website": "http://www.woodsidevineyards.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TANUKI CIDER",
+      "filename": "TANUKI-CIDER.md",
+      "address": "334 INGALLS ST, # B,SANTA CRUZ, CA  95060-5880",
+      "website": "",
+      "has_website": false,
+      "abc_status": "656878 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "GROVE THE",
+      "filename": "GROVE-THE.md",
+      "address": "7511 PACHECO PASS HWY, HOLLISTER, CA  95023",
+      "website": "",
+      "has_website": false,
+      "abc_status": "527842 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "P & V WINERY",
+      "filename": "P-&-V-WINERY.md",
+      "address": "10155 DOUGHERTY AVE, MORGAN HILL, CA  95037-9212",
+      "website": "",
+      "has_website": false,
+      "abc_status": "602950 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Kirigin Cellars",
+      "filename": "KIRIGIN-CELLARS.md",
+      "address": "11550 Watsonville Road, Gilroy, CA 95020",
+      "website": "http://www.kirigincellars.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Heart's Fire",
+      "filename": "HEART'S-FIRE-WINERY.md",
+      "address": "165 Cristich Lane, Campbell, 95008",
+      "website": "http://www.heartsfirewine.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SOL ROUGE",
+      "filename": "SOL-ROUGE.md",
+      "address": "30 AVENUE G, BLDG 41,TREASURE ISLAND, SAN FRANCISCO, CA  94130",
+      "website": "",
+      "has_website": false,
+      "abc_status": "543779 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ARATA",
+      "filename": "ARATA.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": "🔴"
+    },
+    {
+      "name": "Glenwood Oaks",
+      "filename": "GLENWOOD-OAKS-WINERY.md",
+      "address": "2364 Bean Creek Road, Scotts Valley",
+      "website": "http://www.glenwoodoakswinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CHARLES USHER",
+      "filename": "CHARLES-USHER.md",
+      "address": "24110 CONGRESS SPRINGS RD, SARATOGA, CA  95070-9706",
+      "website": "",
+      "has_website": false,
+      "abc_status": "489164 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Oliver Curtis",
+      "filename": "OLIVER-CURTIS.md",
+      "address": "1253 Park Avenue, San Jose, CA 95126",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "[DONATI FAMILY VINEYARD](DONATI-FAMILY-VINEYARD)",
+      "filename": "DONATI-FAMILY-VINEYARD.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "BOZZANO & CO.",
+      "filename": "BOZZANO-&-CO.md",
+      "address": "1480 E MAIN AVE, MORGAN HILL, CA  95037-3201",
+      "website": "",
+      "has_website": false,
+      "abc_status": "622918 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "DUE FRATELLI WINERY",
+      "filename": "DUE-FRATELLI-WINERY.md",
+      "address": "1681-1697A INDUSTRIAL RD, SAN CARLOS, CA  94070-4112",
+      "website": "",
+      "has_website": false,
+      "abc_status": "629127 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LABARBERA FAMILY WINERY",
+      "filename": "LABARBERA-FAMILY-WINERY.md",
+      "address": "6591 WOODCLIFF CT, SAN JOSE, CA  95120-4551",
+      "website": "",
+      "has_website": false,
+      "abc_status": "614156 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ATELIER DES SAVANTS FOUS",
+      "filename": "ATELIER-DES-SAVANTS-FOUS.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "624052 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LA VIE DANSANTE WINES",
+      "filename": "LA-VIE-DANSANTE-WINES.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "624946 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Ridge",
+      "filename": "RIDGE-VINEYARDS.md",
+      "address": "17100 Monte Bello Road, Cupertino, CA 95014",
+      "website": "http://www.ridgewine.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Jones Winery",
+      "filename": "JONES-WINERY.md",
+      "address": "6470 Vineyard Estates Drive, Hollister, CA 95023",
+      "website": "http://www.sanbenitowine.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Six Strings",
+      "filename": "Six-Strings.md",
+      "address": "PO Box 185, San Juan Bautista, CA 95045",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "JASON-STEVENS",
+      "filename": "JASON-STEVENS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "EVERETT FAMILY FARM",
+      "filename": "EVERETT-FAMILY-FARM.md",
+      "address": "2119 OLD SAN JOSE RD, SOQUEL, CA  95073",
+      "website": "",
+      "has_website": false,
+      "abc_status": "592072 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "PELIO VINEYARD",
+      "filename": "PELIO-VINEYARD.md",
+      "address": "14573 BIG BASIN WAY, SARATOGA, CA  95070",
+      "website": "",
+      "has_website": false,
+      "abc_status": "607900 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Guglielmo",
+      "filename": "GUGLIELMO-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TASS VINEYARD & WINERY",
+      "filename": "TASS-VINEYARD-&-WINERY.md",
+      "address": "9020 EL DORIC CT, GILROY, CA  95020",
+      "website": "",
+      "has_website": false,
+      "abc_status": "560394 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "FLOREZ WINES",
+      "filename": "FLOREZ-WINES.md",
+      "address": "2487 FREEDOM BLVD, UNIT 3,WATSONVILLE, CA  95076-1049",
+      "website": "",
+      "has_website": false,
+      "abc_status": "616626 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Fortino Winery",
+      "filename": "FORTINO-WINERY.md",
+      "address": "4525 Hecker Pass Road, Gilroy, CA 95020",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "J LOHR WINERY",
+      "filename": "J-LOHR-WINERY.md",
+      "address": "1855 S 10TH ST, SAN JOSE, CA  95112-4100",
+      "website": "",
+      "has_website": false,
+      "abc_status": "596034 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Araldi Vineyard",
+      "filename": "Araldi-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Crescini Wines",
+      "filename": "CRESCINI-WINES.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "LOS CHUCHAQUIS",
+      "filename": "LOS-CHUCHAQUIS.md",
+      "address": "65 ROGGE LN, WATSONVILLE, CA  95076-9418",
+      "website": "",
+      "has_website": false,
+      "abc_status": "649854 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Pleasant Valley![PVV_Dylan_David.gif](images/PVV_Dylan_David.gif)![PVV_Brittany_Morgan.gif](images/PVV_Brittany_Morgan.gif)",
+      "filename": "PLEASANT-VALLEY.md",
+      "address": "600 Pleasant Valley Road, Aptos",
+      "website": "http://www.pvvines.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Poetic Cellars",
+      "filename": "POETIC-CELLARS.md",
+      "address": "N 5000 Rodeo Gulch Road, Soquel",
+      "website": "http://www.poeticcellars.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "THIRTY- ONE PRODUCTION",
+      "filename": "THIRTY--ONE-PRODUCTION.md",
+      "address": "1870 EL CAMINO REAL, STE. 100, ROOM A,BURLINGAME, CA  94010-3128",
+      "website": "",
+      "has_website": false,
+      "abc_status": "532586 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "Sarah's Vineyard",
+      "filename": "SARAH'S-VINEYARD.md",
+      "address": "4005 Hecker Pass Highway, Gilroy",
+      "website": "http://www.sarahs-vineyard.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ALLUVIAL WINES",
+      "filename": "ALLUVIAL-WINES.md",
+      "address": "995 9TH ST, BLDG 201, RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130",
+      "website": "",
+      "has_website": false,
+      "abc_status": "644941 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "TREASURE ISLAND WINES",
+      "filename": "TREASURE-ISLAND-WINES.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "518598 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Bruzzone Family Vineyards",
+      "filename": "BRUZZONE-FAMILY-VINEYARDS.md",
+      "address": "433 Sunridge Drive, Scott's Valley, CA",
+      "website": "http://www.bruzzonevineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "DEVINCENZI CELLARS",
+      "filename": "DEVINCENZI-CELLARS.md",
+      "address": "24572 HUTCHINSON RD, LOS GATOS, CA  95033-8370",
+      "website": "",
+      "has_website": false,
+      "abc_status": "522910 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "OUROBOROS WINES",
+      "filename": "OUROBOROS-WINES.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "629867 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Rabbit's Foot Meadery",
+      "filename": "RABBITS-FOOT-MEADERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "San Ysidro Vineyard",
+      "filename": "San-Ysidro-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CALERRAIN",
+      "filename": "CALERRAIN.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "625375 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Uvas Creek Vineyard",
+      "filename": "Uvas-Creek-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CHAPTER 11 MEADERY",
+      "filename": "CHAPTER-11-MEADERY.md",
+      "address": "460 LINCOLN AVE, STE 55,SAN JOSE, CA  95126-3888",
+      "website": "",
+      "has_website": false,
+      "abc_status": "632694 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Michael Sones",
+      "filename": "Michael-Sones.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Besson Vineyard",
+      "filename": "Besson-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Martella Wines",
+      "filename": "MARTELLA-WINES.md",
+      "address": "17287 Skyline Boulevard, Box 103, Woodside",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Great Blue Heron",
+      "filename": "GREAT-BLUE-HERON-VINEYARD.md",
+      "address": "100 Phillip Road, Woodside, CA 94062",
+      "website": "http://gbhvineyard.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Generosa Winery",
+      "filename": "GENEROSA-WINERY.md",
+      "address": "22630 Summit Road, Los Gatos",
+      "website": "http://www.generosawines.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Varner",
+      "filename": "VARNER-WINE.md",
+      "address": "648 Menlo Avenue, Suite 5, Menlo Park, CA 94025",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "BERGIN WINE COMPANY",
+      "filename": "BERGIN-WINE-COMPANY.md",
+      "address": "585 FITZGERALD AVE, SAN MARTIN, CA  95046-9431",
+      "website": "",
+      "has_website": false,
+      "abc_status": "658921 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "In 1976 Bill Frick and Judith Gannon sold their 1957 Chevy and used the proceeds together with their life savings to start a winery.",
+      "filename": "FRICK-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "GRATTA MARKET & WINERY",
+      "filename": "GRATTA-MARKET-&-WINERY.md",
+      "address": "5299 3RD ST, SAN FRANCISCO, CA  94124-2637",
+      "website": "",
+      "has_website": false,
+      "abc_status": "617143 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Copious Winery",
+      "filename": "COPIOUS-WINERY.md",
+      "address": "427 Swift St., Santa Cruz, CA 95060",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Obester",
+      "filename": "OBESTER-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TRUE NORTH WINERY",
+      "filename": "TRUE-NORTH-WINERY.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "608012 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "AUGUST WEST",
+      "filename": "AUGUST-WEST.md",
+      "address": "540 BARNEVELD AVE, STE K AND L,SAN FRANCISCO, CA  94124-1800",
+      "website": "",
+      "has_website": false,
+      "abc_status": "544533 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Novitiate",
+      "filename": "NOVITIATE-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Llama Vineyard",
+      "filename": "Llama-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Thomas Kruse Winery",
+      "filename": "THOMAS-KRUSE-WINERY.md",
+      "address": "3200 Dryden Avenue, Gilroy, CA 95020",
+      "website": "http://thomaskrusewinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Emmalily Vineyards![EmmaLily_dos_ninas.jpg](images/EmmaLily_dos_ninas.jpg)",
+      "filename": "EMMALILY-VINEYARDS.md",
+      "address": "2105 Dahlberg Drive, Morgan Hill, CA 95037",
+      "website": "http://emmalilyvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Bald Mountain Vineyard",
+      "filename": "Bald-Mountain-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SEQUOIA SAKE COMPANY",
+      "filename": "SEQUOIA-SAKE-COMPANY.md",
+      "address": "50 APPAREL WAY, SAN FRANCISCO, CA  94124-1802",
+      "website": "",
+      "has_website": false,
+      "abc_status": "546908 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Vidovich Vineyards",
+      "filename": "VIDOVICH-VINEYARDS.md",
+      "address": "18101 Montebello Road, Cupertino",
+      "website": "https://vidovichvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "PELAYO CIDER",
+      "filename": "PELAYO-CIDER.md",
+      "address": "3761 FAIRVIEW RD, HOLLISTER, CA  95023-9323",
+      "website": "",
+      "has_website": false,
+      "abc_status": "632822 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Clos de la Tech",
+      "filename": "CLOS-DE-LA-TECH.md",
+      "address": "535 Eastview Way, Woodside, 94062",
+      "website": "http://www.closdelatech.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "San Felipe Vineyard",
+      "filename": "San-Felipe-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Pinot-Noir",
+      "filename": "Pinot-Noir.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "MINDEGO RIDGE VINEYARD",
+      "filename": "MINDEGO-RIDGE-VINEYARD.md",
+      "address": "9645 ALPINE RD, LA HONDA, CA  94020-9763",
+      "website": "",
+      "has_website": false,
+      "abc_status": "616892 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Monte Bello Vineyard",
+      "filename": "Monte-Bello-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Pietra Santa Winery",
+      "filename": "PIETRA-SANTA-WINERY.md",
+      "address": "10034 Cienega Road, Hollister",
+      "website": "http://www.pietrasantawinery.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "WAIT CELLARS",
+      "filename": "WAIT-CELLARS.md",
+      "address": "53-61 BLUXOME ST, SAN FRANCISCO, CA  94107-1605",
+      "website": "",
+      "has_website": false,
+      "abc_status": "507993 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "KISSED BY AN ANGEL WINES",
+      "filename": "KISSED-BY-AN-ANGEL-WINES.md",
+      "address": "2535 7TH AVE, STE 4,SANTA CRUZ, CA  95062-1676",
+      "website": "",
+      "has_website": false,
+      "abc_status": "644088 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Portola Vineyards",
+      "filename": "PORTOLA-VINEYARDS.md",
+      "address": "850 Los Trancos Road, Portola Valley",
+      "website": "http://www.portolavineyards.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Equinox![equinox.jpg](http://scmwine.wikispaces.com/file/view/equinox.jpg/34488315/equinox.jpg)",
+      "filename": "EQUINOX.md",
+      "address": "290 Igo Way, Boulder Creek, CA 95006",
+      "website": "http://www.equinoxwine.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "WARGIN WINES",
+      "filename": "WARGIN-WINES.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "629183 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "DEVILS CANYON BREWING COMPANY",
+      "filename": "DEVILS-CANYON-BREWING-COMPANY.md",
+      "address": "935 WASHINGTON ST, SAN CARLOS, CA  94070-5316",
+      "website": "",
+      "has_website": false,
+      "abc_status": "530867 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "PASSAGGIO WINES",
+      "filename": "PASSAGGIO-WINES.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "624773 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Fernwood Cellars",
+      "filename": "FERNWOOD-CELLARS.md",
+      "address": "7137 Redwood Retreat Road, Gilroy",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Kenny Likitprakong",
+      "filename": "Kenny-Likitprakong.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Vintage Information",
+      "filename": "Vintages.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Alicats Winery",
+      "filename": "ALICATS-WINERY.md",
+      "address": "10 Nash Road, Hollister, CA 95023",
+      "website": "http://alicatswinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Big Basin",
+      "filename": "Big-Basin-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "MIZKAN AMERICA",
+      "filename": "MIZKAN-AMERICA.md",
+      "address": "46 WALKER ST, WATSONVILLE, CA  95076-4925",
+      "website": "",
+      "has_website": false,
+      "abc_status": "526714 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Bartolo",
+      "filename": "BARTOLO.md",
+      "address": "427-C Swift Street, Santa Cruz, CA 95060",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Acorn Cellars",
+      "filename": "ACORN-CELLARS.md",
+      "address": "831 School Road, San Juan Bautista 95045",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ALBA COAST WINERY",
+      "filename": "ALBA-COAST-WINERY.md",
+      "address": "385 PANOCHE RD, PAICINES, CA  95043",
+      "website": "",
+      "has_website": false,
+      "abc_status": "638344 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "910 Cellars",
+      "filename": "910-CELLARS.md",
+      "address": "|",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "The Luchessi Vineyard is in the Santa Cruz Mountains above the town of Cupertino. It is a 5 acre vineyard, head pruned the old fashioned way. It is dry farmed, meaning they do not use any irrigation.",
+      "filename": "Luchessi-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CITY LIGHTS VINEYARD",
+      "filename": "CITY-LIGHTS-VINEYARD.md",
+      "address": "10925 PRIETA CT, SAN JOSE, CA  95127",
+      "website": "",
+      "has_website": false,
+      "abc_status": "646894 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Klein Vineyards",
+      "filename": "KLEIN-VINEYARDS.md",
+      "address": "Tollgate Road, Saratoga",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Beauregard",
+      "filename": "BEAUREGARD.md",
+      "address": "55-B Municipal Wharf, Santa Cruz",
+      "website": "http://www.beauregardvineyards.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Kathryn Kennedy",
+      "filename": "KATHRYN-KENNEDY-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Clos LaChance",
+      "filename": "CLOS-LACHANCE.md",
+      "address": "1 Hummingbird Lane, San Martin",
+      "website": "http://www.closlachance.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Jory",
+      "filename": "JORY-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Nicholson",
+      "filename": "NICHOLSON.md",
+      "address": "2800 Pleasant Valley Road, Aptos",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Alfaro Family",
+      "filename": "ALFARO-FAMILY.md",
+      "address": "420 Hames Road, Corralitos, CA 95076",
+      "website": "http://www.alfarowine.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Arnot-Roberts Winery",
+      "filename": "ARNOT-ROBERTS.md",
+      "address": "6450 1st Street, Forestville, CA 95436",
+      "website": "http://www.arnotroberts.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Monte Verde",
+      "filename": "MONTE-VERDE-VINEYARDS.md",
+      "address": "13775 Sycamore Drive, Morgan Hill",
+      "website": "http://www.monteverdevineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Windhover",
+      "filename": "WINDHOVER.md",
+      "address": "16252 Niles Road, Los Gatos, 95033",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Kiona Winery",
+      "filename": "KIONA-VINEYARDS-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Pedrizzetti/Morgan Hill Cellars",
+      "filename": "PEDRIZZETTI-WINERY.md",
+      "address": "1645 San Pedro Ave.,Morgan Hill",
+      "website": "http://www.pedrizzetti.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Paradise Valley Vineyards",
+      "filename": "PARADISE-VALLEY-VINEYARDS.md",
+      "address": "2129 Louis Holstrom Drive, Morgan Hill",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "COMPANION WINE CO",
+      "filename": "COMPANION-WINE-CO.md",
+      "address": "65 ROGGE LN, WATSONVILLE, CA  95076-9418",
+      "website": "",
+      "has_website": false,
+      "abc_status": "597414 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Four Gates",
+      "filename": "FOUR-GATES.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Montallegro Vineyards",
+      "filename": "MONTALLEGRO-VINEYARDS.md",
+      "address": "off Bohlman Road, Saratoga 95070-5751",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Lionheart Wines",
+      "filename": "LIONHEART-WINES.md",
+      "address": "|",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Camel Hill Vineyard",
+      "filename": "CAMEL-HILL-VINEYARD.md",
+      "address": "18951 Bear Creek Road, Los Gatos, CA 95033",
+      "website": "http://camelhillvineyard.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Naumann",
+      "filename": "NAUMANN-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "DE VIN WINE COMPANY",
+      "filename": "DE-VIN-WINE-COMPANY.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "628385 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Martin Ray Winery",
+      "filename": "MARTIN-RAY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Redwood Hill Vineyards",
+      "filename": "Redwood-Hill-Vineyards.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Dettamanti Estate Vineyard",
+      "filename": "Dettamanti-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "REDWOOD RIDGE ESTATE",
+      "filename": "REDWOOD-RIDGE-ESTATE.md",
+      "address": "21435 SUMMIT RD, LOS GATOS, CA  95033-8400",
+      "website": "",
+      "has_website": false,
+      "abc_status": "465484 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "REXFORD WINERY",
+      "filename": "REXFORD-WINERY.md",
+      "address": "309 CAPITOLA AVE, CAPITOLA, CA  95010-3206",
+      "website": "",
+      "has_website": false,
+      "abc_status": "667911 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Obituary:[http://www.svcn.com/archives/saratoganews/05.24.00/obituaries-0021.html](http://www.svcn.com/archives/saratoganews/05.24.00/obituaries-0021)",
+      "filename": "Eleanor-Ray.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Twin Oaks Cellars",
+      "filename": "TWIN-OAKS-CELLARS.md",
+      "address": "130 Twin Oaks Drive, Los Gatos, CA 95032",
+      "website": "http://www.twinoakscellars.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Vine Hill Winery",
+      "filename": "VINE-HILL.md",
+      "address": "2300 Jarvis Road, Santa Cruz, CA",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CHATEAU MONTELENA",
+      "filename": "CHATEAU-MONTELENA.md",
+      "address": "335 POWELL ST, STE B,SAN FRANCISCO, CA  94102-1804",
+      "website": "",
+      "has_website": false,
+      "abc_status": "558206 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Tanimura & Antle Vineyard",
+      "filename": "Tanimura-&-Antle-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "3P WINERY",
+      "filename": "3P-WINERY.md",
+      "address": "3490 SOQUEL SAN JOSE RD, SOQUEL, CA  95073-9750",
+      "website": "",
+      "has_website": false,
+      "abc_status": "635517 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Winery",
+      "filename": "WALTERS-FAMILY-WINES.md",
+      "address": "|",
+      "website": "http://walterswine.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "JUST ENOUGH WINES",
+      "filename": "JUST-ENOUGH-WINES.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "638282 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LA RUSTICANA DORSA",
+      "filename": "LA-RUSTICANA-DORSA.md",
+      "address": "15680 KENNEDY RD, LOS GATOS, CA  95032",
+      "website": "",
+      "has_website": false,
+      "abc_status": "479847 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Lonen Wines",
+      "filename": "LONEN-WINES.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Mistral Vineyard",
+      "filename": "Mistral-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SARAHS VINEYARD",
+      "filename": "SARAHS-VINEYARD.md",
+      "address": "4005 HECKER PASS RD, GILROY, CA  95020",
+      "website": "",
+      "has_website": false,
+      "abc_status": "374485 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Rapazzini",
+      "filename": "RAPAZZINI-WINERY.md",
+      "address": "4350 Monterey Road, Gilroy",
+      "website": "http://www.rapazziniwinery.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "AEC FARMING",
+      "filename": "AEC-FARMING.md",
+      "address": "4545 FELTER RD, MILPITAS, CA  95035",
+      "website": "",
+      "has_website": false,
+      "abc_status": "616456 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Morrison Family Winery",
+      "filename": "MORRISON-FAMILY-WINERY.md",
+      "address": "951-2 Old Country Road Suite 202, Belmont, CA 94002",
+      "website": "http://morrisonfamilywinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SKOV",
+      "filename": "SKOV.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": "⚫"
+    },
+    {
+      "name": "SANDLER WINE COMPANY",
+      "filename": "SANDLER-WINE-COMPANY.md",
+      "address": "540 BARNEVELD AVE, STE K AND L,SAN FRANCISCO, CA  94124-1800",
+      "website": "",
+      "has_website": false,
+      "abc_status": "542219 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "MANSFIELD-DUNNE WINES",
+      "filename": "MANSFIELD-DUNNE-WINES.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "594742 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "Sones Cellars![Sones.jpg](images/Sones.jpg)",
+      "filename": "SONES-CELLARS.md",
+      "address": "412 Swift Street, Santa Cruz, CA 95060",
+      "website": "http://www.sonescellars.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "space.template.Wineries.md",
+      "address": "|",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Sunrise",
+      "filename": "SUNRISE-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Sonnet",
+      "filename": "SONNET.md",
+      "address": "PO Box 2187, Los Gatos",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Downhill",
+      "filename": "DOWNHILL-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "UNWRITTEN WINES",
+      "filename": "UNWRITTEN-WINES.md",
+      "address": "70 TRIPP CT, WOODSIDE, CA  94062-4232",
+      "website": "",
+      "has_website": false,
+      "abc_status": "598555 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Mesa",
+      "filename": "MESA.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "GREEN EARTH ZAYANTE",
+      "filename": "GREEN-EARTH-ZAYANTE.md",
+      "address": "420 OLD MOUNT RD, FELTON, CA  95018",
+      "website": "",
+      "has_website": false,
+      "abc_status": "591485 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "One of [Cooper-Garrod's](COOPER-GARROD-VINEYARDS)estate Cabernet Sauvignon vineyards.",
+      "filename": "George's-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "VEEDER HOUSE",
+      "filename": "VEEDER-HOUSE.md",
+      "address": "465 CALIFORNIA ST, STE 1600,SAN FRANCISCO, CA  94104-1830",
+      "website": "",
+      "has_website": false,
+      "abc_status": "584539 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Matt Oetinger",
+      "filename": "Matt-Oetinger.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TANK HOUSE WINERY",
+      "filename": "TANK-HOUSE-WINERY.md",
+      "address": "12830 HARDING AVE, SAN MARTIN, CA  95046",
+      "website": "",
+      "has_website": false,
+      "abc_status": "594640 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "[Cooper-Garrod's](COOPER-GARROD-VINEYARDS)estate Cabernet Franc vineyard.",
+      "filename": "Francville-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Devlin Wine Cellars",
+      "filename": "DEVLIN-WINE-CELLARS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SCM Wine - Santa Cruz Mountains Wineries Wiki",
+      "filename": "Home.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Coterie Cellars",
+      "filename": "COTERIE-CELLARS.md",
+      "address": "1805 Little Orchard St, #110",
+      "website": "http://www.coteriecellars.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Tondré",
+      "filename": "TONDRE-WINES.md",
+      "address": "| Phone",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "LEFT-BEND-WINERY.md",
+      "address": "| Phone",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Chateau Sinnet",
+      "filename": "CHATEAU-SINNET.md",
+      "address": "13746 Center Street, Carmel Valley, CA 93924",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Asiago Vineyards",
+      "filename": "ASIAGO-VINEYARDS.md",
+      "address": "17659 Montebello Road, Cupertino",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CASA DE FRUTA WINERY",
+      "filename": "CASA-DE-FRUTA-WINERY.md",
+      "address": "9840 PACHECO PASS HWY, HOLLISTER, CA  95023",
+      "website": "",
+      "has_website": false,
+      "abc_status": "603307 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Mount Eden",
+      "filename": "MOUNT-EDEN.md",
+      "address": "22020 Mt. Eden Road, Saratoga, CA 95070-9729",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "FARM DAY FAMILY WINERY,",
+      "filename": "FARM-DAY-FAMILY-WINERY.md",
+      "address": "18157 WAGNER RD, LOS GATOS, CA  95032-6619",
+      "website": "",
+      "has_website": false,
+      "abc_status": "651563 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "McHenry Vineyard",
+      "filename": "MCHENRY.md",
+      "address": "330 11th Street, Davis, CA 95616",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "4![external image img_chardonnay.jpg](http://dancingcreekwinery.com/images/img_chardonnay.jpg)",
+      "filename": "DANCING-CREEK-WINERY.md",
+      "address": "4363 Branciforte Drive, Santa Cruz 95065",
+      "website": "http://dancingcreekwinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "OLD WORLD SPIRITS DBA KUCHAN CELLARS",
+      "filename": "OLD-WORLD-SPIRITS-DBA-KUCHAN-CELLARS.md",
+      "address": "12595 WATSONVILLE RD, MORGAN HILL, CA  95037-9417",
+      "website": "",
+      "has_website": false,
+      "abc_status": "646230 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "HOLLOW WINES",
+      "filename": "HOLLOW-WINES.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "625378 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Jason/Stephens![Jason-Stephens.gif](images/Jason-Stephens.gif)",
+      "filename": "JASON-STEPHENS.md",
+      "address": "11775 Watsonville Road, Gilroy",
+      "website": "http://www.jstephens.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Two Fools Winery",
+      "filename": "TWO-FOOLS-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Anselmo Conrotto Winery",
+      "filename": "CONROTTO-WINERY.md",
+      "address": "1690 Hecker Pass Highway Gilroy, CA",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ANDERS LANE ARTISAN WINES",
+      "filename": "ANDERS-LANE-ARTISAN-WINES.md",
+      "address": "1480 E MAIN AVE, MORGAN HILL, CA  95037-3201",
+      "website": "",
+      "has_website": false,
+      "abc_status": "463744 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "GLORIA J WINES",
+      "filename": "GLORIA-J-WINES.md",
+      "address": "1681-1697 INDUSTRIAL RD, SAN CARLOS, CA  94070-4112",
+      "website": "",
+      "has_website": false,
+      "abc_status": "540556 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "AIMEE JUNE WINERY",
+      "filename": "AIMEE-JUNE-WINERY.md",
+      "address": "1645 SAN PEDRO AVE, MORGAN HILL, CA  95037-9667",
+      "website": "",
+      "has_website": false,
+      "abc_status": "554226 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "NAVE",
+      "filename": "NAVE.md",
+      "address": "242 POWELL ST, SAN FRANCISCO, CA  94102",
+      "website": "",
+      "has_website": false,
+      "abc_status": "659630 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "MASTER THE WORLD",
+      "filename": "MASTER-THE-WORLD.md",
+      "address": "633 QUARRY RD, STE F,SAN CARLOS, CA  94070-2391",
+      "website": "",
+      "has_website": false,
+      "abc_status": "637728 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ESS EFF WINES",
+      "filename": "ESS-EFF-WINES.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "612744 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "HOTALING & CO.",
+      "filename": "HOTALING-&-CO.md",
+      "address": "PIER 50 SHED B, SAN FRANCISCO, CA  94158",
+      "website": "",
+      "has_website": false,
+      "abc_status": "600887 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "Clos de Madrone Vineyard",
+      "filename": "Clos-de-Madrone-Vineyards.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "MADSON WINES",
+      "filename": "MADSON-WINES.md",
+      "address": "328 INGALLS ST, G,SANTA CRUZ, CA  95060-5882",
+      "website": "",
+      "has_website": false,
+      "abc_status": "638647 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Reed’s Vineyard",
+      "filename": "Reed’s-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Aver Family",
+      "filename": "AVER-FAMILY-VINEYARDS.md",
+      "address": "PO Box 925, Morgan Hill CA 95038-0925",
+      "website": "http://www.averfamilyvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TOUCH A LIFE FOUNDATION",
+      "filename": "TOUCH-A-LIFE-FOUNDATION.md",
+      "address": "4701 PATRICK HENRY DR, BLDG 20,SANTA CLARA, CA  95054-1864",
+      "website": "",
+      "has_website": false,
+      "abc_status": "631864 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LA VIDA BELLA VINEYARD",
+      "filename": "LA-VIDA-BELLA-VINEYARD.md",
+      "address": "44 OAK TREE LN, APTOS, CA  95003-9577",
+      "website": "",
+      "has_website": false,
+      "abc_status": "533977 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ROSSCIENDA VINEYARD",
+      "filename": "ROSSCIENDA-VINEYARD.md",
+      "address": "1172 REDWOOD HEIGHTS RD, APTOS, CA  95003-9587",
+      "website": "",
+      "has_website": false,
+      "abc_status": "614371 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Dahlia",
+      "filename": "DAHLIA.md",
+      "address": "1470 Enea Circle, Suite 1600",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Vine Hill Winery",
+      "filename": "GATOS-LOCOS-OF-VINE-HILL.md",
+      "address": "2300 Jarvis Road, Santa Cruz, CA",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "space.template.Vineyards",
+      "filename": "space.template.Vineyards.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TROJAK KNIER WINERY",
+      "filename": "TROJAK-KNIER-WINERY.md",
+      "address": "151A&B HARVARD AVE, HALF MOON BAY, CA  94019-4030",
+      "website": "",
+      "has_website": false,
+      "abc_status": "479172 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Redwood Ridge",
+      "filename": "REDWOOD-RIDGE-VINEYARD.md",
+      "address": "|",
+      "website": "http://www.redwoodridgeestate.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ASV Wines",
+      "filename": "ASV-WINES.md",
+      "address": "1998 Road 152, Delano, CA 93215-9614",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Dorcich Vineyard",
+      "filename": "Dorcich-Vineyard---Cupertino.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Cronin",
+      "filename": "CRONIN-VINEYARDS.md",
+      "address": "11 Old La Honda Road, Woodside, CA 94062",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Bellicitti Vineyard",
+      "filename": "Bellicitti-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Martin \"Rusty\" Ray",
+      "filename": "Rusty-Ray.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Tony Craig",
+      "filename": "Anthony-Craig.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Corralitos Ridge Winery",
+      "filename": "CORRALITOS-RIDGE-WINERY.md",
+      "address": "681 Corralitos Ridge Road, Corralitos CA 95076",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TUSCAN HOUSE",
+      "filename": "TUSCAN-HOUSE.md",
+      "address": "2900 SOMA WY, GILROY, CA  95020-9252",
+      "website": "",
+      "has_website": false,
+      "abc_status": "647664 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Schultze Family Vineyard",
+      "filename": "Schultze-Family-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "BLADE & TALON WINE",
+      "filename": "BLADE-&-TALON-WINE.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "644608 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Griffin Hill Vineyards",
+      "filename": "Griffin-Hill-Vineyards.md",
+      "address": "18035 Skyline Boulevard, Los Gatos, CA 95033",
+      "website": "https://www.griffinhillvineyards.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": "🟢"
+    },
+    {
+      "name": "Soquel Vineyards",
+      "filename": "SOQUEL.md",
+      "address": "8063 Glen Haven Road, Soquel, CA 95073",
+      "website": "http://www.soquelvineyards.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ORDER AND CHAOS",
+      "filename": "ORDER-AND-CHAOS.md",
+      "address": "13630 SYCAMORE DR, MORGAN HILL, CA  95037-8923",
+      "website": "",
+      "has_website": false,
+      "abc_status": "666444 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Three Dog Vineyard",
+      "filename": "Three-Dog-Estate-Vineyards.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ARMITAGE WINES",
+      "filename": "ARMITAGE-WINES.md",
+      "address": "705 CANHAM RD, SCOTTS VALLEY, CA  95066-2729",
+      "website": "",
+      "has_website": false,
+      "abc_status": "545153 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "J. Lohr",
+      "filename": "J.-LOHR-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "BOCCAROSSA",
+      "filename": "BOCCAROSSA.md",
+      "address": "19620 REDBERRY DR, LOS GATOS, CA  95030-2944",
+      "website": "",
+      "has_website": false,
+      "abc_status": "516188 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Kings Mountain",
+      "filename": "KINGS-MOUNTAIN.md",
+      "address": "187 Kings Mountain Road. Woodside, CA 94062.",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Testarossa",
+      "filename": "TESTAROSSA.md",
+      "address": "300-A College Avenue, Los Gatos, CA 95030",
+      "website": "http://www.testarossa.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SPLIT BARREL CIDER",
+      "filename": "SPLIT-BARREL-CIDER.md",
+      "address": "285 ALLEN RD, WOODSIDE, CA  94062-4401",
+      "website": "",
+      "has_website": false,
+      "abc_status": "603138 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Loma Prieta",
+      "filename": "LOMA-PRIETA.md",
+      "address": "26985 Loma Prieta Way, Los Gatos, CA 95033",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Wise Acres Winery",
+      "filename": "WISE-ACRES-WINERY.md",
+      "address": "| Phone",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "BOTTLE JACK WINES",
+      "filename": "BOTTLE-JACK-WINES.md",
+      "address": "328 INGALLS ST, D,SANTA CRUZ, CA  95060-5882",
+      "website": "",
+      "has_website": false,
+      "abc_status": "607273 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "SAMUEL LOUIS WINES",
+      "filename": "SAMUEL-LOUIS-WINES.md",
+      "address": "328 INGALLS ST, G,SANTA CRUZ, CA  95060-5882",
+      "website": "",
+      "has_website": false,
+      "abc_status": "667483 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Barry Jackson is the winemaker for [Solis Winery](Solis-Winery). His own labels include [Equinox](Equinox)and [Bartolo](Bartolo)",
+      "filename": "Barry-Jackson.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "HIGHLAWN WINE COMPANY",
+      "filename": "HIGHLAWN-WINE-COMPANY.md",
+      "address": "540 BARNEVELD AVE, STE K AND L,SAN FRANCISCO, CA  94124-1800",
+      "website": "",
+      "has_website": false,
+      "abc_status": "553210 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "WRIGHTS STATION VINEYARD & WINERY",
+      "filename": "WRIGHTS-STATION-VINEYARD-&-WINERY.md",
+      "address": "24250 LOMA PRIETA AVE, LOS GATOS, CA  95033-8187",
+      "website": "",
+      "has_website": false,
+      "abc_status": "534486 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Winery",
+      "filename": "REGALE-WINERY.md",
+      "address": "24040 Summit Road Los Gatos, CA 95033",
+      "website": "http://www.regalewine.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Domenico",
+      "filename": "DOMENICO.md",
+      "address": "1697 Industrial Road, San Carlos, CA 94070",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Retailers that carry a good stock of SCM/SCV wines (in alphabetical order)",
+      "filename": "Retailers.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SILVIA CELLARS WINERY",
+      "filename": "SILVIA-CELLARS-WINERY.md",
+      "address": "1681-1697 INDUSTRIAL RD, SAN CARLOS, CA  94070-4112",
+      "website": "",
+      "has_website": false,
+      "abc_status": "564679 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Aptos Creek Vineyard",
+      "filename": "APTOS-CREEK-VINEYARD.md",
+      "address": "520 Nisene Meadows Court, Aptos",
+      "website": "http://www.aptoscreekvineyard.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Woodruff Vineyard",
+      "filename": "Woodruff-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Spring Ridge Vineyard",
+      "filename": "Spring-Ridge-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Bear Creek Vineyard Company",
+      "filename": "BEAR-CREEK-VINEYARD-COMPANY.md",
+      "address": "21428 Bear Creek Road, Los Gatos",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Chance Creek Vineyards",
+      "filename": "CHANCE-CREEK-VINEYARDS.md",
+      "address": "P.O. Box 251 Davenport CA95017",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "LEXINGTON HILLS",
+      "filename": "LEXINGTON-HILLS.md",
+      "address": "19800 OLD SANTA CRUZ HWY, LOS GATOS, CA  95033-8843",
+      "website": "",
+      "has_website": false,
+      "abc_status": "654907 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Domani Vineyards",
+      "filename": "DOMANI-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "A & A WINERY",
+      "filename": "A-&-A-WINERY.md",
+      "address": "18290 COCHRANE RD, MORGAN HILL, CA  95037-9304",
+      "website": "",
+      "has_website": false,
+      "abc_status": "597640 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "White Crane Winery",
+      "filename": "WHITE-CRANE-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CARDELLA WINERY",
+      "filename": "CARDELLA-WINERY.md",
+      "address": "10034 CIENEGA RD, HOLLISTER, CA  95023-9617",
+      "website": "",
+      "has_website": false,
+      "abc_status": "514673 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "MARGINS WINE",
+      "filename": "MARGINS-WINE.md",
+      "address": "2487 FREEDOM BLVD, UNIT 3,WATSONVILLE, CA  95076-1049",
+      "website": "",
+      "has_website": false,
+      "abc_status": "616620 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Travieso",
+      "filename": "TRAVIESO.md",
+      "address": "P.O. BOX 20362 Stanford CA 94309",
+      "website": "http://www.traviesowinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "**See [Mistral Vineyard**](Mistral-Vineyard**)",
+      "filename": "Le-Mistral-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Balmaseda Winery",
+      "filename": "BALMASEDA-WINERY.md",
+      "address": "821 Hanover St.",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Dorcich Vineyard",
+      "filename": "Dorcich-Vineyard---Uvas-Canyon.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "OVERSHINE WINE CO",
+      "filename": "OVERSHINE-WINE-CO.md",
+      "address": "103 STOCKTON AVE, CAPITOLA, CA  95010",
+      "website": "",
+      "has_website": false,
+      "abc_status": "653781 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "KENNEDY HILL ASSOCIATES",
+      "filename": "KENNEDY-HILL-ASSOCIATES.md",
+      "address": "15050 KENNEDY RD, LOS GATOS, CA  95032",
+      "website": "",
+      "has_website": false,
+      "abc_status": "402638 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "12 HANDS WINERY",
+      "filename": "12-HANDS-WINERY.md",
+      "address": "135 AVIATION WY, STE 16,WATSONVILLE, CA  95076-2065",
+      "website": "",
+      "has_website": false,
+      "abc_status": "576464 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "FALLON PLACE WINES",
+      "filename": "FALLON-PLACE-WINES.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "629748 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "VINO HAUS",
+      "filename": "VINO-HAUS.md",
+      "address": "188 SECOND ST, LOS ALTOS, CA  94022",
+      "website": "",
+      "has_website": false,
+      "abc_status": "655050 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "La Rochelle",
+      "filename": "LA-ROCHELLE-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Ashly Vineyard",
+      "filename": "ASHLY-VINEYARD.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SOUTHERN PACIFIC",
+      "filename": "SOUTHERN-PACIFIC.md",
+      "address": "620 TREAT AVE, SAN FRANCISCO, CA  94110-2016",
+      "website": "",
+      "has_website": false,
+      "abc_status": "500258 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Cooper-Garrod",
+      "filename": "COOPER-GARROD-VINEYARDS.md",
+      "address": "22645 Garrod Road, Saratoga",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "[Martin Ranch's](Martin-Ranch-Winery)estate vineyard. For their own wines, they now designate it [Therese Vineyards](Therese-Vineyards).",
+      "filename": "Harvest-Moon-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Mann Cellars",
+      "filename": "MANN-CELLARS.md",
+      "address": "7475 Crews Road, Gilroy, CA 95020",
+      "website": "http://manncellars.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Paul and Stefania Romero are the husband and wife team behind [Stefania Wine](Stefania-Wine)as well as the managers of several small vineyards in the Santa Cruz Mountains. When the Internet bubble burst, they took the opportunity to pursue a long held dream and become winemakers and viticulturalists. They planted a small vineyard in their garden in San Jose, took courses at Davis and began working towards the dream of eventually becoming full time wine growers.",
+      "filename": "Paul-Romero.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SANTE ARCANGELI FAMILY WINES",
+      "filename": "SANTE-ARCANGELI-FAMILY-WINES.md",
+      "address": "154 APTOS VILLAGE WAY, C1,APTOS, CA  95003",
+      "website": "",
+      "has_website": false,
+      "abc_status": "603794 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LESTER ESTATE WINES",
+      "filename": "LESTER-ESTATE-WINES.md",
+      "address": "1950 PLEASANT VALLEY RD, APTOS, CA  95003-9573",
+      "website": "",
+      "has_website": false,
+      "abc_status": "589412 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Big Basin",
+      "filename": "BIG-BASIN-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Relyea-Wood Winery",
+      "filename": "R-&-W-VINEYARDS.md",
+      "address": "15060 Montebello Road, Cupertino, CA 95014",
+      "website": "http://rwvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Hillcrest Terrace Winery",
+      "filename": "HILLCREST-WINERY.md",
+      "address": "429B Ingalls Street, Santa Cruz, CA 95060",
+      "website": "http://www.hillcrestterracewinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Jocelyn Wines",
+      "filename": "JOCELYN.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "La Honda![LaHonda.gif](images/LaHonda.gif)",
+      "filename": "LA-HONDA.md",
+      "address": "2645 Fair Oaks Avenue, Redwood City, California 94063",
+      "website": "http://www.lahondawinery.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SKYLARK WINE COMPANY",
+      "filename": "SKYLARK-WINE-COMPANY.md",
+      "address": "129 LUNADO WAY, SAN FRANCISCO, CA  94127",
+      "website": "",
+      "has_website": false,
+      "abc_status": "429733 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ALBERTI VINEYARD",
+      "filename": "ALBERTI-VINEYARD.md",
+      "address": "106 RICHARDSON RD, SANTA CRUZ, CA  95065-9707",
+      "website": "",
+      "has_website": false,
+      "abc_status": "538258 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Chestnut Hill Vineyard",
+      "filename": "Chestnut-Hill-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Wineries using local fruit",
+      "filename": "Wineries-using-local-fruit.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "PINNACLES BREWING COMPANY",
+      "filename": "PINNACLES-BREWING-COMPANY.md",
+      "address": "3028 CIENEGA RD, HOLLISTER, CA  95023-9614",
+      "website": "",
+      "has_website": false,
+      "abc_status": "616696 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Picchetti",
+      "filename": "PICCHETTI-WINERY.md",
+      "address": "13100 Montebello Road, Cupertino",
+      "website": "http://www.picchetti.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Maps",
+      "filename": "Maps.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Perrucci Family",
+      "filename": "PERRUCCI-FAMILY.md",
+      "address": "15050 Kennedy Road, Los Gatos, California 95032",
+      "website": "http://perruccifamily.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "HEMISPHERES,",
+      "filename": "HEMISPHERES.md",
+      "address": "12805 LLAGAS AVE, SAN MARTIN, CA  95046",
+      "website": "",
+      "has_website": false,
+      "abc_status": "616728 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "MADSEN",
+      "filename": "MADSEN.md",
+      "address": "351 MAIN ST, LOS ALTOS, CA  94022",
+      "website": "",
+      "has_website": false,
+      "abc_status": "639742 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Barranti Winery",
+      "filename": "J.M.-BARRANTI-VINEYARDS.md",
+      "address": "24842 Skyland Rd, Los Gatos 95033",
+      "website": "http://barrantivineyards.com/index",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "One of [Cooper-Garrod's](COOPER-GARROD-VINEYARDS)estate vineyards. Finley is planted to Syrah and Viognier.",
+      "filename": "Finley-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "LYON AND SWAN",
+      "filename": "LYON-AND-SWAN.md",
+      "address": "124-140 COLUMBUS AVE, SAN FRANCISCO, CA  94133",
+      "website": "",
+      "has_website": false,
+      "abc_status": "617657 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Winery",
+      "filename": "LIGHTHEART-CELLARS.md",
+      "address": "305 Roosevelt Ave, San Martin, 95046",
+      "website": "http://www.lightheartcellars.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "ARMITAGE-WINERY.md",
+      "address": "Scotts Valley",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "WEENER'S LEAP CELLARS",
+      "filename": "WEENER'S-LEAP-CELLARS.md",
+      "address": "14918 THREE OAKS CT, SARATOGA, CA  95070-5500",
+      "website": "",
+      "has_website": false,
+      "abc_status": "633601 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "CHURCH CREEK CELLARS",
+      "filename": "CHURCH-CREEK-CELLARS.md",
+      "address": "11495 CENTER  AVE, GILROY, CA  95020-8917",
+      "website": "",
+      "has_website": false,
+      "abc_status": "533414 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Vinh-Rebhahn Vineyard",
+      "filename": "Vinh-Rebhahn-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Wiedeman Vineyard",
+      "filename": "Wiedeman-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Cinnabar",
+      "filename": "CINNABAR.md",
+      "address": "23000 Congress Springs Road, Saratoga, CA 95070",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Ahlgren Vineyard",
+      "filename": "Ahlgren-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "One of [Cooper Garrod's](COOPER-GARROD-VINEYARDS)estate Cabernet Sauvignon vineyards.",
+      "filename": "Lone-Oak-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "EL VAQUERO WINERY",
+      "filename": "EL-VAQUERO-WINERY.md",
+      "address": "2901 FREEDOM BLVD, CORRALITOS, CA  95076-0438",
+      "website": "",
+      "has_website": false,
+      "abc_status": "603298 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "[Emmett Rixford](Emmett-Rixford)was one of the pioneers of the Santa Cruz Mountains. In 1884 he sourced cuttings from the famed Chateau Margaux in France and planted a 40 acre vineyard in the hills above Woodside which he named \"La Questa\". He soon established a reputation both as one of the top viticulturalists of his time and as an author, with the publication of \"The wine press and the cellar: A manual for the wine-maker and the cellar-man\".",
+      "filename": "RIXFORD.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "COUCH FAMILY",
+      "filename": "COUCH-FAMILY.md",
+      "address": "915 W SAN MARTIN AVE, SAN MARTIN, CA  95046-9461",
+      "website": "",
+      "has_website": false,
+      "abc_status": "655425 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Ottigurr Vineyard",
+      "filename": "Ottigurr-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Almaden Vineyards",
+      "filename": "ALMADEN-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Storrs![Pam_Storrs.jpg](images/Pam_Storrs.jpg)",
+      "filename": "STORRS.md",
+      "address": "Old Sash Mill, 303 Potrero St #35, Santa Cruz",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Windy Oaks",
+      "filename": "WINDY-OAKS.md",
+      "address": "380 Sweetwood Way, Corralitos, CA 95076",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Alfaro Family Vineyard",
+      "filename": "Alfaro-Family-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "J.-DOWD-CELLARS.md",
+      "address": "14645 Gallant Fox Way, Morgan Hill 95037",
+      "website": "http://jdowdcellars.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Cosmic CruZers",
+      "filename": "COSMIC-CRUZERS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Klein Vineyard",
+      "filename": "Klein-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Duane Cronin",
+      "filename": "Duane-Cronin.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "A & A LOS GATOS WINERY",
+      "filename": "A-&-A-LOS-GATOS-WINERY.md",
+      "address": "24572 HUTCHINSON RD, LOS GATOS, CA  95033-8370",
+      "website": "",
+      "has_website": false,
+      "abc_status": "642066 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Bates Ranch",
+      "filename": "Bates-Ranch.md",
+      "address": "| Phone",
+      "website": "http://www.batesranch.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "Forty-Stump.md",
+      "address": "25205 Apple Hill Road, Los Gatos CA 95033",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "L & M VINEYARD",
+      "filename": "L-&-M-VINEYARD.md",
+      "address": "7602 SUNLIT OAKS CT, GILROY, CA  95020-9592",
+      "website": "",
+      "has_website": false,
+      "abc_status": "633777 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Nancy Freire",
+      "filename": "Nancy-Freire.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Sapid Wines",
+      "filename": "SAPID-WINES.md",
+      "address": "11775 Watsonville Road, Gilroy",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Mount Eden Vineyard",
+      "filename": "Mount-Eden-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "RAPAZINNI WINERY",
+      "filename": "RAPAZINNI-WINERY.md",
+      "address": "4310 & 4350 MONTEREY HWY, GILROY, CA  95020",
+      "website": "",
+      "has_website": false,
+      "abc_status": "355232 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Muccigrosso",
+      "filename": "MUCCIGROSSO.md",
+      "address": "21450 Bear Creek Road, Los Gatos, CA 95033",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Roudon-Smith",
+      "filename": "ROUDON-SMITH.md",
+      "address": "2364 Bean Creek Road, Scotts Valley, CA 95066",
+      "website": "http://www.roudonsmith.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Castillo's Hillside Shire Winery",
+      "filename": "CASTILLO'S-HILLSIDE-SHIRE-WINERY.md",
+      "address": "2215 Liberata Drive, Morgan Hill",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Byington![Byington.jpg](images/Byington.jpg)",
+      "filename": "BYINGTON.md",
+      "address": "21850 Bear Creek Road, Los Gatos, CA 95033",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Mariana Vineyard",
+      "filename": "MARIANA-VINEYARD.md",
+      "address": "23600 Congress Springs Road, Saratoga",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Creekview Vineyards",
+      "filename": "CREEKVIEW-VINEYARDS.md",
+      "address": "12467 Creekview Court, San Martin, CA 95046",
+      "website": "http://creekviewvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Hallcrest![Hallcrest.jpg](images/Hallcrest.jpg)",
+      "filename": "HALLCREST.md",
+      "address": "379 Felton Empire Road, Felton",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Milagro Vineyards",
+      "filename": "MILAGRO-VINEYARDS.md",
+      "address": "13435 Chaparral Road, Morgan Hill, CA 95037",
+      "website": "http://www.milagrovina.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Zayante",
+      "filename": "ZAYANTE-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "MARGINS WINE CUBBY",
+      "filename": "MARGINS-WINE-CUBBY.md",
+      "address": "402 INGALLS ST, STE 18,SANTA CRUZ, CA  95060-5800",
+      "website": "",
+      "has_website": false,
+      "abc_status": "640993 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Paradise Ridge",
+      "filename": "PARADISE-RIDGE.md",
+      "address": "4545 Thomas Lake Harris Drive, Santa Rosa, California",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "When you find a winery that claims to produce a \"California Champagne\", that is almost always a big red warning flag. US Wineries are legally allowed to use the term (much to the chagrin of the French). From the Wikipedia entry on [http://en.wikipedia.org/wiki/Champagne_(beverage)|Champagne](http://en.wikipedia.org/wiki/Champagne_%28beverage%29%7CChampagne):",
+      "filename": "California-Champagne.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Winery",
+      "filename": "37TH-PARALLEL.md",
+      "address": "2750 Granite Creek Road, Scotts Valley, 95066-3613",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "River Run",
+      "filename": "RIVER-RUN-VINTNERS.md",
+      "address": "65 Rogge Lane, Watsonville",
+      "website": "http://www.rrwine.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "MORGAN HILL CELLARS",
+      "filename": "MORGAN-HILL-CELLARS.md",
+      "address": "1645 SAN PEDRO AVE, MORGAN HILL, CA  95037-9667",
+      "website": "",
+      "has_website": false,
+      "abc_status": "640054 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LAMOTTE CELLARS",
+      "filename": "LAMOTTE-CELLARS.md",
+      "address": "1681-1697 INDUSTRIAL RD, SAN CARLOS, CA  94070-4112",
+      "website": "",
+      "has_website": false,
+      "abc_status": "480481 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Giretti Winery",
+      "filename": "GIRETTI-WINERY.md",
+      "address": "Gilroy",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "URBAN CELLARS",
+      "filename": "URBAN-CELLARS.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "618974 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Sagebrush Winery",
+      "filename": "SAGEBRUSH-WINERY.md",
+      "address": "25330 Hutchinson Road, Los Gatos, CA 95033",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Heart O' The Mountain",
+      "filename": "HEART-O'-THE-MOUNTAIN.md",
+      "address": "705 Canham Road, Scotts Valley, CA 95066",
+      "website": "http://www.heartothemountain.com/",
+      "has_website": true,
+      "abc_status": "423091 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "OZEKI SAKE USA",
+      "filename": "OZEKI-SAKE-USA.md",
+      "address": "249 HILLCREST RD, HOLLISTER, CA  95023",
+      "website": "",
+      "has_website": false,
+      "abc_status": "80282 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "SANTA CRUZ CIDER COMPANY",
+      "filename": "SANTA-CRUZ-CIDER-COMPANY.md",
+      "address": "65 HANGER WY, C,WATSONVILLE, CA  95076-2476",
+      "website": "",
+      "has_website": false,
+      "abc_status": "603549 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Barterra Winery",
+      "filename": "BARTERRA.md",
+      "address": "643 Main Street, Half Moon Bay, CA 94019",
+      "website": "http://barterrawines.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "BENT DIME",
+      "filename": "BENT-DIME.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "671973 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "WOODS BEER & WINE CO.",
+      "filename": "WOODS-BEER-&-WINE-CO.md",
+      "address": "751 6TH ST, STE A,SAN FRANCISCO, CA  94130-2110",
+      "website": "",
+      "has_website": false,
+      "abc_status": "625214 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "Trout Gulch Vineyard",
+      "filename": "Trout-Gulch-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Léal",
+      "filename": "LEAL-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "AMARI CELLARS",
+      "filename": "AMARI-CELLARS.md",
+      "address": "1790 FOREST VIEW AVE, HILLSBOROUGH, CA  94010-6377",
+      "website": "",
+      "has_website": false,
+      "abc_status": "599267 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "BELLA MONTAGNA",
+      "filename": "BELLA-MONTAGNA.md",
+      "address": "3786 QUIMBY RD, SAN JOSE, CA  95148-3201",
+      "website": "",
+      "has_website": false,
+      "abc_status": "641826 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "GORDON BIERSCH BREWING COMPANY",
+      "filename": "GORDON-BIERSCH-BREWING-COMPANY.md",
+      "address": "357 E TAYLOR ST, SAN JOSE, CA  95112-3105",
+      "website": "",
+      "has_website": false,
+      "abc_status": "385372 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Amaya Ridge Vineyard",
+      "filename": "Amaya-Ridge-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "This vineyard was a source for the Cronin SCM Cabernet blend. (In '96 it constituted 20%.)",
+      "filename": "Dreyer-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ANNEUGENE WINE",
+      "filename": "ANNEUGENE-WINE.md",
+      "address": "741 RIVERSIDE RD, HOLLISTER, CA  95023-9105",
+      "website": "",
+      "has_website": false,
+      "abc_status": "595887 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Salamandre Wine Cellars",
+      "filename": "SALAMANDRE-WINE-CELLARS.md",
+      "address": "108 Don Carlos Drive, Aptos, CA 95003",
+      "website": "http://www.salamandrewine.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Chaucer's",
+      "filename": "CHAUCER'S.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Gemello",
+      "filename": "GEMELLO-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Podcasts",
+      "filename": "Podcasts.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Edsell Vineyard",
+      "filename": "Edsell-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Emmet Rixford",
+      "filename": "Emmet-Rixford.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "RYAN COCHRANE WINES",
+      "filename": "RYAN-COCHRANE-WINES.md",
+      "address": "540 BARNEVELD AVE, STE K AND L,SAN FRANCISCO, CA  94124-1800",
+      "website": "",
+      "has_website": false,
+      "abc_status": "608892 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "THE RANCH ALMADEN",
+      "filename": "THE-RANCH-ALMADEN.md",
+      "address": "21670 SHILLINGSBURG AVE, SAN JOSE, CA  95120-1414",
+      "website": "",
+      "has_website": false,
+      "abc_status": "624534 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Carini Winery",
+      "filename": "CARINI-WINERY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "TENFIVEONE CIDER CO",
+      "filename": "TENFIVEONE-CIDER-CO.md",
+      "address": "17635 HILL RD, MORGAN HILL, CA  95037-9701",
+      "website": "",
+      "has_website": false,
+      "abc_status": "580788 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "M. Marion & Co.",
+      "filename": "M.-Marion-and-Co..md",
+      "address": "422 Larkfield Center, Suite 253, Santa Rosa, CA",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Satori Cellars",
+      "filename": "SATORI-CELLARS.md",
+      "address": "2100 Buena Vista Ave, Gilroy, CA 95020",
+      "website": "http://satoricellars.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Milan Maximovich",
+      "filename": "Milan-Maximovich.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Ville de Monmartre was established in 1892 by Pierre Pourroy and his brother Eloy.",
+      "filename": "VILLE-DE-MONMARTRE.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Bill Murphy",
+      "filename": "Bill-Murphy.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Black Ridge Vineyards",
+      "filename": "BLACK-RIDGE.md",
+      "address": "18550 Black Road, Los Gatos, CA 95033",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "CHRISTOPHERSON MEADERY",
+      "filename": "CHRISTOPHERSON-MEADERY.md",
+      "address": "233 E HARRIS AVE UNIT F1, SOUTH SAN FRANCISCO, CA  94080",
+      "website": "",
+      "has_website": false,
+      "abc_status": "645433 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Pelican Ranch",
+      "filename": "PELICAN-RANCH.md",
+      "address": "402 Ingalls Street #21, Santa Cruz",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ANZANI CIDER",
+      "filename": "ANZANI-CIDER.md",
+      "address": "1861 JARVIS RD, SANTA CRUZ, CA  95065-9796",
+      "website": "",
+      "has_website": false,
+      "abc_status": "649212 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "SEAMUS WINES",
+      "filename": "SEAMUS-WINES.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "632741 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Custom Crush means that the producer does not have its own facilities, so the wine is made elsewhere.[Crushpad in San Francisco](http://www.crushpadwine.com)is a popular choice, but some local wineries also offer the facility, most notably [Hallcrest Vineyards](Hallcrest-Vineyards). Custom crushing allows the producers to defer the cost of purchasing equipment and premises and instead to rent it.",
+      "filename": "Custom-Crush.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Other resources and links",
+      "filename": "Other-sources.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "LCGM",
+      "filename": "LCGM.md",
+      "address": "10220 JEAN ELLEN CT, GILROY, CA  95020-9442",
+      "website": "",
+      "has_website": false,
+      "abc_status": "602412 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Osocalis",
+      "filename": "OSOCALIS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Rhys",
+      "filename": "RHYS.md",
+      "address": "| Phone",
+      "website": "http://www.rhysvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Chateau Marie Antoinette",
+      "filename": "CHATEAU-MARIE-ANTOINETTE.md",
+      "address": "Morgan Hill",
+      "website": "http://cmawines.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Alexander Cellars",
+      "filename": "ALEXANDER-CELLARS.md",
+      "address": "427A Swift Street, Santa Cruz, CA 95060",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Mountain View Vintners",
+      "filename": "MOUNTAIN-VIEW-VINTNERS.md",
+      "address": "Morgan Hill",
+      "website": "http://www.mountainviewwines.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Three Dog Vineyards",
+      "filename": "THREE-DOG-VINEYARDS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "REM VINEYARD INVESTMENTS",
+      "filename": "REM-VINEYARD-INVESTMENTS.md",
+      "address": "170 RUCKER AVE, GILROY, CA  95020-9253",
+      "website": "",
+      "has_website": false,
+      "abc_status": "605302 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "VESO INC.",
+      "filename": "VESO-INC.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "624870 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "Petite Sirah",
+      "filename": "Petite-Sirah.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "FLYING SUITCASE WINES",
+      "filename": "FLYING-SUITCASE-WINES.md",
+      "address": "915 WASHINGTON ST, SAN CARLOS, CA  94070-5316",
+      "website": "",
+      "has_website": false,
+      "abc_status": "564262 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "BIRICHINO",
+      "filename": "BIRICHINO.md",
+      "address": "204 CHURCH ST, SANTA CRUZ, CA  95060-3810",
+      "website": "",
+      "has_website": false,
+      "abc_status": "573068 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "STIRM WINE COMPANY",
+      "filename": "STIRM-WINE-COMPANY.md",
+      "address": "65 ROGGE LN, WATSONVILLE, CA  95076-9418",
+      "website": "",
+      "has_website": false,
+      "abc_status": "584513 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LA MADRONA VINEYARD & WINERY",
+      "filename": "LA-MADRONA-VINEYARD-&-WINERY.md",
+      "address": "1851 LA MADRONA DR, SANTA CRUZ, CA  95060-1047",
+      "website": "",
+      "has_website": false,
+      "abc_status": "564828 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Stroth-Hall Cellars",
+      "filename": "STROTH-HALL-CELLARS.md",
+      "address": "165 Cristich Lane, Campbell, CA 95008",
+      "website": "http://www.strothhallcellars.com/",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "COMARTIN CELLARS",
+      "filename": "COMARTIN-CELLARS.md",
+      "address": "1681-1697 INDUSTRIAL RD, SAN CARLOS, CA  94070-4112",
+      "website": "",
+      "has_website": false,
+      "abc_status": "535831 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Janaca Vineyard",
+      "filename": "Janaca-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "David Bruce Winery",
+      "filename": "DAVID-BRUCE-WINERY.md",
+      "address": "21439 Bear Creek Road, Los Gatos, CA",
+      "website": "http://www.davidbrucewinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Zayante",
+      "filename": "Zayante-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Stefania Wine",
+      "filename": "STEFANIA-WINE.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Calera",
+      "filename": "CALERA-WINE-COMPANY.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "HORSE THIEF VINEYARD",
+      "filename": "HORSE-THIEF-VINEYARD.md",
+      "address": "12575 WATSONVILLE RD, MORGAN HILL, CA  95037-9417",
+      "website": "",
+      "has_website": false,
+      "abc_status": "649456 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Chaine d'Or Vineyard",
+      "filename": "Chaine-d'Or-Estate-Vineyard.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Cordon Creek",
+      "filename": "CORDON-CREEK-CELLARS.md",
+      "address": "| Phone",
+      "website": "http://www.cordoncreek.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Pinder",
+      "filename": "PINDER-WINERY.md",
+      "address": "165 Cristich Lane, Campbell",
+      "website": "http://www.pinderwinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "ORGANIC WINE WORKS THE",
+      "filename": "ORGANIC-WINE-WORKS-THE.md",
+      "address": "379 FELTON EMPIRE RD, FELTON, CA  95018",
+      "website": "",
+      "has_website": false,
+      "abc_status": "241517 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Vintage Oaks Vineyards",
+      "filename": "VINTAGE-OAKS-VINEYARDS.md",
+      "address": "| Phone",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Sensorium Wines![Sensorium.jpg](images/Sensorium.jpg)",
+      "filename": "SENSORIUM-WINES.md",
+      "address": "501 N. Santa Cruz Ave, Suite A, Los Gatos, CA 95030",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Hunter Hill",
+      "filename": "HUNTER-HILL.md",
+      "address": "7099 Glen Haven Road, Soquel",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "La Nebbia",
+      "filename": "LA-NEBBIA.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Villa Del Monte",
+      "filename": "VILLA-DEL-MONTE.md",
+      "address": "23076 Summit Road, Los Gatos, CA",
+      "website": "http://villadelmontewinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Big Dog Vineyards",
+      "filename": "BIG-DOG-VINEYARDS.md",
+      "address": "4545 Felter Road, Milpitas, CA 95035",
+      "website": "http://www.bigdogvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Half Moon Bay",
+      "filename": "HALF-MOON-BAY-WINERY.md",
+      "address": "700 Mill Street, Half Moon Bay, CA 94038",
+      "website": "http://www.halfmoonbaywinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Solis![Solis_Inside.jpg](images/Solis_Inside.jpg)",
+      "filename": "SOLIS-WINERY.md",
+      "address": "3920 Hecker Pass Highway, Gilroy",
+      "website": "http://www.soliswinery.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Sherrill Cellars",
+      "filename": "SHERRILL-CELLARS.md",
+      "address": "Skyline Boulevard, Palo Alto",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "Sycamore Creek Vineyards",
+      "filename": "SYCAMORE-CREEK-VINEYARDS.md",
+      "address": "12775 Uvas Road, Morgan Hill",
+      "website": "http://www.sycamorecreekvineyards.com",
+      "has_website": true,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "VIVANT WINES",
+      "filename": "VIVANT-WINES.md",
+      "address": "548 MARKET ST, SAN FRANCISCO, CA  94104",
+      "website": "",
+      "has_website": false,
+      "abc_status": "578541 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "Orchard Hills",
+      "filename": "ORCHARD-HILLS.md",
+      "address": "",
+      "website": "",
+      "has_website": false,
+      "abc_status": "",
+      "has_active_abc": false,
+      "status_emoji": null
+    },
+    {
+      "name": "SANDAR AND HEM WINES",
+      "filename": "SANDAR-AND-HEM-WINES.md",
+      "address": "111 CORTE MADERA RD, PORTOLA VALLEY, CA  94028-7814",
+      "website": "",
+      "has_website": false,
+      "abc_status": "605155 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ELEVATE BEVERAGE",
+      "filename": "ELEVATE-BEVERAGE.md",
+      "address": "440 TALBERT ST, DALY CITY, CA  94014-1623",
+      "website": "",
+      "has_website": false,
+      "abc_status": "606935 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    }
+  ],
+  "priority_wineries": [
+    {
+      "name": "DISCOVINO",
+      "filename": "DISCOVINO.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "626653 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "PRIVATE VINE WINES",
+      "filename": "PRIVATE-VINE-WINES.md",
+      "address": "815 ALMAR AVE, UNIT H,SANTA CRUZ, CA  95060-5873",
+      "website": "",
+      "has_website": false,
+      "abc_status": "556005 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "NEELY WINE",
+      "filename": "NEELY-WINE.md",
+      "address": "555-575 PORTOLA RD, PORTOLA VALLEY, CA  94028",
+      "website": "",
+      "has_website": false,
+      "abc_status": "569961 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "WOLFF AND FATHER WINES",
+      "filename": "WOLFF-AND-FATHER-WINES.md",
+      "address": "514 CALABASAS RD, WATSONVILLE, CA  95076-0412",
+      "website": "",
+      "has_website": false,
+      "abc_status": "513006 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "MANCINI DI LUCCA WINERY",
+      "filename": "MANCINI-DI-LUCCA-WINERY.md",
+      "address": "1480 E MAIN AVE, MORGAN HILL, CA  95037-3201",
+      "website": "",
+      "has_website": false,
+      "abc_status": "619237 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "PARTAGE WINE",
+      "filename": "PARTAGE-WINE.md",
+      "address": "346 N SANTA CRUZ AVE, LOS GATOS, CA  95030-7243",
+      "website": "",
+      "has_website": false,
+      "abc_status": "636247 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ONE ACRE ESTATES WINERY",
+      "filename": "ONE-ACRE-ESTATES-WINERY.md",
+      "address": "9548 ESTATES DR, GILROY, CA  95020-9192",
+      "website": "",
+      "has_website": false,
+      "abc_status": "651541 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "STOCKWELL CELLARS",
+      "filename": "STOCKWELL-CELLARS.md",
+      "address": "1100 FAIR AVE, A,SANTA CRUZ, CA  95060-5855",
+      "website": "",
+      "has_website": false,
+      "abc_status": "531232 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "CASTILLOS HILLSIDE SHIRE WINERY",
+      "filename": "CASTILLOS-HILLSIDE-SHIRE-WINERY.md",
+      "address": "2215 LIBERATA DR, MORGAN HILL, CA  95037-9347",
+      "website": "",
+      "has_website": false,
+      "abc_status": "485388 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "EAST BROTHER BEER COMPANY",
+      "filename": "EAST-BROTHER-BEER-COMPANY.md",
+      "address": "135 4TH ST, #FC08,SAN FRANCISCO, CA  94103",
+      "website": "",
+      "has_website": false,
+      "abc_status": "666837 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LACUNA",
+      "filename": "LACUNA.md",
+      "address": "2059 15TH AVE, SAN FRANCISCO, CA  94116",
+      "website": "",
+      "has_website": false,
+      "abc_status": "619029 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "J WINSTON WINERY",
+      "filename": "J-WINSTON-WINERY.md",
+      "address": "536 LIVE OAK AVE, MORGAN HILL, CA  95037-9240",
+      "website": "",
+      "has_website": false,
+      "abc_status": "613211 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ALARA CELLARS",
+      "filename": "ALARA-CELLARS.md",
+      "address": "90 E 3RD ST, STE 70,MORGAN HILL, CA  95037-3517",
+      "website": "",
+      "has_website": false,
+      "abc_status": "626917 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "MOUNTAIN VIEW WINERY",
+      "filename": "MOUNTAIN-VIEW-WINERY.md",
+      "address": "1480 E MAIN AVE, STE 1,MORGAN HILL, CA  95037",
+      "website": "",
+      "has_website": false,
+      "abc_status": "551759 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "R. E. SUMMER RANCH",
+      "filename": "R-E-SUMMER-RANCH.md",
+      "address": "3200 DRYDEN AVE, GILROY, CA  95020-9072",
+      "website": "",
+      "has_website": false,
+      "abc_status": "619945 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "CENTAMO",
+      "filename": "CENTAMO.md",
+      "address": "3055 SCHOOL RD, SAN JUAN BAUTISTA, CA  95045-9614",
+      "website": "",
+      "has_website": false,
+      "abc_status": "654896 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ANATUM WINERY",
+      "filename": "ANATUM-WINERY.md",
+      "address": "371 FALCON VIEW TERR, WATSONVILLE, CA  95076",
+      "website": "",
+      "has_website": false,
+      "abc_status": "569037 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "BAREBOTTLE BREWING COMPANY",
+      "filename": "BAREBOTTLE-BREWING-COMPANY.md",
+      "address": "1525 CORTLAND AVE, SAN FRANCISCO, CA  94110-5714",
+      "website": "",
+      "has_website": false,
+      "abc_status": "557382 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "THREE MONKEYS WINE",
+      "filename": "THREE-MONKEYS-WINE.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "612818 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LIGHTPOST WINERY",
+      "filename": "LIGHTPOST-WINERY.md",
+      "address": "900 LIGHTPOST WY, MORGAN HILL, CA  95037",
+      "website": "",
+      "has_website": false,
+      "abc_status": "589930 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "WILDEYE WINERY",
+      "filename": "WILDEYE-WINERY.md",
+      "address": "60 BROWN RD, SAN JUAN BAUTISTA, CA  95045-9603",
+      "website": "",
+      "has_website": false,
+      "abc_status": "482690 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ERISTAVI WINERY",
+      "filename": "ERISTAVI-WINERY.md",
+      "address": "1300 POTRERO AVE, SAN FRANCISCO, CA  94110-3525",
+      "website": "",
+      "has_website": false,
+      "abc_status": "564512 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "RUSSIAN RIDGE WINERY",
+      "filename": "RUSSIAN-RIDGE-WINERY.md",
+      "address": "919 WASHINGTON ST, SAN CARLOS, CA  94070-5316",
+      "website": "",
+      "has_website": false,
+      "abc_status": "545824 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "DEAURATUS",
+      "filename": "DEAURATUS.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "648646 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "TMR CELLARS",
+      "filename": "TMR-CELLARS.md",
+      "address": "416 BAHR DR, BEN LOMOND, CA  95005-9643",
+      "website": "",
+      "has_website": false,
+      "abc_status": "591277 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "SERVENTI RANCH ALCHEMY CIDER",
+      "filename": "SERVENTI-RANCH-ALCHEMY-CIDER.md",
+      "address": "65 LITCHFIELD LN, WATSONVILLE, CA  95076-0617",
+      "website": "",
+      "has_website": false,
+      "abc_status": "572136 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "CORDEVALLE WINERY",
+      "filename": "CORDEVALLE-WINERY.md",
+      "address": "13800 HUMMINGBIRD LN, SAN MARTIN, CA  95046",
+      "website": "",
+      "has_website": false,
+      "abc_status": "668163 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "STAGIAIRE WINE",
+      "filename": "STAGIAIRE-WINE.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "627650 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "CULTIVAR GHIRARDELLI",
+      "filename": "CULTIVAR-GHIRARDELLI.md",
+      "address": "900 NORTH POINT ST, STE E-211,SAN FRANCISCO, CA  94109-1154",
+      "website": "",
+      "has_website": false,
+      "abc_status": "650773 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "TANUKI CIDER",
+      "filename": "TANUKI-CIDER.md",
+      "address": "334 INGALLS ST, # B,SANTA CRUZ, CA  95060-5880",
+      "website": "",
+      "has_website": false,
+      "abc_status": "656878 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "GROVE THE",
+      "filename": "GROVE-THE.md",
+      "address": "7511 PACHECO PASS HWY, HOLLISTER, CA  95023",
+      "website": "",
+      "has_website": false,
+      "abc_status": "527842 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "P & V WINERY",
+      "filename": "P-&-V-WINERY.md",
+      "address": "10155 DOUGHERTY AVE, MORGAN HILL, CA  95037-9212",
+      "website": "",
+      "has_website": false,
+      "abc_status": "602950 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "SOL ROUGE",
+      "filename": "SOL-ROUGE.md",
+      "address": "30 AVENUE G, BLDG 41,TREASURE ISLAND, SAN FRANCISCO, CA  94130",
+      "website": "",
+      "has_website": false,
+      "abc_status": "543779 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "CHARLES USHER",
+      "filename": "CHARLES-USHER.md",
+      "address": "24110 CONGRESS SPRINGS RD, SARATOGA, CA  95070-9706",
+      "website": "",
+      "has_website": false,
+      "abc_status": "489164 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "BOZZANO & CO.",
+      "filename": "BOZZANO-&-CO.md",
+      "address": "1480 E MAIN AVE, MORGAN HILL, CA  95037-3201",
+      "website": "",
+      "has_website": false,
+      "abc_status": "622918 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "DUE FRATELLI WINERY",
+      "filename": "DUE-FRATELLI-WINERY.md",
+      "address": "1681-1697A INDUSTRIAL RD, SAN CARLOS, CA  94070-4112",
+      "website": "",
+      "has_website": false,
+      "abc_status": "629127 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LABARBERA FAMILY WINERY",
+      "filename": "LABARBERA-FAMILY-WINERY.md",
+      "address": "6591 WOODCLIFF CT, SAN JOSE, CA  95120-4551",
+      "website": "",
+      "has_website": false,
+      "abc_status": "614156 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "ATELIER DES SAVANTS FOUS",
+      "filename": "ATELIER-DES-SAVANTS-FOUS.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "624052 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LA VIE DANSANTE WINES",
+      "filename": "LA-VIE-DANSANTE-WINES.md",
+      "address": "6500 BREM LN, GILROY, CA  95020-7001",
+      "website": "",
+      "has_website": false,
+      "abc_status": "624946 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "EVERETT FAMILY FARM",
+      "filename": "EVERETT-FAMILY-FARM.md",
+      "address": "2119 OLD SAN JOSE RD, SOQUEL, CA  95073",
+      "website": "",
+      "has_website": false,
+      "abc_status": "592072 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "PELIO VINEYARD",
+      "filename": "PELIO-VINEYARD.md",
+      "address": "14573 BIG BASIN WAY, SARATOGA, CA  95070",
+      "website": "",
+      "has_website": false,
+      "abc_status": "607900 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "TASS VINEYARD & WINERY",
+      "filename": "TASS-VINEYARD-&-WINERY.md",
+      "address": "9020 EL DORIC CT, GILROY, CA  95020",
+      "website": "",
+      "has_website": false,
+      "abc_status": "560394 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "FLOREZ WINES",
+      "filename": "FLOREZ-WINES.md",
+      "address": "2487 FREEDOM BLVD, UNIT 3,WATSONVILLE, CA  95076-1049",
+      "website": "",
+      "has_website": false,
+      "abc_status": "616626 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "J LOHR WINERY",
+      "filename": "J-LOHR-WINERY.md",
+      "address": "1855 S 10TH ST, SAN JOSE, CA  95112-4100",
+      "website": "",
+      "has_website": false,
+      "abc_status": "596034 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "LOS CHUCHAQUIS",
+      "filename": "LOS-CHUCHAQUIS.md",
+      "address": "65 ROGGE LN, WATSONVILLE, CA  95076-9418",
+      "website": "",
+      "has_website": false,
+      "abc_status": "649854 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "THIRTY- ONE PRODUCTION",
+      "filename": "THIRTY--ONE-PRODUCTION.md",
+      "address": "1870 EL CAMINO REAL, STE. 100, ROOM A,BURLINGAME, CA  94010-3128",
+      "website": "",
+      "has_website": false,
+      "abc_status": "532586 (Active)",
+      "has_active_abc": true,
+      "status_emoji": null
+    },
+    {
+      "name": "ALLUVIAL WINES",
+      "filename": "ALLUVIAL-WINES.md",
+      "address": "995 9TH ST, BLDG 201, RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130",
+      "website": "",
+      "has_website": false,
+      "abc_status": "644941 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "TREASURE ISLAND WINES",
+      "filename": "TREASURE-ISLAND-WINES.md",
+      "address": "995 9TH ST, BLDG 201 RM 104,TREASURE ISLAND, SAN FRANCISCO, CA  94130-1222",
+      "website": "",
+      "has_website": false,
+      "abc_status": "518598 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "DEVINCENZI CELLARS",
+      "filename": "DEVINCENZI-CELLARS.md",
+      "address": "24572 HUTCHINSON RD, LOS GATOS, CA  95033-8370",
+      "website": "",
+      "has_website": false,
+      "abc_status": "522910 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    },
+    {
+      "name": "OUROBOROS WINES",
+      "filename": "OUROBOROS-WINES.md",
+      "address": "495 BARNEVELD AVE, SAN FRANCISCO, CA  94124-1501",
+      "website": "",
+      "has_website": false,
+      "abc_status": "629867 (Active)",
+      "has_active_abc": true,
+      "status_emoji": "✅"
+    }
+  ]
+}
