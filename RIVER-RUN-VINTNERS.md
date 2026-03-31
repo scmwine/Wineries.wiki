@@ -1,16 +1,24 @@
-# River Run
+# River Run Vintners
 
-| Owners | JP Pawloski |
+| Field | Details |
 | --- | --- |
-| Winemaker | JP Pawloski |
-| Address | 65 Rogge Lane, Watsonville |
-| Address | 442 Diablo Road #128, Danville |
+| Owner/Winemaker | J.P. Pawloski |
+| Address | 65 Rogge Ln, Watsonville, CA 95076 |
+| Previous Address | 442 Diablo Road #128, Danville, CA |
 | Phone | (925) 736-8390 |
-| Web Site | [http://www.rrwine.com](http://www.rrwine.com) 
-| Email | [loyalview@sbcglobal.net](mailto:loyalview@sbcglobal.net) 
-| First Vintage | 1978 |
-| Current production | 1000-3000 cases |
+| Email | loyalview@sbcglobal.net |
+| Founded | 1978 |
+| Production | 1,000-3,000 cases annually |
+| Visits | By appointment |
+| Status | Website inactive (domain for sale), current status unclear |
 
-Links
+## Overview
 
-[http://www.gtweekly.com/09-06-07-/river-runner-2](http://www.gtweekly.com/09-06-07-/river-runner-2)
+Family-run boutique winery in rural outskirts of Watsonville near Aromas. JP Pawloski provides personal attention to each barrel.
+
+## Note
+
+Website (rrwine.com) redirects to domain sales page, suggesting possible closure. Limited recent information available.
+
+## Sources
+- [River Run Vintners - Kazzit Winery Guide](https://kazzit.com/winery/river-run-vintners.html)
