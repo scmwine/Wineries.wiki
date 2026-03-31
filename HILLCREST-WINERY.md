@@ -5,13 +5,17 @@
 | Winemaker | Joe Miller |
 | Address | 429B Ingalls Street, Santa Cruz, CA 95060 |
 | Phone | (831) 419-0803 |
-| Web Site | [http://www.hillcrestterracewinery.com](http://www.hillcrestterracewinery.com) 
-| Email | [jmiller@surfnetusa.com](mailto:jmiller@surfnetusa.com) 
+| Web Site | |
+| Email | jmiller@surfnetusa.com |
 | First Vintage | 2007 |
-| Current production |
-| Location |
+| Current Production | |
 
 ## History
+Located in Ingalls Street area of Santa Cruz, home to several other wineries. Not to be confused with long-defunct Oregon winery or with long-established [Hallcrest](HALLCREST).
 
-Not to be confused with a long-defunct [Oregon winery](http://web.archive.org/web/20020202041417/http://www.sorcom.com/%7Efinewine/)or with the long-established [Hallcrest](HALLCREST), Hillcrest Terrace is the latest Winery to open up in the Ingalls Street area of Santa Cruz, already home to [several other wineries](http://www.surfcityvintners.com/).
-The winery sources Chardonnay and Pinot Noir from [Bargetto's](BARGETTO-WINERY) [Regan Vineryard](Regan-Estate-Vineyard)plus some other AVAs.
+## Wines
+**Santa Cruz Mountains:**
+- Chardonnay from [Bargetto's](BARGETTO) [Regan Vineyard](Regan-Estate-Vineyard)
+- Pinot Noir from [Regan Vineyard](Regan-Estate-Vineyard)
+
+Also sources from other AVAs.

@@ -43,5 +43,5 @@ Wine club with 4 shipments per year (February, May, August, November):
 - Double Bubble: 2 bottles each, 20% off bubbly and wines, 30% off cases
 - Must be existing club member
 
-## AVA
-Santa Lucia Highlands
+## Location
+Tasting room in Watsonville. Sources grapes from Santa Lucia Highlands in Monterey County.

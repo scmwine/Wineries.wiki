@@ -10,3 +10,14 @@
 | Email | |
 | First Vintage | |
 | Current Production | |
+
+## Overview
+Estate vineyard producing Pinot Noir from Santa Cruz Mountains. Dry farmed, hand maintained, hand harvested using sustainable agricultural practices. Wines aged in new French oak barrels. Award-winning wines including Best In Class and Double Gold.
+
+## Wines
+- **Clone 13** - Pinot Noir
+- **Bacchus** - Pinot Noir
+- **Meritage** - Bordeaux-style blend (limited/discontinued)
+
+## Wine Club
+Offers discounts, new release information, and exclusive access to tastings and events.

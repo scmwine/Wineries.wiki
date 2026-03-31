@@ -2,7 +2,6 @@
 
 Owner: Stillman Brown
 Winemaker: Stillman Brown
-[http://www.swillyidle.com](http://www.swillyidle.com)
 
 Background
 

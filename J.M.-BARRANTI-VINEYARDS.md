@@ -5,7 +5,7 @@
 | Winemaker | Jeff Ritchey |
 | Address | 24842 Skyland Rd, Los Gatos 95033 |
 | Phone |
-| Web Site | [http://barrantivineyards.com/index.html](http://barrantivineyards.com/index) 
+| Web Site | 
 | Email | [info@barrantivineyards.com](mailto:info@barrantivineyards.com) 
 | First Vintage | 2003 |
 | Current production |

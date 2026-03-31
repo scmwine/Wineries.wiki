@@ -5,7 +5,7 @@
 | Winemaker | Wallace Jones |
 | Address | 6470 Vineyard Estates Drive, Hollister, CA 95023 |
 | Phone | (831) 636-6747 |
-| Web Site | [http://www.sanbenitowine.com](http://www.sanbenitowine.com) 
+| Web Site | 
 | Email | [Wallace_Jones@sanbenitowine.com](mailto:Wallace_Jones@sanbenitowine.com) 
 | First Vintage | 1993, 2001 as Jones |
 | Current production | 200 cases |

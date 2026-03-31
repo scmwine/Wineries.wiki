@@ -5,7 +5,8 @@
 | Winemaker | Allen Kreutzer 1984-Present |
 | Address | 11550 Watsonville Road, Gilroy, CA 95020 |
 | Phone | (408) 847-8827 |
-| Web Site | [http://www.kirigincellars.com](http://www.kirigincellars.com) 
+| Web Site | http://www.kirigincellars.com |
+| Tasting Hours | Daily 10am-5pm | 
 | Email | [folks@kirigincellars.com](mailto:folks@kirigincellars.com) 
 | First Vintage | see History |
 | Current Production | 2000 cases |
@@ -20,6 +21,17 @@ After a distinguished career which brought gold medals to a number of wineries, 
 
 In 2000 the winery was purchased by Dhruv Khanna, general counsel and co-founder of Covad Communications. Born in New Delhi, India and a graduate of Stanford Law School, Khanna is an avid cricket fan. Frustrated by the lack of cricket facilities in the area he searched for a suitable plot of land and found one in the Kirigin estate. Nikola Kirigin was, at age 84, finally ready to retire, so a deal was struck.
 
-## Wines
+## Facility
+Established in 1916. Historic 7,000 sq. ft. Tuscan-style clubhouse, private tasting rooms, and barrel room. Venue for weddings, corporate events, and private celebrations.
 
-Kirigin manages to sell its entire production of around 2,000 cases from its tasting room to tourists and a local fan base. Most of the wines are priced from $15-$20 with steep discounts for case purchases.
+## Winemaking
+Estate-grown grapes, vinified on-site. Over 100 years of winemaking tradition.
+
+## Wines
+Entire production of around 2,000 cases sold from tasting room. Portfolio includes Malvasia Bianca (Double Gold 2025 SF Chronicle), Pinot Noir, Cabernet Sauvignon, Vino de Mocca dessert wine, and more.
+
+**Recent Awards (2025 SF Chronicle Wine Competition):**
+- Malvasia Bianca - Double Gold
+- Multiple Gold and Silver medals
+
+Most wines priced $15-$20 with case discounts.

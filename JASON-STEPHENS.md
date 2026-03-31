@@ -4,20 +4,17 @@
 | --- | --- |
 | Owners | |
 | Winemakers | |
-| Address | 11775 Watsonville Road, Gilroy |
-| Phone | (408) 846-8463 |
-| Web Site | [http://www.jstephens.com](http://www.jstephens.com) 
+| Address | 5255 Hecker Pass Highway, Gilroy, CA 95020 (Carter House Cellars) |
+| Phone | (408) 846-8463 (VIN.VINE) |
+| Web Site | http://www.jstephens.com (redirects to Carter House Cellars) 
 | Email | [jason@jstephens.com](mailto:jason@jstephens.com) 
 | First Vintage | |
 | Current production | |
 
 ## History
 
-Jason Goelz majored in business and double-minored in economics and viticulture at California Polytechnic State University, San Luis Obispo. Hisdream of entering the wine industry began as a small lot winemaker. In 2001 he purchased some Syrah from Stephen Dorcich and made a single barrel. The results were so good that the two began working together; Goelz acting as a consultant, sales and cellar manager. He also sold wines under the Sapid label.
+Jason Goelz majored in business and double-minored in economics and viticulture at California Polytechnic State University, San Luis Obispo. Began as a small lot winemaker. In 2001 purchased Syrah from Stephen Dorcich and made a single barrel. The two began working together; Goelz acting as a consultant, sales and cellar manager. Also sold wines under the Sapid label.
 
-Dorcich had been farming in Gilroy for many years, selling the fruit to several local winemakers. In 2007 the pair announced a partnership under which Dorcich would build the winery that Goelz would lease. The new partnership would take all the Dorcich vineyard fruit.
+Dorcich had been farming in Gilroy for many years, selling fruit to several local winemakers. In 2007 announced partnership under which Dorcich would build winery that Goelz would lease. Partnership would take all Dorcich vineyard fruit.
 
-Links
-
-[https://secure.gilroydispatch.com/printer/article.asp?c=221777](https://secure.gilroydispatch.com/printer/article.asp?c=221777)
-[https://secure.gilroydispatch.com/printer/article.asp?c=240186](https://secure.gilroydispatch.com/printer/article.asp?c=240186)
+**Current Status:** The winery property now operates as Carter House Cellars, a 380-acre estate boutique private winery and homesteading farm social club. Membership-based winemaking operation where members assist in winemaking process and bottle their own creations.
