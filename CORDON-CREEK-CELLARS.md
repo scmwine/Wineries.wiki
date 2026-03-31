@@ -4,10 +4,9 @@
 | --- | --- |
 | Winemaker | Matt Buchanan and Roger Biringer |
 | Address |
-| Phone | 408 292-6252 |
-| (866) 463-7157 |
-| Web Site | [http://www.cordoncreek.com](http://www.cordoncreek.com) 
-| Email | [rbiringer@cordoncreek.com](mailto:rbiringer@cordoncreek.com) 
+| Phone | (408) 292-6252, (866) 463-7157 |
+| Web Site | |
+| Email | rbiringer@cordoncreek.com 
 | First Vintage | 1997 |
 | Current production |
 
