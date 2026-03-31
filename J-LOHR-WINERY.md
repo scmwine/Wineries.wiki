@@ -6,7 +6,7 @@
 | Winemaker | |
 | Address | 1855 S 10TH ST, SAN JOSE, CA  95112-4100 |
 | Phone | |
-| Web Site | |
+| Web Site | https://www.jlohr.com |
 | Email | |
 | First Vintage | |
 | Current Production | |
