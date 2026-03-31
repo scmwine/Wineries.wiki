@@ -1,31 +1,34 @@
-# Pedrizzetti/Morgan Hill Cellars
+# Pedrizzetti / Morgan Hill Cellars
 
-| Owners | ? 1913-1945 |
+| Field | Details |
 | --- | --- |
-| John and Eda Pedrizetti 1945-1949 |
-| Ed and Phyllis Pedrizzetti 1949-2006 |
-| Mike Sempagnaro 2005- |
-| Winemaker | ? |
-| Address | 1645 San Pedro Ave.,Morgan Hill |
+| Owners | Unknown (1913-1945) |
+| | John and Eda Pedrizzetti (1945-1949) |
+| | Ed and Phyllis Pedrizzetti (1949-2006) |
+| | Mike Sempagnaro (2006-?) |
+| Address | 1645 San Pedro Ave, Morgan Hill, CA |
 | Phone | (408) 779-7389 |
-| Web Site | [http://www.pedrizzetti.com](http://www.pedrizzetti.com) 
-| Email | [wines@pedwines.net](mailto:wines@pedwines.net) 
-| First Vintage | 1913 |
-| Current production | 2,000 cases |
+| Web Site | ~~http://www.pedrizzetti.com~~ (inactive) |
+| Email | wines@pedwines.net |
+| Founded | 1913 |
+| Production | 2,000 cases (post-fire) |
+
+**Status: Unknown** - Website inactive. Ownership uncertain post-2006.
 
 ## History
 
-The early history is unclear. The winery was founded in 1913 in Morgan Hill, with 80 acres of vines.
+**1913:** Founded in Morgan Hill with 80 acres of vines.
 
-In 1945 the property was purchased by John and Eda Pedrizzetti and with the help of of Mike Bo of the San Martin Winery, Pedrizzetti winery began to grow. When John and Eda retired their son Ed and his new wife Phyllis took over and in 1968 they opened a tasting room off Burnett Avenue.
+**1945:** Purchased by John and Eda Pedrizzetti. Winery began to grow with help from Mike Bo of San Martin Winery.
 
-A particularly heavy frost in the winter of 1979 damaged the vineyards so badly that the winery decided to stop farming, sell off the vineyards and purchase grapes from other growers.
+**Late 1940s:** Son Ed Pedrizzetti and wife Phyllis took over operations.
 
-At its peak the winery produced 50,000 cases. However a catastrophic fire in 1996 put an end to that. The family rebuilt the winery at a cost in excess of $2 million, but production was slashed to just 2,000 cases.
+**1968:** Opened tasting room off Burnett Avenue.
 
-In 2006 the family sold the winery and retired to Jackson, Montana. The new owner, Mike Sempagnaro is renaming the winery Morgan Hill Cellars.
+**1979:** Heavy frost severely damaged vineyards. Winery ceased farming, sold vineyards, began purchasing grapes from other growers.
 
-Links
+**Peak production:** 50,000 cases annually.
 
-[http://www.morganhilltimes.com/news/138831-a-vintage-mh-wine-family](http://www.morganhilltimes.com/news/138831-a-vintage-mh-wine-family)
-[http://www.gilroydispatch.com/news/184190-century-old-mh-pedrizzetti-winery-sold](http://www.gilroydispatch.com/news/184190-century-old-mh-pedrizzetti-winery-sold)
+**1996:** Catastrophic fire destroyed winery. Rebuilt at cost exceeding $2 million. Production reduced to 2,000 cases.
+
+**2006:** Pedrizzetti family sold winery and retired to Jackson, Montana. New owner Mike Sempagnaro renamed it Morgan Hill Cellars.
