@@ -28,9 +28,9 @@ The vineyard also sources some fruit from the [Regan vineyard](Regan-Estate-Vine
 
 **Producers using Trout Gulch Vineyard fruit:**
 - Trout Gulch Vineyards (estate)
-- Alfaro Family Vineyards
+- [Alfaro Family Vineyards](ALFARO-FAMILY-VINEYARDS)
 - Arnot-Roberts
-- Farm Cottage
+- [Farm Cottage](FARM-COTTAGE-WINES)
 
 ## Wines
 
