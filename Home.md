@@ -19,7 +19,7 @@ By its nature a project like this can never be complete, but I hope that people 
 
 - [Wineries](Wineries) - Full list of wineries (includes all active winegrower licences as of 2026)
 - [Historical Wineries](historical-wineries) - Closed and historic wineries
-- [Directory of Wineries](DIRECTORY-OF-WINERIES) - Comprehensive alphabetical directory
+- [Directory of Wineries](DIRECTORY-OF-WINERIES) - Comprehensive alphabetical directory scraped from various sources, needs pruning.
 - [Vineyards](Vineyards) - Vineyard directory
 - [AVAs](AVAs) - American Viticultural Areas of the region
 - [Varietals](Varietals) - Wine grape varieties grown in the region
@@ -30,4 +30,4 @@ By its nature a project like this can never be complete, but I hope that people 
 
 ---
 
-*Originally compiled in 2014. Migrated to GitHub Wiki in 2026.*
+*Originally compiled in 2014. Migrated to GitHub Wiki in 2026. Some of this was processed by AI tools and is gradually being reviewed.*
