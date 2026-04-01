@@ -20,8 +20,9 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 ## B
 
 - [Bagnani Vineyard](Bagnani-Vineyard)
-- [Bald Mountain Vineyard](Bald-Mountain-Vineyard), Bonny Doon, Ben Lomond Mountain AVA
-- [Bates Ranch](Janaca-Vineyard), Santa Cruz Mountains AVA
+- [Bald Mountain Vineyard](BALD-MOUNTAIN-VINEYARD), Santa Cruz Mountains AVA
+- [Bates Ranch](BATES-RANCH), Santa Cruz Mountains AVA
+- [Bozzo Gulch Vineyard](BOZZO-GULCH-VINEYARD), Portola Valley, Santa Cruz Mountains AVA
 - [Bay Laurel Estate](Bay-Laurel-Estate)
 - [Beauregard Ranch](Beauregard-Ranch), Bonny Doon, Ben Lomond Mountain AVA
 - [Beekley's Vineyard](Beekley's-Vineyard)
@@ -67,6 +68,7 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 - [Davison Vineyards](Davison-Vineyards)
 - [Deer Park Family Vineyard](Deer-Park-Family-Vineyard)
 - [Deer Park Vineyard](Deer-Park-Vineyard), Santa Cruz Mountains AVA
+- [Deerheart Vineyard](DEERHEART-VINEYARD), Near La Honda, Santa Cruz Mountains AVA
 - [Déjà Vu Vineyard](Déjà-Vu-Vineyard)
 - [Domaine du Docteur Rodgers](Domaine-du-Docteur-Rodgers), Woodside, Santa Cruz Mountains AVA
 - [Domaine Lois Louise](Domaine-Lois-Louise), Santa Cruz Mountains AVA
@@ -140,6 +142,8 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 
 - [La Nostra Vigna](La-Nostra-Vigna)
 - [La Rusticana Vineyards](La-Rusticana-Vineyards)
+- [Lago Lomita Vineyard](LAGO-LOMITA-VINEYARD), Los Gatos, Santa Cruz Mountains AVA
+- [Le Boeuf Vineyard](LE-BOEUF-VINEYARD), Near Santa Cruz, Santa Cruz Mountains AVA
 - [Leona's Vineyard](Leona's-Vineyard), Santa Clara Valley AVA
 - [Leslie's Estate](Leslie's-Estate)
 - [Liebeler Vineyard](Liebeler-Vineyard)
@@ -162,6 +166,7 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 - Matteson Vineyard, Corralitos, Santa Cruz Mountains AVA - see [Woodruff Vineyard](Woodruff-Vineyard)
 - [Meyley Vineyard](Meyley-Vineyard), Bonny Doon, Ben Lomond Mountain AVA
 - [Miller Hill Vineyard](Miller-Hill-Vineyard)
+- [Mindego Ridge Vineyard](MINDEGO-RIDGE-VINEYARD), La Honda, Santa Cruz Mountains AVA
 - [Mistral Vineyard](Mistral-Vineyard), San Ysidro District AVA
 - [Monte Bello Vineyard](Monte-Bello-Vineyard), Cupertino, Santa Cruz Mountains AVA
 - [MonteVerde](MonteVerde)
@@ -244,8 +249,9 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 - [Thibodeau Vineyard](Thibodeau-Vineyard)
 - [Thomas Fogarty Estate Vineyards](Thomas-Fogarty-Estate-Vineyards)
 - [Three Dog Vineyards](Three-Dog-Estate-Vineyards), Portola Valley, Santa Cruz Mountains AVA
+- [Triolo Vineyard](TRIOLO-VINEYARD), Hecker Pass, Santa Clara Valley AVA
 - [Troquato Vineyards](Troquato-Vineyards)
-- [Trout Gulch Vineyard](Trout-Gulch-Vineyard), Aptos, Santa Cruz Mountains AVA
+- [Trout Gulch Vineyard](TROUT-GULCH), Aptos, Santa Cruz Mountains AVA
 - [Twin Oaks](Twin-Oaks)
 
 ## U
