@@ -1,8 +1,27 @@
 # George M. Jarvis
 
-**George M. Jarvis** (active 1850-1890) was a member of the Jarvis family who helped establish the Vine Hill vineyard in the Santa Cruz Mountains during the 1850s, working alongside his brother John Waite Jarvis to pioneer mountain viticulture.
+## Infobox
+- **Type:** Person
+- **Born:** Unknown
+- **Died:** 1890 (approximate)
+- **Primary role:** Pioneer Mountain Vintner
+- **Region:** Santa Cruz Mountains (Vine Hill)
+- **Active years:** 1850s-1890
+- **Associated wineries:** Jarvis Brothers Vineyard
+- **Associated vineyards:** [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) at Vine Hill
+- **Historical significance:** Co-pioneered Vine Hill viticulture with brother John Waite Jarvis; demonstrated family partnership model in early California wine
 
-## Vine Hill Vineyard (1850s-1890)
+## Summary
+
+**George M. Jarvis** (active 1850-1890) was a member of the [Jarvis family](JARVIS-FAMILY) who helped establish the Vine Hill vineyard in the Santa Cruz Mountains during the 1850s, working alongside his brother [John Waite Jarvis](JOHN-WAITE-JARVIS) to pioneer mountain viticulture. The brothers' partnership represented the family collaboration model common in pioneer California viticulture.
+
+## Life and Career
+
+### Background
+
+Little is known about George M. Jarvis's early life. Historical records show him as an established vintner working with his brother John Waite Jarvis at Vine Hill by the 1850s.
+
+### Vine Hill Vineyard (1850s-1890)
 
 | Field | Details |
 | --- | --- |
@@ -68,14 +87,69 @@ George M. Jarvis represents:
 - [Henry Mel](HENRY-MEL) (purchased vineyard 1879)
 - [Villa Fontenay](VILLA-FONTENAY)
 
+## Chronology
+
+- **1850s** — George M. Jarvis and brother John establish vineyard at Vine Hill
+- **1864** — Vineyard well-documented as established operation
+- **1879** — Sold vineyard land to Henry and Nellie Mel
+- **1890** — George M. Jarvis dies (approximate)
+
+## Relationships
+
+### Family / Business Ties
+- **[John Waite Jarvis](JOHN-WAITE-JARVIS)** — Brother and partner in Vine Hill vineyard
+- **[Jarvis Family](JARVIS-FAMILY)** — Family cluster among earliest mountain vintners
+
+### Linked Vineyards
+- **[Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD)** — Vine Hill vineyard established 1850s
+
+### Successors
+- **[Henry Mel](HENRY-MEL)** — Purchased Jarvis vineyard land 1879
+- **[Nellie Mel](NELLIE-MEL)** — Co-purchaser, established Villa Fontenay on site
+- **[Villa Fontenay](VILLA-FONTENAY)** — Second phase of Vine Hill site (1879-1895)
+
+## Open Questions / Research Leads
+
+- Birth date and early life
+- How Jarvis brothers came to California
+- Division of labor between John and George
+- Exact date and circumstances of death
+- Whether George had descendants
+- Specific role in vineyard management vs. John's role
+
 ## Sources
 
+### Secondary
 - Santa Cruz County History: Jarvis family
 - Santa Cruz Mountains wine history research
 
-## See Also
+### Web / Reference
+- Santa Cruz County historical archives
 
-- [Vine Hill District](Vine-Hill-District)
-- [Pioneer Era Wineries](Pioneer-Era-Wineries)
-- [Family Partnerships in Wine](Family-Partnerships)
-- [Santa Cruz Mountains AVA](Santa-Cruz-Mountains-AVA)
+## Confidence Notes
+
+### High Confidence
+- Worked with brother John Waite Jarvis at Vine Hill
+- Established vineyard in 1850s
+- Vineyard documented by 1864
+- Sold land to Mel family 1879
+- Site continuity contribution
+
+### Medium Confidence
+- Active through 1890
+
+### Low Confidence / Needs Verification
+- Birth date
+- Death date (1890 approximate)
+- Specific contributions vs. John's
+
+---
+
+**See Also:**
+- [John Waite Jarvis](JOHN-WAITE-JARVIS) — Brother and partner
+- [Jarvis Family](JARVIS-FAMILY) — Family overview
+- [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) — Vine Hill vineyard
+- [Henry Mel](HENRY-MEL) — Successor
+- [Villa Fontenay](VILLA-FONTENAY) — Second phase
+- [Vine Hill District](Vine-Hill-District) — Geographic context
+- [Family Partnerships in Wine](Family-Partnerships) — Topic page
