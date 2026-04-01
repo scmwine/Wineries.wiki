@@ -29,9 +29,10 @@ Owners: David & Stacey Gollnick. Winemaker: Ehren Jordan (Failla, former Turley 
 ## Wine Production
 
 **Producers using Mindego Ridge Vineyard fruit:**
-- Mindego Ridge Vineyard (estate - winemaker: Ehren Jordan)
-- Kutch
-- Sandar & Hem
+
+By varietal:
+- **Pinot Noir:** Kutch, Mindego Ridge (estate), Failla, Ceritas, Thomas Fogarty, Sandar & Hem, Tolosa Winery, Mojave
+- **Chardonnay:** Mindego Ridge (estate), Sandar & Hem, Thomas Fogarty
 
 ## Winemaking
 
