@@ -22,11 +22,13 @@ Founded in 1981 by [Dr. Thomas Fogarty](people/DR-THOMAS-FOGARTY), pioneering ca
 
 **Early 1970s:** Dr. Thomas Fogarty took up home winemaking.
 
-**1978:** Planted first grapes.
+**1977:** Dr. Fogarty assembled substantial acreage in the northern Santa Cruz Mountains along Skyline Boulevard.
 
-**Late 1970s:** [Michael Martella](people/MICHAEL-MARTELLA) began working at the vineyards.
+**1978:** Planted first estate vineyard grapes, marking the founding of the estate.
 
-**1981:** Dr. Fogarty established the winery and formally hired Martella as winemaker, beginning a 38-year partnership. First vintage.
+**1979:** [Michael Martella](people/MICHAEL-MARTELLA) became the first employee, beginning work at the vineyards.
+
+**1981:** Commercial winery launch. Dr. Fogarty formally established the winery and hired Martella as winemaker, beginning a 38-year partnership. First vintage produced.
 
 **2004:** Nathan Kandler hired by Michael Martella.
 

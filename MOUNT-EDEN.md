@@ -16,9 +16,17 @@
 | First Vintage | 1972 (previously [Martin Ray](Martin-Ray), founded 1945) |
 | Current production |
 
-Mount Eden Vineyards was originally founded by the legendary Martin "Rusty" Ray. In the years after Prohibition, he began producing 100% varietal wines (though it has been suggested that the Pinot Noir vineyards he planted may also have included a small amount of Petite Sirah) which he believed could rival the best that the Old World had to offer. In 1942 sold the Paul Masson winery to Seagrams and with the proceeds purchased "his mountain", which he planted with Pinot Noir and Chardonnay, and later Cabernet Sauvignon. He built a winery at the top of the mountain, reachable only via a long, winding road and behind locked gates. During the 1960s Ray attempted to expand, but ended up being sued by his creditors and the investors eventually took over the entire estate. One version of the story is documented in Ray's biography,Vineyards in the Sky.
+## History
 
-The new owners renamed the property Mount Eden Vineyards and in 1972 produced their debut vintage from Ray's 30 year old vines. The vines were dry farmed and widely spaced, with most work having to be done by hand due to the steepness of the mountain slopes. In 1984 Jeffrey Patterson began replanting the old vines due to age and viral infection. Details are on the vineyard page:[Mount Eden Estate Vineyard](Mount-Eden-Estate-Vineyard).
+Mount Eden Vineyards traces its roots to the legendary [Paul Masson](ALMADEN-VINEYARDS) Mountain Winery legacy and was founded in its modern form by Martin "Rusty" Ray.
+
+**1945:** Martin Ray founded the winery after selling the Paul Masson winery to Seagrams in 1942. With the proceeds, he purchased property on Mount Eden and planted Pinot Noir and Chardonnay using selections from the historic Paul Masson vineyards, later adding Cabernet Sauvignon. Ray built a winery at the top of the mountain, accessible only via a long, winding road behind locked gates.
+
+**Post-WWII Era:** Ray began producing 100% varietal wines which he believed could rival the best of the Old World. His old selections of Pinot Noir and Chardonnay became among the most important genetic lineages in California viticulture.
+
+**1960s:** Ray attempted to expand but was sued by his creditors. The investors eventually took over the entire estate. (One version of this story is documented in Ray's biography, *Vineyards in the Sky*.)
+
+**1972:** The new owners renamed the property Mount Eden Vineyards and produced their debut vintage from Ray's 30-year-old vines. The vines were dry farmed and widely spaced, with most work having to be done by hand due to the steepness of the mountain slopes. In 1984 Jeffrey Patterson began replanting the old vines due to age and viral infection. Details are on the vineyard page:[Mount Eden Estate Vineyard](Mount-Eden-Estate-Vineyard).
 
 ## Wines
 
@@ -35,3 +43,20 @@ Mount Eden also makes two Cabernet Sauvignons. As well as the Estate Cabernet, w
 All the Mount Eden estate wines are individually serial numbered, in yet another tribute to Rusty Ray.
 
 In 2003 the winery installed a 20 kilowatt solar array next to one of the vineyards. The system is wired into the existing electric service and means that during the summer months the electricity meter runs backwards, feeding power back into the PG&E grid. As a result the winery's annual electricity bill dropped by around $7,000 to practically nil. The system is expected to pay for itself by 2010.
+
+## Significance
+
+Mount Eden is widely recognized as a canonical quality benchmark in the Santa Cruz Mountains and California wine history broadly. The estate preserved old selections of Pinot Noir and Chardonnay from the Paul Masson/Martin Ray lineage that became foundational clonal material for California viticulture.
+
+## Related Entries
+
+- [Martin Ray](MARTIN-RAY) - Founder (1945)
+- [Mount Eden Estate Vineyard](Mount-Eden-Estate-Vineyard) - Estate vineyard details
+- [Peter Martin Ray Vineyard](PETER-MARTIN-RAY-VINEYARD) - Martin Ray's stepson's vineyard, fruit source
+- [Paul Masson Mountain Winery](ALMADEN-VINEYARDS) - Antecedent connection
+- [David Bruce Winery](DAVID-BRUCE-WINERY) - Contemporary pioneering winery
+
+## Sources
+
+- [Mount Eden Vineyards](http://www.mounteden.com)
+- [Mount Eden - The Story](https://www.mounteden.com/story/)
