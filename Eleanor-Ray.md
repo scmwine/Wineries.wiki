@@ -1,6 +1,19 @@
 # Eleanor Ray
 
-**Eleanor Ray** (1909-1972) was an integral business partner to her husband Martin Ray in establishing Mount Eden Vineyards and operating the Paul Masson Mountain Winery. She handled correspondence, public relations, and business operations, representing the critical but often underdocumented role of women in California wine.
+## Infobox
+- **Type:** Person
+- **Born:** 1909
+- **Died:** 1972
+- **Primary role:** Business Partner, Co-Proprietor
+- **Region:** Santa Cruz Mountains
+- **Active years:** 1936-1972
+- **Associated wineries:** Paul Masson Mountain Winery (1936-1942), Mount Eden Vineyards (1945-1972)
+- **Associated vineyards:** Mount Eden Estate, Paul Masson Mountain Winery estate
+- **Historical significance:** Integral business partner to Martin Ray; handled correspondence, public relations, and business operations; represents critical but often underdocumented role of women in California wine
+
+## Summary
+
+**Eleanor Ray** (1909-1972) was an integral business partner to her husband [Martin Ray](MARTIN-RAY-PERSON) in establishing Mount Eden Vineyards and operating the Paul Masson Mountain Winery. She handled correspondence, public relations, and business operations, representing the critical but often underdocumented role of women in California wine.
 
 ## Partnership with Martin Ray
 
