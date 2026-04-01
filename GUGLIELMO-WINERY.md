@@ -15,9 +15,16 @@
 | Estate Vineyards | ~50 acres in Santa Clara Valley AVA |
 
 ## History
-Established 1925 by Emilio and Emilia Guglielmo, anticipating end of Prohibition. Purchased vineyard land in Santa Clara Valley near Morgan Hill and founded Emilio Guglielmo Winery.
 
-Now celebrating 100 years (1925-2025). Currently operated by third generation brothers George E., Gene, and Gary, plus fourth generation family members.
+**1925:** Italian immigrants Emilio and Emilia Guglielmo established Emilio Guglielmo Winery in Morgan Hill, purchasing 15 acres in the Santa Clara Valley. The winery was founded anticipating the end of Prohibition.
+
+**1945:** George W. Guglielmo (second generation) joined the family business.
+
+**1980s:** Third generation (brothers George E., Gene, and Gary) took over winery operations.
+
+**2025:** The winery celebrates its 100th anniversary, now operated by third and fourth generation family members.
+
+Guglielmo is frequently described as the oldest continuously operated family winery in the Santa Clara Valley.
 
 ## Facilities
 Italian-inspired setting with large wooden beams, stone walls, terracotta tile in tasting room. Villa Emile & Heritage Room available for weddings and events.
@@ -54,3 +61,14 @@ Recent awards include:
 
 ## Events
 Public events, corporate events, private events, weddings. Event calendar available on website.
+
+## Related Entries
+
+- [Fortino Winery](FORTINO-WINERY) - Contemporary South Valley Italian family winery (1970)
+- [Solis Winery](SOLIS-WINERY) - Another Hecker Pass area winery with Italian heritage (Bertero 1917, Solis 1989)
+- [Colombano Winery](COLOMBANO-WINERY) - Early Morgan Hill Italian winery (1913-1945)
+
+## Sources
+
+- [Guglielmo Winery](https://guglielmowinery.com/)
+- [Visit Gilroy - Historical Wineries in Gilroy Part 1](https://visitgilroy.com/blog/post/historical-wineries-in-gilroy-part-1/)

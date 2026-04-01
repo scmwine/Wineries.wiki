@@ -27,7 +27,17 @@ All with tasting rooms and event hosting.
 
 ## History
 
-**1962:** First vintage of flagship Monte Bello Cabernet.
+### Pre-Ridge Era
+
+**1885:** Dr. Osea Perrone purchased 180 acres on Monte Bello Ridge and established the original Monte Bello Winery, terracing vineyards and building the historic limestone winery.
+
+**1892:** First vintage from Perrone's Monte Bello Winery.
+
+**Late 1940s:** William Short replanted Cabernet Sauvignon on the historic Monte Bello site.
+
+### Modern Ridge Era
+
+**1962:** Four Stanford Research Institute engineers—Dave Bennion, Hew Crane, Charlie Rosen, and Howard Ziedler—acquired the historic Monte Bello property and re-bonded the winery. First vintage of flagship Monte Bello Cabernet.
 
 **1976:** 1971 Monte Bello Cabernet featured in famous Judgment of Paris tasting.
 
@@ -85,8 +95,19 @@ Collections include current releases and library wines.
 
 Traditional winemaking methods, minimal intervention, focus on single-vineyard expression. Commitment to responsible winegrowing.
 
+## Related Entries
+
+- [Perrone Ranch](PERRONE-RANCH) - Historic Monte Bello site (1885-1892)
+- [Monte Bello Vineyard](Monte-Bello-Vineyard) - Estate vineyard
+- [Klein Ranch](KLEIN-RANCH) - Component of Monte Bello blend
+- [Torre Ranch](TORRE-RANCH) - Sole fruit source when Ridge founded (1962)
+- [Rousten Ranch](ROUSTEN-RANCH) - Leased vineyard
+- [Jimsomare Ranch](JIMSOMARE-RANCH) - Historic Pierre Klein planting (1888)
+
 ## Sources
 - [Ridge Vineyards](http://www.ridgewine.com)
+- [Ridge History](https://www.ridgewine.com/about/history/)
+- [Historic Vineyard Society - Monte Bello](https://historicvineyardsociety.org/vineyard/monte-bello)
 - [Assemblage Update on 2024 Monte Bello - Ridge Vineyards](https://www.ridgewine.com/about/news/assemblage-update-on-the-2024-monte-bello/)
 - [Ridge Vineyards: Current Releases - i-WineReview](https://i-winereview.com/blog/index.php/2024/09/20/ridge-vineyards-current-releases-from-the-top-of-the-santa-cruz-mountains/)
 - [Timeline - Ridge Vineyards](https://www.ridgewine.com/about/timeline/)

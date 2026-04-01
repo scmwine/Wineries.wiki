@@ -21,7 +21,7 @@
 
 The Hecker Pass area is home to numerous small wineries, many tracing their origins to pre-Prohibition days. The land was once part of a Mexican land grant, Rancho de Solis, from which the winery takes its name.
 
-**Late 1920s:** Land purchased by the Alfonso Bertero family. Operated as Bertero Winery.
+**1917:** Alfonso Bertero, after emigrating from Turin, established Bertero Winery on former Rancho de Solis land. The winery survived Prohibition through sacramental wine production.
 
 **1989:** David and Valerie Vanni purchased the property and winery, renaming it Solis Winery.
 
@@ -30,6 +30,18 @@ The Hecker Pass area is home to numerous small wineries, many tracing their orig
 **2009:** Fiano won Best In Class at San Francisco Chronicle Wine Competition.
 
 The winery has been operating for over 100 years at Vanni Estate Vineyard.
+
+## Site Lineage
+
+This property represents over 100 years of continuous winery operations:
+- **1917-1989:** Bertero Winery (Alfonso Bertero family)
+- **1989-present:** Solis Winery (Vanni family)
+
+## Related Entries
+
+- [Guglielmo Winery](GUGLIELMO-WINERY) - Contemporary Italian family winery (1925)
+- [Fortino Winery](FORTINO-WINERY) - Similar South Valley family winery (1970)
+- [Kirigin Cellars](KIRIGIN-CELLARS) - Another Hecker Pass area winery with long site history
 
 ## Wines
 
