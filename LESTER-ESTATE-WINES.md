@@ -3,6 +3,7 @@
 | Field | Details |
 | --- | --- |
 | Owners | LESTER COMPANY LLC |
+| Alternate Name | Lester Family Cellars |
 | Winemaker | |
 | Address | 1950 PLEASANT VALLEY RD, APTOS, CA  95003-9573 |
 | Phone | (831) 728-3793 |
