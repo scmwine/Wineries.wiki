@@ -18,14 +18,27 @@ Owners: David & Stacey Gollnick. Winemaker: Ehren Jordan (Failla, former Turley 
 
 10-acre Santa Cruz Mountains vineyard on south-facing, shale-laced slope 8 miles from Pacific. Marine-influenced mountain terroir.
 
-## Winemaking
-100% estate grown, single vineyard wines. Small lot production with minimal intervention.
+## Vineyard
 
-## Wines
-- **Pinot Noir** - Estate-grown Santa Cruz Mountains
-- **Chardonnay** - Estate-grown Santa Cruz Mountains
+10-acre south-facing vineyard on shale-laced slope, 8 miles from Pacific Ocean. Marine-influenced mountain terroir.
+
+**Varietals planted:**
+- **Pinot Noir**
+- **Chardonnay**
+
+## Wine Production
+
+**Producers using Mindego Ridge Vineyard fruit:**
+- Mindego Ridge Vineyard (estate - winemaker: Ehren Jordan)
+- Kutch
+- Sandar & Hem
+
+## Winemaking
+
+100% estate grown, single vineyard wines. Small lot production with minimal intervention. Winemaker Ehren Jordan (Failla, former Turley Wine Cellars, Neyers Vineyards, SF Chronicle 2008 Winemaker of the Year).
 
 Current releases: 2017 & 2018 Pinot Noir ($48-$58), 2018 Chardonnay ($48)
 
 ## Allocation Program
+
 Members enjoy access to pre-release and library wines.
