@@ -18,10 +18,14 @@ By its nature a project like this can never be complete, but I hope that people 
 ## Navigation
 
 - [Wineries](Wineries) - Full list of wineries (includes all active winegrower licences as of 2026)
+- [Historical Wineries](historical-wineries) - Closed and historic wineries
+- [Directory of Wineries](DIRECTORY-OF-WINERIES) - Comprehensive alphabetical directory
 - [Vineyards](Vineyards) - Vineyard directory
-- [Acreage](Acreage) - USDA statistics about acres planted by variety and county 
-- [Vintages](Vintages) - Vintage information 
-- [People](People) - Winemakers and owners 
+- [AVAs](AVAs) - American Viticultural Areas of the region
+- [Varietals](Varietals) - Wine grape varieties grown in the region
+- [Acreage](Acreage) - USDA statistics about acres planted by variety and county
+- [Vintages](Vintages) - Vintage information
+- [People](People) - Winemakers and owners
 - [Maps](Maps) - Location maps
 
 ---

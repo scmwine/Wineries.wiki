@@ -136,6 +136,7 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 - 🔍 [Kiefer Vineyard](Kiefer-Vineyard)
 - 🔍 [Kilmartin Vineyard](Kilmartin-Vineyard)
 - [Klein Vineyard](Klein-Estate-Vineyard), Saratoga, Santa Cruz Mountains AVA
+- [Klein Ranch](KLEIN-RANCH), Cupertino, Santa Cruz Mountains AVA
 - 🔍 [Kraus Vineyards](Kraus-Vineyards)
 
 ## L
@@ -196,6 +197,7 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 - [Paradise Valley Vineyards](Paradise-Valley-Vineyards), Morgan Hill, Santa Cruz Mountains AVA
 - 🔍 [Peacock Run](Peacock-Run)
 - 🔍 [Perez Estate Vineyard](Perez-Estate-Vineyard)
+- [Perrone Ranch](PERRONE-RANCH), Cupertino, Santa Cruz Mountains AVA
 - [Peter Martin Ray Vineyard](Peter-Martin-Ray-Vineyard), Saratoga, Santa Cruz Mountains AVA
 - 🔍 [Piazza Hillside Vineyard](Piazza-Hillside-Vineyard)
 - [Picchetti Estate Vineyards](Picchetti-Estate-Vineyards), Cupertino, Santa Cruz Mountains AVA
@@ -221,6 +223,7 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 - 🔍 [Rocky's Ridge Vineyard](Rocky's-Ridge-Vineyard)
 - [Ross Pauchon Vineyards](Ross-Pauchon-Vineyards), Santa Cruz Mountains AVA
 - [Roudon Smith Estate Vineyard](Roudon-Smith-Estate-Vineyard), Santa Cruz Mountains AVA
+- [Rousten Ranch](ROUSTEN-RANCH), Cupertino, Santa Cruz Mountains AVA
 
 ## S
 
@@ -249,6 +252,7 @@ An incomplete list of vineyards in the Santa Cruz Mountains and Santa Clara Vall
 - 🔍 [Thibodeau Vineyard](Thibodeau-Vineyard)
 - [Thomas Fogarty Estate Vineyards](Thomas-Fogarty-Estate-Vineyards), Woodside, Santa Cruz Mountains AVA
 - [Three Dog Vineyards](Three-Dog-Estate-Vineyards), Portola Valley, Santa Cruz Mountains AVA
+- [Torre Ranch](TORRE-RANCH), Cupertino, Santa Cruz Mountains AVA
 - [Triolo Vineyard](TRIOLO-VINEYARD), Hecker Pass, Santa Clara Valley AVA
 - 🔍 [Troquato Vineyards](Troquato-Vineyards)
 - [Trout Gulch Vineyard](TROUT-GULCH), Aptos, Santa Cruz Mountains AVA
