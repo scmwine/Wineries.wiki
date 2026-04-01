@@ -49,7 +49,7 @@ The nearby Pinnacle Vineyard (downhill from Peter Martin Ray) was planted in the
 **Producers using Peter Martin Ray Vineyard fruit:**
 
 By varietal:
-- **Cabernet Sauvignon:** Ceritas, DeGolia-Kamb, [Birichino](BIRICHINO), Jaimee Motley Wines, Sandar & Hem, Grout Cellars, [Bargetto](BARGETTO), Kamb Family, [Woodside Vineyards](WOODSIDE)
+- **Cabernet Sauvignon:** Ceritas, DeGolia-Kamb, [Birichino](BIRICHINO), Jaimee Motley Wines, [Sandar & Hem](SANDAR-AND-HEM-WINES), Grout Cellars, [Bargetto](BARGETTO), Kamb Family, [Woodside Vineyards](WOODSIDE)
 - **Chardonnay:** Ceritas, DeGolia-Kamb, Read Holland, [Birichino](BIRICHINO), Grout Cellars, [Downhill Winery](DOWNHILL-WINERY), [Odonata](ODONATA)
 - **Pinot Noir:** Arnot-Roberts, DeGolia-Kamb, Ceritas, [Cronin](CRONIN-VINEYARDS), [Downhill Winery](DOWNHILL-WINERY), [Nicholson Vineyards](NICHOLSON), Kamb Family
 - **Riesling:** [Stirm](STIRM-WINE-COMPANY)
