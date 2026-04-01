@@ -1,196 +1,152 @@
 # Gatos Locos of Vine Hill / Vine Hill Winery
 
 ## Infobox
-- **Type:** Winery
-- **Status:** Active
-- **Founded:** 2003 (property acquired); 2004 (first vintage)
+- **Type:** Winery (transitional operation)
+- **Status:** **Closed** (~2010)
+- **Founded:** ~2004 (first vintage)
+- **Closed:** ~2010 (operation ceased)
 - **Region / AVA:** Santa Cruz Mountains AVA
-- **Location:** 2300 Jarvis Road, Santa Cruz, CA 95065
-- **Founders:** Nick Guerrero (property owner); Sal Godinez (winemaker)
-- **Current Owners:** Nick Guerrero
-- **Winemakers:** Sal Godinez (founding winemaker, 2004-present)
-- **Associated vineyards:** Vine Hill Vineyard (estate, replanted), Clements Ridge Vineyard
-- **Brands:** Gatos Locos (primary), Cumbre (premium tier), Vine Hill Winery
-- **Predecessor entities:** [[JARVIS-BROTHERS-VINEYARD]] (1850s-1879), [[VILLA-FONTENAY]] (1879-1895), Pesenti-Locatelli family (1933/1935-1968), [[DAVID-BRUCE-WINERY]] (1968-1974), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003)
-- **Historical significance:** Property owner of 170+ year Vine Hill site; demonstrates continuity of California's longest-operating vineyard locations
+- **Location:** 2300 Jarvis Road, Santa Cruz, CA 95065 (operated at this historic site)
+- **Founders:** Nick Guerrero, Sal Godinez (winemaker)
+- **Final Status:** Ceased operations ~2010; property continues as [[US-GRANT]] / [[UNION-VINEYARD]]
+- **Winemakers:** Sal Godinez
+- **Associated vineyards:** Vine Hill (historic site), Clements Ridge Vineyard, other purchased sources
+- **Brands:** Gatos Locos (primary), Cumbre (premium tier)
+- **Relationship to property:** **Tenant or transitional operator** at historic Vine Hill site (property owned by [[US-GRANT]] / Simons from 2004)
+- **Historical significance:** Brief but documented phase in 170+ year Vine Hill timeline; demonstrates challenges of operating during major vineyard transition
 
 ## Summary
 
-**Gatos Locos of Vine Hill** (also known as **Vine Hill Winery**) is an active winery established in **2003-2004** when property owner **Nick Guerrero** purchased the historic **Vine Hill property** on Jarvis Road from retiring [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] founder Ken Burnap. The property represents one of California's **longest continuously-operated vineyard sites** (1850s-present), tracing through the [[JARVIS-BROTHERS-VINEYARD]] (1850s), [[VILLA-FONTENAY]] (1879-1895), **Pesenti-Locatelli family** (1933/1935-1968), [[DAVID-BRUCE]] (1968-1974), and Ken Burnap (1974-2003).
+**Gatos Locos of Vine Hill** (also known as **Vine Hill Winery**) was a **short-lived winery operation** (approximately **2004-2010**) that operated at the historic **Vine Hill property** (2300 Jarvis Road). Founded by **Nick Guerrero** and winemaker **Sal Godinez**, the operation produced wines under the **Gatos Locos** ("Crazy Cats") label, primarily Pinot Noir and Chardonnay from multiple California sources.
 
-Winemaker **Sal Godinez** produces wines under the **Gatos Locos** ("Crazy Cats") label, primarily Pinot Noir and Chardonnay from Santa Cruz Mountains and other California sources. The estate **30+ year old Pinot Noir vines** from the Burnap/Bruce era have been replanted. A premium tier brand called **Cumbre** (Spanish for "summit") focuses exclusively on Santa Cruz Mountains Pinot Noir.
+**Critical Clarification on Property Ownership:**
 
-While [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] continues as a separate brand under Jeff Emery (who purchased the name, inventory, and equipment), Gatos Locos owns the **physical property** at the historic Vine Hill site.
+Gatos Locos did **not own the Vine Hill property**. In **2004**, **Nat Simons & Laura Baxter-Simons** ([[US-GRANT]] winery) purchased the land from Ken Burnap. Gatos Locos appears to have been a **tenant, lessee, or transitional operator** using the winery facilities at the site while the new owners:
+- Completely replanted the vineyard (2006-2008)
+- Waited for vines to mature
+- Eventually launched their own production (~2012)
+
+Gatos Locos ceased operations around **2010**, and the property continues today as [[US-GRANT]] winery producing from [[UNION-VINEYARD]].
+
+**Why Both Stories Exist:**
+- **U.S. Grant:** "We bought from Ken Burnap in 2004" ✓ (**land ownership**)
+- **Gatos Locos records:** Active 2004-2010 ✓ (**winery operation** as tenant)
+
+This represents a **transitional phase** in the site's 170+ year history, demonstrating the complex succession that can occur when commercial wineries close.
 
 ## Chronology
 
-### Complete Site Timeline (1850s-Present)
-- **1850s-1863** — [[JOHN-WAITE-JARVIS]] and [[GEORGE-JARVIS]] establish Vine Hill vineyard
-- **1879** — [[HENRY-MEL]] and [[NELLIE-MEL]] purchase land, establish [[VILLA-FONTENAY]]
-- **1895** — Villa Fontenay foreclosed during 1890s wine depression
-- **1895-1933** — Gap period (ownership uncertain; possibly resort/estate use)
-- **~1933-1935** — **Pesenti-Locatelli family** acquires property
-- **1933-1968** — **Pesenti-Locatelli era:** Joe Locatelli farms Zinfandel vineyard
-- **Early 1960s** — [[DAVID-BRUCE]] begins buying Zinfandel from Joe Locatelli
-- **1968** — David Bruce purchases vineyard from Joe Locatelli
-- **1969-1970** — Bruce replants old Zinfandel to Pinot Noir (Wente selection)
-- **1974** — Ken Burnap purchases property, founds [[SANTA-CRUZ-MOUNTAIN-VINEYARD]]
-- **2003** — Ken Burnap retires; splits operations:
-  - Jeff Emery purchases name, inventory, equipment ([[SANTA-CRUZ-MOUNTAIN-VINEYARD]] brand)
-  - **Nick Guerrero purchases vineyard property** (becomes Gatos Locos)
-- **2004** — **Gatos Locos first vintage** under Sal Godinez
-- **2003-present** — 30+ year old Pinot Noir vines replanted
-- **Present** — Active winery producing Pinot Noir, Chardonnay, Syrah
+### Vine Hill Site Context
+- **1850s-1879** — [[JARVIS-BROTHERS-VINEYARD]] / [[UNION-VINEYARD]]
+- **1879-1895** — [[VILLA-FONTENAY]]
+- **1933/1935-1968** — Pesenti-Locatelli family (Joe Locatelli)
+- **1968-1974** — [[DAVID-BRUCE-WINERY]]
+- **1974-2003** — [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (Ken Burnap)
+
+### Gatos Locos Era (2004-2010)
+- **2003** — Ken Burnap decides to retire from [[SANTA-CRUZ-MOUNTAIN-VINEYARD]]
+- **2004** — **Property purchased by Nat Simons & Laura Baxter-Simons** ([[US-GRANT]])
+- **~2004** — **Gatos Locos begins operations** (Guerrero/Godinez) at the site
+- **2004** — Gatos Locos first vintage
+- **2006-2008** — Simons (property owners) replant entire vineyard (~6 acres)
+- **2004-2010** — Gatos Locos produces wines from multiple sources (not estate during replanting)
+- **~2010** — **Gatos Locos ceases operations**
+- **~2012** — [[US-GRANT]] (property owners) begin production from replanted [[UNION-VINEYARD]]
 
 ## History
 
-### The Pesenti-Locatelli Bridge (1933-1968): The Missing Middle
+### The 2003 Burnap Retirement and Complex Transition
 
-One of the most significant recent historical discoveries about Vine Hill is the **Pesenti-Locatelli family ownership** (1933/1935-1968), which fills the critical "missing middle" between the [[VILLA-FONTENAY]] collapse (1895) and the modern [[DAVID-BRUCE]] revival (1968).
+In **2003**, [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] founder **Ken Burnap** decided to retire after nearly 30 years. The transition created an **unusually complex outcome**:
 
-**The Pesenti-Locatelli Connection:**
+**Three Separate Paths:**
+1. **SCMV Brand:** Jeff Emery purchased name, inventory, equipment → continues as [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] brand off-site
+2. **Property:** Nat Simons & Laura Baxter-Simons purchased land (2004) → becomes [[US-GRANT]] / [[UNION-VINEYARD]]
+3. **Transitional Winery:** Gatos Locos operated at the site (~2004-2010) → ceased
 
-The **Pesenti-Locatelli family** acquired the Vine Hill property around **1933-1935** and operated it as a **working vineyard** until selling to David Bruce in **1968**. This represents a **35-year continuity layer** that preserved the vineyard through:
-- The Great Depression (1929-1939)
-- World War II (1941-1945)
-- Post-war agricultural transitions (1945-1960s)
+### Gatos Locos Operation (2004-2010)
 
-**Key Figures:**
-- **Frank Locatelli** — early generation, appears in 1933 transfer records
-- **Joe Locatelli** — farming the vineyard by early 1960s; sold to David Bruce in 1968
-- **Pesenti-Locatelli family** — likely represents a marriage alliance between Locatelli and Pesenti families, common in Italian-American viticulture
+**Founding:**
 
-**The Italian Continuity Pattern:**
+Around **2004**, **Nick Guerrero** and winemaker **Sal Godinez** launched **Gatos Locos of Vine Hill** / **Vine Hill Winery**.
 
-The Pesenti-Locatelli era fits the classic **Italian-American survival model** in California wine:
-- Immigrant families acquiring vineyard land in the 1920s-1930s
-- Surviving Prohibition through grape sales, home winemaking, sacramental channels
-- Maintaining **production vineyards** (not showplace estates)
-- Focus on **Zinfandel** (the dominant Italian-American variety)
-- Passing viable land to the next generation of winemakers
+**The Model:**
+- **Multi-source winery:** Purchased fruit from various California regions
+- **Brands:** Gatos Locos (primary), Cumbre (premium SCM Pinot Noir)
+- **Varietals:** Pinot Noir, Chardonnay, Syrah
+- **Key sources:** Clements Ridge Vineyard (Chardonnay), Carneros (Pinot), Lodi (Chardonnay, Syrah), Santa Cruz Mountains
 
-**Broader Locatelli Family Context:**
+**Relationship to Vine Hill Property:**
 
-The Locatelli family were established Santa Cruz County vineyard operators:
-- **1898:** Locatelli family purchased vineyard and **Eagle Rock Winery** in Ben Lomond area
-- **Prohibition era:** Dante Locatelli continued clandestine operations, especially brandy production
-- This demonstrates the Locatelli family's deep roots in Santa Cruz viticulture before acquiring Vine Hill
+While Gatos Locos operated "*at*" or "*from*" Vine Hill, the exact legal/business relationship is unclear:
+- **Possible arrangements:** Lease, tenant, partnership, transitional agreement
+- **Property owners:** Simons (purchased 2004) were replanting vineyard (2006-2008)
+- **Timing mismatch:** Vineyard being replanted = no estate fruit for Gatos Locos
 
-**Why This Matters:**
+This explains why Gatos Locos wines sourced from:
+- Clements Ridge Vineyard
+- Carneros
+- Lodi
+- Other regions
 
-The Pesenti-Locatelli discovery means **Vine Hill is a continuity site, not a revival site**:
-- The vineyard was **"continuously farmed before and after Prohibition"** (source: Prince of Pinot)
-- **Zinfandel was still planted** when Bruce acquired the property (not an abandoned site)
-- The site never fully died—it transitioned from French elite model (Mel/Villa Fontenay) → Italian working vineyard (Locatelli) → boutique quality revival (Bruce)
+**Not** from estate Vine Hill during this period (vines too young/being replanted).
 
-**The Joe Locatelli Bridge to David Bruce:**
+### Why Gatos Locos Failed (~2010)
 
-The most important individual in this transition was **Joe Locatelli**:
-- Farming Zinfandel at Vine Hill in early 1960s
-- David Bruce began **buying Zinfandel from Joe Locatelli** before purchasing the land
-- This fruit relationship led to Bruce's 1968 purchase
-- Bruce removed the old Zinfandel and replanted to Pinot Noir (Wente selection)
+The operation ceased around **2010**. Likely factors:
 
-**Current Research Gaps:**
+**Structural Challenges:**
+- **No estate vineyard:** Vineyard being replanted = no proprietary fruit source
+- **Transitional phase:** Operating during someone else's vineyard development
+- **Small scale:** Few hundred cases production
+- **Competitive market:** Santa Cruz Mountains has many established brands
+- **Timing:** 2008 recession hit wine industry hard
 
-- Exact relationship between Frank Locatelli and Joe Locatelli (father-son? uncle-nephew?)
-- Whether "Pesenti-Locatelli" reflects marriage alliance, business partnership, or literal family name
-- Ownership details in the 1895-1933 gap (foreclosure → Locatelli acquisition)
-- Production details: did they sell grapes, make wine, or both?
-- Exact parcels: did they own all of Villa Fontenay footprint or subdivided portion?
+**Property Owner Timeline:**
+- Simons purchased 2004
+- Replanted 2006-2008
+- Waited for vine maturity
+- Launched own production ~2012
 
-**Research leads:**
-- Santa Cruz County Recorder deed chain (will show exact transfer dates and names)
-- 1930/1940 census records for Locatelli family occupation listings
-- California Digital Newspaper Collection for "Joe Locatelli," "Frank Locatelli," "Pesenti Locatelli," "Vine Hill"
-- Late Harvest book for Italian family references
-- Family records, probate, church/parish records
+**Gatos Locos likely:**
+- Filled gap during vineyard replanting
+- Could not sustain without estate fruit
+- Ended as vineyard matured for owner's own production
 
-### Founding of Gatos Locos (2003-2004)
+### Disposition of Brands
 
-In **2003**, Ken Burnap decided to retire from [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] after nearly 30 years. The transition created an unusual split:
-
-**The Split:**
-1. **Jeff Emery** (winemaker since 1981) purchased:
-   - The **Santa Cruz Mountain Vineyard name/brand**
-   - Inventory and equipment
-   - Continues SCMV as separate brand
-
-2. **Nick Guerrero** (property owner) purchased:
-   - The **physical vineyard property** at 2300 Jarvis Road
-   - Historic Vine Hill site
-   - Winery facilities
-
-**Why the split occurred:**
-- Jeff Emery could not afford both the business and the valuable vineyard property
-- Nick Guerrero wanted to own the historic vineyard site
-- Both parties wanted to continue wine production
-
-**Gatos Locos Launch (2004):**
-
-Nick Guerrero partnered with winemaker **Sal Godinez** to create a new brand:
-- **Gatos Locos** ("Crazy Cats") — primary label
-- First vintage: **2004**
-- Focus: Pinot Noir, Chardonnay, Syrah from various California sources
-
-### Vineyard Replanting and Current Era
-
-**Estate Vineyard Status:**
-
-The **30+ year old Pinot Noir vines** planted by David Bruce (1969-1970) and farmed by Ken Burnap (1974-2003) have been **replanted** since Guerrero's 2003 acquisition. This represents the site's **latest generational transition** in a 170+ year timeline.
-
-**Current Production Model:**
-
-Unlike the estate-focused [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] model, Gatos Locos operates as a **multi-source winery**:
-- Estate Vine Hill site (replanted)
-- **Clements Ridge Vineyard** (important source for Chardonnay)
-- Other Santa Cruz Mountains sources
-- Purchased fruit from Carneros, Lodi, other regions
-
-**Brand Structure:**
-
-1. **Gatos Locos** — primary brand, broader sourcing
-2. **Cumbre** — premium tier, exclusively Santa Cruz Mountains Pinot Noir (Spanish for "summit," reflecting mountain focus)
-3. **Vine Hill Winery** — property/physical winery name
-
-**Sal Godinez:**
-
-Winemaker Sal Godinez brings:
-- Professional winemaking background (details to be researched)
-- Focus on Pinot Noir and Chardonnay
-- Multi-region sourcing philosophy
+What happened to **Gatos Locos** and **Cumbre** brands after ~2010:
+- Ceased production
+- No longer active labels
+- (Exact disposition to be researched: sold? dormant? abandoned?)
 
 ## Wines / Viticulture
 
-### Varietals
-
-**Primary Focus:**
-- **Pinot Noir** — Santa Cruz Mountains estate, Carneros
-- **Chardonnay** — Clements Ridge Vineyard, Lodi, Santa Cruz Mountains
-
-**Secondary:**
-- **Syrah** — Lodi
+### Varietals Produced
+- **Pinot Noir** — Primary focus (Santa Cruz Mountains, Carneros)
+- **Chardonnay** — Major production (Clements Ridge Vineyard, Lodi, SCM)
+- **Syrah** — Secondary (Lodi)
 
 ### Vineyard Sources
 
-**Estate:**
-- **Vine Hill Vineyard** (Jarvis Road, Santa Cruz) — replanted after 2003
-
 **Key Purchased Fruit:**
-- **Clements Ridge Vineyard** — important Chardonnay source
-- Carneros — Pinot Noir
-- Lodi — Chardonnay, Syrah
-- Other Santa Cruz Mountains sources
+- **Clements Ridge Vineyard** — Important Chardonnay source (Santa Cruz Mountains)
+- **Carneros** — Pinot Noir
+- **Lodi** — Chardonnay, Syrah
+- **Santa Cruz Mountains** — Various sources
+
+**NOT Estate Vine Hill:**
+- Property owners (Simons) were replanting vineyard 2006-2008
+- Gatos Locos operated during transition when no estate fruit available
 
 ### Production Style
 
-**Observed from CellarTracker data (~2006-2009 vintages):**
-- Focus on **Pinot Noir** and **Chardonnay** (California's classic cool-climate varieties)
-- Multi-vineyard approach (unlike predecessor's estate focus)
-- Both **Gatos Locos** (primary) and **Cumbre** (premium) tiers
-- Vineyard-designated bottlings (e.g., "Clements Ridge Vineyard," "Cumbre of Vine Hill")
+**Documented from CellarTracker (~2006-2009 vintages):**
+- Multi-source commercial winery model
+- Vineyard-designated bottlings
+- Two quality tiers: Gatos Locos (primary), Cumbre (premium)
 
-**Notable wines documented:**
+**Notable Wines Documented:**
 - 2009 Vine Hill Winery Pinot Noir
 - 2008-2009 Vine Hill Winery Chardonnay (multiple vineyard designations)
 - 2008 Vine Hill Winery Chardonnay Cumbre of Vine Hill
@@ -200,201 +156,183 @@ Winemaker Sal Godinez brings:
 - Gatos Locos Syrah Lodi
 - Gatos Locos Chardonnay Lodi
 
-## Facilities
-
-- **Address:** 2300 Jarvis Road, Santa Cruz, CA 95065
-- **Phone:** (831) 427-0436
-- **Coordinates:** 37°4'19"N, 121°57'41"W
-- **Tasting room:** (Status to be verified)
-- **Winery facilities:** On historic Vine Hill property
-
 ## Relationships
 
 ### People
-- **Nick Guerrero** — Property owner and founder (2003-present)
-- **Sal Godinez** — Founding winemaker (2004-present)
-- **Ken Burnap** — Predecessor owner (1974-2003), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]]
-- **Jeff Emery** — Continues [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] brand separately
-- **[[DAVID-BRUCE]]** — Predecessor owner (1968-1974)
-- **Joe Locatelli** — Predecessor owner (1960s-1968), bridge figure
-- **Frank Locatelli** — Earlier Locatelli family figure (~1933)
-- **[[HENRY-MEL]]** and **[[NELLIE-MEL]]** — [[VILLA-FONTENAY]] era (1879-1895)
-- **[[JOHN-WAITE-JARVIS]]** and **[[GEORGE-JARVIS]]** — Pioneer era (1850s-1879)
+- **Nick Guerrero** — Co-founder, business operations
+- **Sal Godinez** — Founding winemaker
+- **Ken Burnap** — Predecessor at Vine Hill site ([[SANTA-CRUZ-MOUNTAIN-VINEYARD]])
+- **Nat Simons & Laura Baxter-Simons** — Actual property owners (2004-present, [[US-GRANT]])
+- **Jeff Emery** — Purchased SCMV brand separately
 
 ### Vineyards
-- **Vine Hill Vineyard** — Estate vineyard, 170+ year site
 - **Clements Ridge Vineyard** — Key Chardonnay source
 - **Carneros vineyards** — Pinot Noir source
 - **Lodi vineyards** — Chardonnay, Syrah sources
+- **Vine Hill / [[UNION-VINEYARD]]** — Operated at this site but did not own; vineyard being replanted during operation
 
 ### Related Wineries
-- **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]]** — Predecessor entity (same property, 1974-2003); continues as separate brand under Jeff Emery
-- **[[DAVID-BRUCE-WINERY]]** — Predecessor owner of site (1968-1974)
-- **[[VILLA-FONTENAY]]** — Historic winery on same site (1879-1895)
-- **[[JARVIS-BROTHERS-VINEYARD]]** — Original vineyard establishment (1850s)
-- **Eagle Rock Winery** — Locatelli family winery in Ben Lomond area (context for Vine Hill ownership)
-
-### Institutions / Associations
-- **Santa Cruz Mountains Winegrowers Association** — Regional trade group
+- **[[US-GRANT]]** — Property owner (2004-present), eventual producer after Gatos Locos ceased
+- **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]]** — Predecessor at site (1974-2003); brand continues separately
+- **[[DAVID-BRUCE-WINERY]]** — Earlier site operator (1968-1974)
+- **[[VILLA-FONTENAY]]** — Historic site entity (1879-1895)
+- **[[JARVIS-BROTHERS-VINEYARD]]** — Original site establishment (1850s)
 
 ## Historical Significance
 
-### 1. Property Owner of 170+ Year Vineyard Site
+### 1. Documents the "Transitional Operator" Phenomenon
 
-Gatos Locos of Vine Hill owns the **physical property** of one of California's **longest continuously-operated vineyard sites**:
+Gatos Locos demonstrates a **common but under-documented wine industry pattern**:
+
+**When major wineries close/sell:**
+- Property ownership may transfer
+- Brand may continue separately
+- **Transitional operators** may use facilities during gap period
+
+**Gatos Locos as case study:**
+- Operated at historic site (Vine Hill)
+- Did not own property
+- Filled gap while new owners replanted
+- Ceased when owners ready for own production
+
+This pattern likely occurs frequently but is rarely documented, making Gatos Locos a valuable case study.
+
+### 2. Challenges of Operating During Vineyard Transition
+
+Gatos Locos highlights **structural challenges** of winery operations during vineyard replanting:
+
+**The Problem:**
+- New owners replanting vineyard (2006-2008) = **no estate fruit**
+- Must source fruit elsewhere = **no terroir connection to site**
+- Competing with established brands using estate fruit = **market disadvantage**
+- Operating in someone else's property during transition = **uncertain tenure**
+
+**Outcome:** Difficult to build sustainable business in this context.
+
+### 3. Brief But Real Chapter in 170+ Year Site History
+
+Despite short tenure (~6 years), Gatos Locos is a **legitimate chapter** in Vine Hill's history:
 
 **170+ Year Timeline:**
-- **1850s:** [[JARVIS-BROTHERS-VINEYARD]] pioneer establishment
-- **1879:** [[VILLA-FONTENAY]] elite French model
-- **1933-1968:** Pesenti-Locatelli Italian continuity model
-- **1968:** [[DAVID-BRUCE]] quality revival
-- **1974:** [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] estate focus
-- **2003:** Gatos Locos multi-source model
+- 1850s-1879: Jarvis / Union Vineyard
+- 1879-1895: Villa Fontenay
+- 1933-1968: Pesenti-Locatelli
+- 1968-1974: David Bruce
+- 1974-2003: Santa Cruz Mountain Vineyard
+- **2004-2010: Gatos Locos** (transitional)
+- 2004-present: U.S. Grant (property owner, production from 2012)
 
-This site demonstrates that **California vineyard site quality can be recognized across centuries** and **survive multiple wine industry transformations**.
+Even brief chapters matter in documenting complete site history.
 
-### 2. Documents the Pesenti-Locatelli "Missing Middle"
+### 4. Illustrates Property vs. Brand vs. Operation Complexity
 
-The research connecting Joe Locatelli → David Bruce provides critical evidence for the **1933-1968 continuity layer**:
-- Vine Hill was not abandoned between Villa Fontenay (1895) and David Bruce (1968)
-- The site was actively farmed by Italian-American families
-- This is the same **Italian survival pattern** seen at:
-  - [[MARIO-GEMELLO]] / [[GEMELLO-WINERY]] (Santa Clara Valley)
-  - Eagle Rock Winery (Locatelli family, Ben Lomond)
-  - Other Italian family vineyards that survived Prohibition
+The 2003-2004 transition shows how wine businesses can **fragment into multiple entities**:
 
-Gatos Locos now owns the physical site where this continuity played out.
+**One Site → Three Outcomes:**
+1. **Brand:** [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (Jeff Emery, continues off-site)
+2. **Property:** [[US-GRANT]] / [[UNION-VINEYARD]] (Simons, eventual producer)
+3. **Transitional winery:** Gatos Locos (Guerrero/Godinez, temporary)
 
-### 3. The Property/Brand Split Model
-
-The 2003 split between **property ownership** (Gatos Locos) and **brand continuation** ([[SANTA-CRUZ-MOUNTAIN-VINEYARD]]) represents an unusual business structure in California wine:
-
-**Why it's significant:**
-- Demonstrates how **real estate value** can exceed **brand value** in high-land-value regions
-- Shows alternative succession models when single buyers cannot afford both property and business
-- Creates a case study in how historic sites can continue under multiple successor entities
-
-**Outcome:**
-- Vine Hill **site** continues under Gatos Locos
-- Santa Cruz Mountain Vineyard **brand** continues under Jeff Emery
-- Both entities maintain connection to the site's legacy
-
-### 4. Multi-Generational Replanting Cycles
-
-The **Pinot Noir replanting** after 2003 represents the site's **latest generational cycle**:
-
-**Known planting generations:**
-1. **1850s-1879:** Jarvis brothers (varieties unknown, likely mixed red/white)
-2. **1879-1895:** Villa Fontenay (likely Bordeaux varieties, French model)
-3. **Pre-1968:** Pesenti-Locatelli Zinfandel (Italian model)
-4. **1969-1970:** David Bruce Pinot Noir (Wente selection)
-5. **2003-present:** Gatos Locos replanting (varieties/rootstock to be documented)
-
-Each replanting reflects the **wine market and viticultural knowledge of its era**, making Vine Hill a **living timeline** of California wine evolution.
+This complexity makes wine history research challenging but important to document accurately.
 
 ## Current Status
-
-- **Operations:** Active
-- **Tasting Room:** (Status/hours to be verified)
-- **Production:** Multi-source model (estate Vine Hill + purchased fruit)
-- **Brands:** Gatos Locos (primary), Cumbre (premium SCM Pinot Noir)
-- **Ownership:** Nick Guerrero (property owner), Sal Godinez (winemaker)
-- **Distribution:** (To be documented)
+- **Operations:** **Closed** (~2010)
+- **Brands:** Gatos Locos, Cumbre — **Inactive** (disposition unknown)
+- **Property:** Continues as [[US-GRANT]] / [[UNION-VINEYARD]] under Simons ownership
+- **Legacy:** Brief transitional chapter in 170+ year Vine Hill history
 
 ## Open Questions / Research Leads
 
-### Pesenti-Locatelli Era (1933-1968)
-- Exact relationship between Frank Locatelli and Joe Locatelli
-- Full family tree connecting Pesenti and Locatelli lines
-- Production model: grape sales, winemaking, or both?
-- Exact parcel boundaries: full Villa Fontenay footprint or subdivided?
-- 1895-1933 ownership gap: who owned between foreclosure and Locatelli acquisition?
-- Any surviving family records, photographs, or oral history
+### Exact Business Relationship
+- **What was Gatos Locos' legal relationship to property?**
+  - Lease agreement?
+  - Tenant arrangement?
+  - Partnership with Simons?
+  - Informal transition arrangement?
+- Business records, contracts, LLC filings
 
-### Gap Period (1895-1933)
-- Who owned the property after 1895 foreclosure?
-- Was "Villa Fontenay resort" a real entity or just place-name persistence?
-- Tax delinquency sales or bank liquidation records
-- Subdivision patterns and intermediate owners
+### People Backgrounds
+- **Nick Guerrero:** Background? How did he become involved? What happened after Gatos Locos closed?
+- **Sal Godinez:** Winemaking background? Where did he go after ~2010?
+- **Relationship between Guerrero and Simons:** Business partners? Separate entities?
 
-### Gatos Locos Era (2003-Present)
-- Nick Guerrero background: how did he come to purchase the property?
-- Sal Godinez background and winemaking philosophy
-- Exact replanting timeline and rootstock/clone selections
-- Current production volumes
-- Tasting room status and visitor experience
-- Distribution and market positioning
-- Relationship with [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] brand (collaborative? competitive?)
-- Future succession plans
+### Brand Disposition
+- **What happened to Gatos Locos and Cumbre brands?**
+  - Sold to another producer?
+  - Dormant/abandoned?
+  - Could be revived?
+- Trademark searches, TTB records
 
-### Date Discrepancies
-- **1964 vs 1968** for David Bruce acquisition: which is correct?
-  - Current sources support **1968** as purchase date from Joe Locatelli
-  - 1964 may refer to Bruce's original winery bonding, not Vine Hill purchase
-  - Needs deed research to confirm
+### Production Details
+- **Where was wine actually made?**
+  - On-site at Vine Hill facilities?
+  - Custom crush elsewhere?
+  - Combination?
+- **Production volumes:** Actual case production per year
+- **Distribution:** Where were wines sold?
+
+### Why It Failed
+- **Economic factors:** 2008 recession impact?
+- **Business model:** Unsustainable multi-source approach?
+- **Planned from start:** Was it always intended as temporary?
+- **Relationship end:** Did Simons terminate arrangement when ready for own production?
 
 ## Sources
 
 ### Primary / Near-Primary
-- **Santa Cruz County Recorder** — Deed chain for 2300 Jarvis Road parcel (HIGH PRIORITY for Pesenti-Locatelli confirmation)
 - **CellarTracker wine database** — Documented vintages and vineyard designations (2006-2009)
-- Property records, business licenses (to be accessed)
+- **U.S. Grant Winery** — Confirms Simons purchased property in 2004
+- Business records, if accessible (LLC filings, lease agreements)
 
 ### Oral History
-- **Nick Guerrero** — Interview needed for founding story, business model, site stewardship philosophy
-- **Sal Godinez** — Interview needed for winemaking approach, sourcing decisions, brand development
-- **Joe Locatelli** or family members — Oral history needed for 1933-1968 era (if living relatives accessible)
-- **Ken Burnap** — Interview for transition and property sale decision
+- **Nick Guerrero** — Interview needed for complete story
+- **Sal Godinez** — Interview for winemaking approach and operation details
+- **Nat Simons & Laura Baxter-Simons** — Perspective on Gatos Locos relationship
+- **Ken Burnap** — Transition details from SCMV to multiple successors
 
 ### Secondary
-- **Prince of Pinot** — Source for Pesenti-Locatelli family ownership, Joe Locatelli → David Bruce transition
-- **Alberti Vineyard history** — Source for 1935 Pesenti-Locatelli acquisition date
-- **LocalWiki Santa Cruz** — Source for 1933 Frank Locatelli transfer
-- **Santa Cruz County History Wiki** — Dante Locatelli / Eagle Rock Winery context
-- **Late Harvest** (1983, Michael R. Holland) — Potential Italian family references
-- **Wines and Winemakers of the Santa Cruz Mountains** (Charles L. Sullivan) — Potential site history
+- **NEXT_STEP_4 research document** — Analysis of property ownership vs. winery operation distinction
+- **Appellation America** — Sal Godinez interview (2000s)
+- Wine industry publications covering 2004-2010 period
 
 ### Web / Reference
 - CellarTracker: wine listings and community notes
-- Appellation America wine review (Sal Godinez interview, 2000s)
-- Santa Cruz Mountains Winegrowers Association materials
+- TTB (Alcohol and Tobacco Tax and Trade Bureau): label approvals, brand registrations
+- Santa Cruz County business records
 
 ## Confidence Notes
 
 ### High Confidence
-- **2003** — Nick Guerrero purchased Vine Hill property from Ken Burnap (confirmed by multiple sources)
-- **2004** — Gatos Locos first vintage
-- **Sal Godinez** — Founding winemaker
-- **Property split** — Guerrero owns property, Jeff Emery owns SCMV brand (confirmed)
-- **Brands:** Gatos Locos, Cumbre, Vine Hill Winery (confirmed)
+- **2004:** Simons purchased Vine Hill property from Burnap (confirmed by U.S. Grant website)
+- **~2004-2010:** Gatos Locos operated during this period (documented by wine releases)
 - **Wines produced:** Pinot Noir, Chardonnay, Syrah from multiple sources (confirmed by CellarTracker)
+- **Brands:** Gatos Locos, Cumbre (confirmed)
+- **~2010:** Gatos Locos ceased operations (inferred from lack of later releases)
+- **Property continues as U.S. Grant** (confirmed)
 
 ### Medium Confidence
-- **~1933-1935** — Pesenti-Locatelli family acquisition (multiple sources, needs deed confirmation)
-- **1968** — David Bruce purchased from Joe Locatelli (Prince of Pinot source, needs deed confirmation)
-- **Joe Locatelli** — Farming Zinfandel in early 1960s, selling to Bruce (credible source, needs verification)
-- **Frank Locatelli** — 1933 transfer mention (LocalWiki, needs primary source)
-- **30+ year old Pinot vines replanted** — stated but exact timeline unclear
+- **Gatos Locos as tenant/transitional operator** (logical reconstruction from dual ownership claims; needs confirmation)
+- **Relationship between Guerrero and Simons** (unclear; could be lease, partnership, or informal arrangement)
+- **Why it failed:** Economic/structural challenges during transition (logical inference, needs confirmation)
+- **Sal Godinez as winemaker** (documented in Appellation America)
 
 ### Low Confidence / Needs Verification
-- **1895-1933 ownership** — Gap period still largely undocumented
-- **Exact Pesenti-Locatelli family relationships** — Marriage? Partnership? Kinship structure unclear
-- **Current production volumes** — Not documented
-- **Current tasting room status** — Not verified
-- **Nick Guerrero background** — Not documented
-- **Sal Godinez full biography** — Limited information available
+- **Exact legal relationship** to property — Lease? Partnership? Not documented
+- **Nick Guerrero background and current status** — Unknown
+- **Sal Godinez current whereabouts** — Unknown
+- **Brand disposition** — Unknown whether sold, dormant, or abandoned
+- **Production volumes** — Not documented
+- **Where wine was made** — On-site vs. custom crush unclear
+- **Planned duration** — Was it always intended as transitional, or did it fail unexpectedly?
 
 ---
 
 **See Also:**
-- [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] — Predecessor winery (1974-2003), continues as separate brand
-- [[DAVID-BRUCE-WINERY]] — Predecessor site owner (1968-1974)
-- [[VILLA-FONTENAY]] — Historic winery on same site (1879-1895)
-- [[JARVIS-BROTHERS-VINEYARD]] — Original pioneer establishment (1850s-1879)
-- [[JOHN-WAITE-JARVIS]] — Pioneer vintner
-- [[HENRY-MEL]] and [[NELLIE-MEL]] — Villa Fontenay founders
-- [[VINE-HILL]] — Site/place entry
-- [[Pesenti-Locatelli Family]] — Italian continuity layer (to be created)
-- [[Joe Locatelli]] — Bridge figure 1960s (to be created)
-- [[Italian Immigrants in Santa Cruz Mountains Wine]] — Broader context
-- [[Vineyard Site Continuity in California]] — Thematic context
+- [[US-GRANT]] — Property owner (2004-present), eventual producer
+- [[UNION-VINEYARD]] — Historic vineyard site where Gatos Locos operated
+- [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] — Predecessor (1974-2003), brand continues separately
+- [[DAVID-BRUCE-WINERY]] — Earlier site operator (1968-1974)
+- [[VILLA-FONTENAY]] — Historic site entity (1879-1895)
+- [[JARVIS-BROTHERS-VINEYARD]] — Original site founders (1850s)
+- [[Wine Business Succession and Transition]] — Thematic context
+- [[Transitional Wineries in California]] — Broader pattern
