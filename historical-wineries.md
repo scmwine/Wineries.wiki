@@ -8,6 +8,36 @@ Any errors, omissions or updates: Please email [scmwine@sbcglobal.net](mailto:sc
 
 ## Historical Wineries List
 
+### Mission Era & Early Pioneers (Pre-1860)
+
+| Winery | Status / Notes |
+| --- | --- |
+| [Mission Santa Clara Vineyard](MISSION-SANTA-CLARA-VINEYARD) | 1798-1800s - Foundational Santa Clara Valley viticulture |
+| [Mission Santa Cruz Vineyard](MISSION-SANTA-CRUZ-VINEYARD) | 1804-1807 - First Santa Cruz Mountains viticulture |
+| [Pellier Family Vineyards](PELLIER-FAMILY-VINEYARDS) | 1854 - French grape imports, germplasm source for valley |
+| [John Burns / Ben Lomond Vineyard](JOHN-BURNS-BEN-LOMOND-VINEYARD) | 1853 - First commercial Santa Cruz County vineyard |
+
+### Late 19th Century Operations (1860-1900)
+
+| Winery | Status / Notes |
+| --- | --- |
+| [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) | 1850s-1879 - Became Villa Fontenay, later SCMV site |
+| [Villa Fontenay](VILLA-FONTENAY) | 1879-1895 - Mel family era, foreclosed |
+| [Etha Hill / Etta Hill](ETHA-HILL) | 1883-1889 - John A. Stewart, failed venture |
+| [Mare Vista Winery](MARE-VISTA-WINERY) | 1883-1939 - Survived Prohibition |
+| [Santa Cruz Mountain Wine Company](SANTA-CRUZ-MOUNTAIN-WINE-COMPANY) | 1887-1899 - Sold to Ben Lomond Wine Company |
+| [Ben Lomond Wine Company](BEN-LOMOND-WINE-COMPANY) | ~1880-1902 - Consolidated SC Mountain Wine Co |
+
+### Early 20th Century (1900-1945)
+
+| Winery | Status / Notes |
+| --- | --- |
+| [Colombano Winery](COLOMBANO-WINERY) | 1913-1945 - Became Pedrizzetti Winery |
+| [Uvas Winery](UVAS-WINERY) | 1916-1932 - Became Bonesio Brothers Winery |
+| [Bonesio Brothers Winery](BONESIO-BROTHERS-WINERY) | 1932-1976 - Became Kirigin Cellars |
+
+### Post-World War II Closed Wineries
+
 | Winery | Status / Notes |
 | --- | --- |
 | [AHLGREN](AHLGREN) | Closed |

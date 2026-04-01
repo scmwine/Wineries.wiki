@@ -17,7 +17,7 @@
 
 ## History
 
-**1913:** Founded in Morgan Hill with 80 acres of vines.
+**1913:** Founded as [Colombano Winery](COLOMBANO-WINERY) by Camillo Colombano in Morgan Hill with 80 acres of vines, focusing on Barbera and Italian varietals.
 
 **1945:** Purchased by John and Eda Pedrizzetti. Winery began to grow with help from Mike Bo of San Martin Winery.
 
@@ -32,3 +32,20 @@
 **1996:** Catastrophic fire destroyed winery. Rebuilt at cost exceeding $2 million. Production reduced to 2,000 cases.
 
 **2006:** Pedrizzetti family sold winery and retired to Jackson, Montana. New owner Mike Sempagnaro renamed it Morgan Hill Cellars.
+
+## Site Lineage
+
+This property represents over 100 years of continuous winery operations:
+- **1913-1945:** [Colombano Winery](COLOMBANO-WINERY) (Camillo Colombano, founder)
+- **1945-2006:** Pedrizzetti Winery (Pedrizzetti family)
+- **2006-present:** Morgan Hill Cellars (Mike Sempagnaro)
+
+## Related Entries
+
+- [Colombano Winery](COLOMBANO-WINERY) - Original winery (1913-1945)
+- [Guglielmo Winery](GUGLIELMO-WINERY) - Contemporary Italian family winery (1925)
+
+## Sources
+
+- [Gilroy Dispatch - 100-year-old winery continues with 3rd owner](https://gilroydispatch.com/100-year-old-winery-continues-with-3rd-owner/)
+- [Gilroy Dispatch - Century old MH Pedrizzetti Winery sold](https://gilroydispatch.com/century-old-mh-pedrizzetti-winery-sold/)
