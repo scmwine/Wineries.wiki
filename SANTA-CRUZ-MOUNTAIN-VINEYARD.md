@@ -10,12 +10,12 @@
 - **Current Owners:** Jeff Emery
 - **Winemakers:** Ken Burnap (1975-2003), Jeff Emery (1981-present)
 - **Associated vineyards:** Jarvis Vineyard (estate), Bates Ranch, Harvest Moon, Bailey's, Matteson/Ciardella, Branciforte Creek, Meeker, Zayante, McDowell Valley
-- **Predecessor entities:** [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) (1850s-1879), [Villa Fontenay](VILLA-FONTENAY) (1879-1895), Pesenti-Locatelli family (1933/1935-1968), David Bruce vineyard (1968-1974)
+- **Predecessor entities:** [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) (1850s-1879), [Villa Fontenay](VILLA-FONTENAY) (1879-1895), Locatelli family (1933/1935-1968), David Bruce vineyard (1968-1974)
 - **Historical significance:** Modern continuation of 170+ year Vine Hill site; pioneered Pinot Noir in Santa Cruz Mountains; demonstrates site continuity across centuries
 
 ## Summary
 
-**Santa Cruz Mountain Vineyard** is an active winery founded by Ken Burnap in 1974-1975, representing the modern continuation of one of California's longest continuously-operated vineyard sites. Located at historic Vine Hill, the estate traces its lineage through [Villa Fontenay](VILLA-FONTENAY) (1879-1895), the Pesenti-Locatelli family (1933/1935-1968), and [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) (1850s-1879) back to the 1850s. After Burnap's retirement in 2003, winemaker Jeff Emery acquired the name, inventory, and equipment (while the property was sold to [Gatos Locos of Vine Hill](GATOS-LOCOS-OF-VINE-HILL)), continuing the focus on Pinot Noir and estate wines. The winery demonstrates that the site quality identified by the Jarvis brothers in the 1850s remains exceptional today.
+**Santa Cruz Mountain Vineyard** is an active winery founded by Ken Burnap in 1974-1975, representing the modern continuation of one of California's longest continuously-operated vineyard sites. Located at historic Vine Hill, the estate traces its lineage through [Villa Fontenay](VILLA-FONTENAY) (1879-1895), the Locatelli family (1933/1935-1968), and [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) (1850s-1879) back to the 1850s. After Burnap's retirement in 2003, winemaker Jeff Emery acquired the name, inventory, and equipment (while the property was sold to [Gatos Locos of Vine Hill](GATOS-LOCOS-OF-VINE-HILL)), continuing the focus on Pinot Noir and estate wines. The winery demonstrates that the site quality identified by the Jarvis brothers in the 1850s remains exceptional today.
 
 ## Chronology
 
@@ -23,7 +23,7 @@
 - **1863** — Jarvis brothers own 300 acres; making 33,000 gallons annually by early 1870s
 - **1879** — [Henry and Nellie Mel](HENRY-MEL) purchase land, establish [Villa Fontenay](VILLA-FONTENAY)
 - **1895** — Villa Fontenay foreclosed
-- **~1933-1935** — Pesenti-Locatelli family acquires property
+- **~1933-1935** — Locatelli family acquires property
 - **1933-1968** — Joe Locatelli farms Zinfandel at Vine Hill
 - **1968** — [David Bruce](DAVID-BRUCE) purchases vineyard from Joe Locatelli
 - **1969-1970** — David Bruce replants with Pinot Noir
@@ -57,8 +57,8 @@ The Santa Cruz Mountain Vineyard site has **170+ years of viticultural history**
 - Property passed through various owners
 - Viticultural status unclear (possibly resort/estate use)
 
-**Pesenti-Locatelli Era (1933/1935-1968):**
-- **~1933-1935:** Pesenti-Locatelli family acquired property
+**Locatelli Era (1933/1935-1968):**
+- **~1933-1935:** Locatelli family acquired property
 - **1930s-1960s:** Italian-American family farming, Zinfandel vineyard
 - **Early 1960s:** Joe Locatelli actively farming the site
 - **Critical continuity layer:** kept vineyard in production through Depression, WWII, and post-war era

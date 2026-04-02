@@ -12,7 +12,7 @@
 - **Associated vineyards:** [[UNION-VINEYARD]] (estate, ~6 acres)
 - **Vineyard replanting:** 2006-2008
 - **Production:** Very small (few hundred cases)
-- **Predecessor entities:** [[JARVIS-BROTHERS-VINEYARD]] (1850s-1879), [[VILLA-FONTENAY]] (1879-1895), Pesenti-Locatelli family (1933/1935-1968), [[DAVID-BRUCE-WINERY]] (1968-1974), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003), [[GATOS-LOCOS-OF-VINE-HILL]] (transitional, ~2004-2010)
+- **Predecessor entities:** [[JARVIS-BROTHERS-VINEYARD]] (1850s-1879), [[VILLA-FONTENAY]] (1879-1895), Locatelli family (1933/1935-1968), [[DAVID-BRUCE-WINERY]] (1968-1974), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003), [[GATOS-LOCOS-OF-VINE-HILL]] (transitional, ~2004-2010)
 - **Historical significance:** Current steward of California's longest continuously-farmed vineyard site (170+ years); revived historic "Union Vineyard" name from 1860s Jarvis era
 
 ## Summary
@@ -32,7 +32,7 @@ The winery name honors **President Ulysses S. Grant** and the **Civil War era** 
 - **1862-1863** — Name reflects Civil War / Union patriotism
 - **1879** — [[HENRY-MEL]] and [[NELLIE-MEL]] purchase land, rename [[VILLA-FONTENAY]]
 - **1895** — Villa Fontenay foreclosed
-- **~1933-1935** — Pesenti-Locatelli family acquires property
+- **~1933-1935** — Locatelli family acquires property
 - **1933-1968** — Joe Locatelli farms Zinfandel
 - **1968** — [[DAVID-BRUCE]] purchases from Joe Locatelli
 - **1969-1970** — Bruce replants to Pinot Noir
@@ -64,7 +64,7 @@ U.S. Grant Winery occupies what is arguably **California's longest continuously-
 - Established elite French-style estate [[VILLA-FONTENAY]]
 - Foreclosed in 1895 during wine depression
 
-**3. Pesenti-Locatelli Era (1933/1935-1968):**
+**3. Locatelli Era (1933/1935-1968):**
 - Italian-American family acquired property ~1933-1935
 - **Joe Locatelli** farmed Zinfandel through 1960s
 - Critical "missing middle" that preserved vineyard through Depression, WWII, post-war era
@@ -236,7 +236,7 @@ U.S. Grant Winery owns and operates what may be **California's longest continuou
 **170+ Year Timeline:**
 - **1850s-1860s:** Union Vineyard (Jarvis brothers)
 - **1879-1895:** Villa Fontenay (French elite model)
-- **1933-1968:** Pesenti-Locatelli (Italian continuity)
+- **1933-1968:** Locatelli (Italian continuity)
 - **1968-1974:** David Bruce (quality revival)
 - **1974-2003:** Santa Cruz Mountain Vineyard (estate model)
 - **2004-present:** U.S. Grant / Union Vineyard (micro-artisanal model)
@@ -276,7 +276,7 @@ The **2006-2008 replanting** represents the site's **latest generational cycle**
 **Known Planting Generations:**
 1. 1850s-1879: Jarvis (varieties unknown)
 2. 1879-1895: Villa Fontenay (likely Bordeaux varieties)
-3. Pre-1968: Pesenti-Locatelli Zinfandel
+3. Pre-1968: Locatelli Zinfandel
 4. 1969-1970: David Bruce Pinot Noir (Wente selection)
 5. **2006-2008: U.S. Grant Pinot Noir** (modern selections)
 

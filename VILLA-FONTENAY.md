@@ -11,7 +11,7 @@
 - **Founders:** [Henry Mel](HENRY-MEL) and [Nellie Mel](NELLIE-MEL)
 - **Associated vineyards:** Vine Hill estate (former [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD))
 - **Predecessor:** [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) (1850s-1879)
-- **Successors:** Pesenti-Locatelli (1933-1968), [[DAVID-BRUCE-WINERY]] (1968-1974), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003), [[US-GRANT]] / [[UNION-VINEYARD]] (2004-present)
+- **Successors:** Locatelli (1933-1968), [[DAVID-BRUCE-WINERY]] (1968-1974), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003), [[US-GRANT]] / [[UNION-VINEYARD]] (2004-present)
 - **Historical significance:** Middle chapter in 170+ year Vine Hill site continuity; illustrates 1880s-1890s boom-and-bust cycle in mountain wine
 
 ## Summary
@@ -151,7 +151,7 @@ The **vineyard portion** of the original Villa Fontenay estate continues today a
 - Part of [[US-GRANT]] / [[UNION-VINEYARD]] (2004-present)
 - Previously [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003)
 - David Bruce era (1968-1974)
-- Pesenti-Locatelli era (1933-1968)
+- Locatelli era (1933-1968)
 
 The **residential/mansion portion** was subdivided and developed after 1976.
 
@@ -167,7 +167,7 @@ Villa Fontenay represents an **early chapter** in one of California's **longest 
 5. **1940s-1970s:** Speculation phase — United Airlines, developers
 6. **1972-1976:** **Dorothy Mel Kulp** — Mel granddaughter reacquires family property
 7. **1975-1976:** Buildings destroyed by fire
-8. **1933-1968:** **Pesenti-Locatelli** (vineyard portion) — Italian family continuity
+8. **1933-1968:** **Locatelli** (vineyard portion) — Italian family continuity
 9. **1968-1974:** [[DAVID-BRUCE-WINERY]] (vineyard) — Pinot Noir replanting
 10. **1974-2003:** [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (vineyard) — Estate model
 11. **2004-present:** [[US-GRANT]] / [[UNION-VINEYARD]] — Micro-estate model

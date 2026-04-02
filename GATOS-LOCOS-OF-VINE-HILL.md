@@ -39,7 +39,7 @@ This represents a **transitional phase** in the site's 170+ year history, demons
 ### Vine Hill Site Context
 - **1850s-1879** — [[JARVIS-BROTHERS-VINEYARD]] / [[UNION-VINEYARD]]
 - **1879-1895** — [[VILLA-FONTENAY]]
-- **1933/1935-1968** — Pesenti-Locatelli family (Joe Locatelli)
+- **1933/1935-1968** — Locatelli family (Joe Locatelli)
 - **1968-1974** — [[DAVID-BRUCE-WINERY]]
 - **1974-2003** — [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (Ken Burnap)
 
@@ -216,7 +216,7 @@ Despite short tenure (~6 years), Gatos Locos is a **legitimate chapter** in Vine
 **170+ Year Timeline:**
 - 1850s-1879: Jarvis / Union Vineyard
 - 1879-1895: Villa Fontenay
-- 1933-1968: Pesenti-Locatelli
+- 1933-1968: Locatelli
 - 1968-1974: David Bruce
 - 1974-2003: Santa Cruz Mountain Vineyard
 - **2004-2010: Gatos Locos** (transitional)

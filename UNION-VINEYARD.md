@@ -18,7 +18,7 @@
 
 **Union Vineyard** is arguably **California's longest continuously-farmed vineyard site**, with documented grape growing from the **1850s to present** (170+ years). Located on **Jarvis Road** in the Vine Hill district of Santa Cruz Mountains, the site was originally established by the [[JARVIS-BROTHERS-VINEYARD|Jarvis brothers]] in the **1850s-1863** and named **"Union Vineyard"** during the Civil War era to reflect **patriotic support for the Union cause**.
 
-The vineyard has passed through six distinct ownership eras: **Jarvis** (1850s-1879) → **Villa Fontenay/Mel** (1879-1895) → **Pesenti-Locatelli** (1933/1935-1968) → **David Bruce** (1968-1974) → **Santa Cruz Mountain Vineyard/Burnap** (1974-2003) → **U.S. Grant/Simons** (2004-present). Each era brought **new plantings, varietals, and philosophies**, making Union Vineyard a **living timeline** of California wine evolution.
+The vineyard has passed through six distinct ownership eras: **Jarvis** (1850s-1879) → **Villa Fontenay/Mel** (1879-1895) → **Locatelli** (1933/1935-1968) → **David Bruce** (1968-1974) → **Santa Cruz Mountain Vineyard/Burnap** (1974-2003) → **U.S. Grant/Simons** (2004-present). Each era brought **new plantings, varietals, and philosophies**, making Union Vineyard a **living timeline** of California wine evolution.
 
 Currently owned by **[[US-GRANT]]** winery (Nat Simons & Laura Baxter-Simons), the vineyard was **completely replanted** (2006-2008) to approximately **6 acres** of Pinot Noir. The modern owners **explicitly revived the historic "Union Vineyard" name**, honoring the site's **1860s Civil War-era heritage** and creating a living connection across 160+ years.
 
@@ -57,7 +57,7 @@ In **1879**, the Jarvis brothers sold the land to **[[HENRY-MEL]]** and **[[NELL
 
 In **1895**, Villa Fontenay was **foreclosed** during the 1890s wine depression (phylloxera, overproduction, economic crisis). The estate's vineyard status during this transition is unclear.
 
-### Gap Period and Pesenti-Locatelli Continuity (1895-1968)
+### Gap Period and Locatelli Continuity (1895-1968)
 
 **1895-1933: Unclear Ownership**
 
@@ -66,9 +66,9 @@ The period between Villa Fontenay foreclosure (1895) and Locatelli acquisition (
 - Operated as resort/estate (place-name "Villa Fontenay" persisted)
 - Had partial vineyard remnants or orchard conversion
 
-**Pesenti-Locatelli Era (1933/1935-1968):**
+**Locatelli Era (1933/1935-1968):**
 
-Around **1933-1935**, the **Pesenti-Locatelli family** (Italian-American) acquired the property. This represents the **critical "missing middle"** that preserved the vineyard through:
+Around **1933-1935**, the **Locatelli family** (Italian-American) acquired the property. This represents the **critical "missing middle"** that preserved the vineyard through:
 - Great Depression (1929-1939)
 - World War II (1941-1945)
 - Post-war agricultural transitions
@@ -159,7 +159,7 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around **2
 - **1879-1895** — Villa Fontenay era (likely replanted to Bordeaux varieties)
 - **1895** — Villa Fontenay foreclosed
 - **1895-1933** — Gap period (ownership unclear)
-- **~1933-1935** — Pesenti-Locatelli family acquires property
+- **~1933-1935** — Locatelli family acquires property
 - **1933-1968** — **Joe Locatelli** farms Zinfandel (Italian continuity era)
 - **Early 1960s** — [[DAVID-BRUCE]] buys Zinfandel from Joe Locatelli
 - **1968** — David Bruce purchases vineyard from Joe Locatelli
@@ -180,7 +180,7 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around **2
 **Historical:**
 - **1850s-1879:** Unknown (likely mixed red and white varieties typical of pioneer era)
 - **1879-1895:** Likely Bordeaux varieties (Villa Fontenay French model)
-- **Pre-1968:** **Zinfandel** (Pesenti-Locatelli era, Italian-American model)
+- **Pre-1968:** **Zinfandel** (Locatelli era, Italian-American model)
 - **1969-2008:** **Pinot Noir** (David Bruce Wente selection, carried through Burnap era)
 
 **Current:**
@@ -266,7 +266,7 @@ Union Vineyard may be **California's longest continuously-documented vineyard si
 **170+ Year Timeline (1850s-Present):**
 1. Jarvis brothers (1850s-1879)
 2. Villa Fontenay/Mel (1879-1895)
-3. Pesenti-Locatelli (1933-1968)
+3. Locatelli (1933-1968)
 4. David Bruce (1968-1974)
 5. Santa Cruz Mountain Vineyard/Burnap (1974-2003)
 6. U.S. Grant/Simons (2004-present)
@@ -309,7 +309,7 @@ The revival of the **1860s "Union Vineyard" name** is historically significant:
 - Preserves **cultural memory** of Civil War-era California
 - Shows that **place names carry heritage value** beyond marketing
 
-### 4. The Pesenti-Locatelli "Missing Middle" (1933-1968)
+### 4. The Locatelli "Missing Middle" (1933-1968)
 
 Union Vineyard documentation proves the site **never died**:
 
@@ -408,7 +408,7 @@ This demonstrates an **alternative to commercial wine model** that honors **site
 - **Santa Cruz County History Wiki** — Jarvis, Villa Fontenay background
 - **Late Harvest** (1983, Michael R. Holland) — Likely mentions Jarvis, Vine Hill district
 - **Wines and Winemakers of the Santa Cruz Mountains** (Charles L. Sullivan) — Site history
-- **Prince of Pinot, Alberti Vineyard, LocalWiki** — Pesenti-Locatelli references
+- **Prince of Pinot, Alberti Vineyard, LocalWiki** — Locatelli references
 
 ### Web / Reference
 - U.S. Grant Winery: https://www.usgrant.com
@@ -422,7 +422,7 @@ This demonstrates an **alternative to commercial wine model** that honors **site
 - **"Union Vineyard" name** used in 1860s (confirmed by modern revival, needs primary source confirmation)
 - **1879:** Mel purchase, Villa Fontenay establishment (confirmed)
 - **1895:** Foreclosure (confirmed)
-- **1933/1935-1968:** Pesenti-Locatelli ownership (multiple sources)
+- **1933/1935-1968:** Locatelli ownership (multiple sources)
 - **1968:** David Bruce purchase from Joe Locatelli (confirmed)
 - **1969-1970:** Bruce Pinot Noir replanting (confirmed)
 - **1974:** Burnap purchase (confirmed)
@@ -453,6 +453,6 @@ This demonstrates an **alternative to commercial wine model** that honors **site
 - [[DAVID-BRUCE-WINERY]] — 1968-1974 Pinot Noir planting era
 - [[JOHN-WAITE-JARVIS]] and [[GEORGE-JARVIS]] — Founders
 - [[HENRY-MEL]] and [[NELLIE-MEL]] — Villa Fontenay owners
-- [[Pesenti-Locatelli Family]] — 1933-1968 continuity era
+- [[Locatelli Family]] — 1933-1968 continuity era
 - [[Vineyard Site Continuity in California]] — Thematic context
 - [[Civil War Era California Wine]] — Historical context
