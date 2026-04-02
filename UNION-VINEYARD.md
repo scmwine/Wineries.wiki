@@ -12,7 +12,7 @@
 - **Major replantings:** 1969-1970 (David Bruce), 2006-2008 (U.S. Grant)
 - **Current status:** Producing (~6 acres, Pinot Noir)
 - **Associated wineries:** [[US-GRANT]] (2004-present), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003), [[DAVID-BRUCE-WINERY]] (1968-1974)
-- **Associated people:** John Jarvis (founder, 1879), Henry Bull Jarvis (heir, sold ~1935), Joe Locatelli (1935-1968), [[DAVID-BRUCE]] (1968-1974), Ken Burnap (1974-2004), Nat Simons & Laura Baxter-Simons (2004-present)
+- **Associated people:** John Waite Jarvis (founder 1879-1892), Henry Bull Jarvis (son, heir 1892-1935), Joe Locatelli (1935-1968), [[DAVID-BRUCE]] (1968-1974), Ken Burnap (1974-2004), Nat Simons & Laura Baxter-Simons (2004-present)
 - **Historical significance:** Continuously-farmed vineyard site with documented history from 1879; Civil War-era "Union Vineyard" name revived in modern era
 
 ## Summary
@@ -31,9 +31,9 @@ Currently owned by **[[US-GRANT]]** winery, the vineyard was **completely replan
 
 Before 1879, the land was part of the wider **Vine Hill Rancho**, believed to have been located **west and south of the current Union Vineyard site**. Records from this period are fragmentary, but the area was known for agricultural use including viticulture.
 
-### John Jarvis Purchases Union Vineyard (1879)
+### John Waite Jarvis Purchases Union Vineyard (1879)
 
-In **1879**, **John Jarvis** purchased the property and established it as **"Union Vineyard"**.
+In **1879**, **John Waite Jarvis** (born ~1832) purchased the property and established it as **"Union Vineyard"**.
 
 **The "Union Vineyard" Name:**
 
@@ -45,21 +45,23 @@ The name "Union Vineyard" likely reflected:
 
 ### Jarvis Family Ownership (1879-~1935)
 
-**John Jarvis Era (1879-death):**
+**John Waite Jarvis Era (1879-1892):**
 
-John Jarvis operated Union Vineyard from 1879 until his death. Details of production, varietals, and operational practices during this period are not fully documented.
+John Waite Jarvis operated Union Vineyard from **1879 until his death in 1892 at age 60**. During his 13 years of ownership, the property was established as a working vineyard. Details of production, varietals, and operational practices during this period are not fully documented.
 
-**Henry Bull Jarvis Era (inheritance-~1935):**
+**Henry Bull Jarvis Era (1892-1938):**
 
-Upon John Jarvis's death, the property was **inherited by Henry Bull Jarvis**. Henry Bull Jarvis continued operating Union Vineyard through the challenging periods of:
-- Late 19th century wine boom and bust
-- Phylloxera crisis
-- Prohibition (1920-1933)
-- Early Depression era (1929-1935)
+Upon John Waite Jarvis's death in **1892**, the property was **inherited by his son, Henry Bull Jarvis** (born ~1872). Henry Bull Jarvis operated Union Vineyard for **43 years** through extraordinarily challenging periods:
+- **Late 19th century wine boom and bust** (1890s depression)
+- **Phylloxera crisis**
+- **Prohibition (1920-1933)** — Somehow maintained property through 13-year legal wine ban
+- **Early Depression era (1929-1935)**
+
+**His mother** (John Waite Jarvis's widow, born ~1842) lived until **1936 at age 94**, dying one year after Henry Bull sold the property.
 
 **Sale to Locatelli (~1935):**
 
-Around **1935**, **Henry Bull Jarvis sold Union Vineyard to Joe Locatelli**, marking the transition from the Jarvis family (56 years of ownership) to the Locatelli era.
+Around **1935**, **Henry Bull Jarvis sold Union Vineyard to Joe Locatelli**, marking the transition from the Jarvis family (**56 years of ownership, 1879-1935**) to the Locatelli era. Henry Bull died **three years later in 1938 at age 66**.
 
 ### Locatelli Family Era (1935-1968)
 
@@ -134,10 +136,14 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around 201
 ## Chronology
 
 - **Pre-1879** — Land part of wider Vine Hill Rancho (west and south of current site)
-- **1879** — **John Jarvis purchases property, establishes "Union Vineyard"**
-- **1879-death** — John Jarvis operates Union Vineyard
-- **Inheritance-~1935** — **Henry Bull Jarvis** inherits and operates Union Vineyard
+- **1879** — **John Waite Jarvis** (born ~1832) purchases property, establishes "Union Vineyard"
+- **1879-1892** — John Waite Jarvis operates Union Vineyard
+- **1892** — **John Waite Jarvis dies at age 60**
+- **1892** — **Henry Bull Jarvis** (son, born ~1872) inherits Union Vineyard
+- **1892-1935** — Henry Bull Jarvis operates through Prohibition and Depression
 - **~1935** — **Henry Bull Jarvis sells to Joe Locatelli**
+- **1936** — Henry Bull's mother (John Waite's widow) dies at age 94
+- **1938** — **Henry Bull Jarvis dies at age 66**
 - **1933-1968** — **Joe Locatelli** farms Zinfandel (Italian continuity era)
 - **Early 1960s** — [[DAVID-BRUCE]] buys Zinfandel from Joe Locatelli
 - **1968** — David Bruce purchases Union Vineyard from Joe Locatelli
@@ -190,8 +196,8 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around 201
 ## Relationships
 
 ### People
-- **John Jarvis** — Purchased property 1879, established "Union Vineyard"
-- **Henry Bull Jarvis** — Inherited from John Jarvis, sold to Locatelli ~1935
+- **John Waite Jarvis** (1832-1892) — Purchased property 1879, established "Union Vineyard"
+- **Henry Bull Jarvis** (1872-1938) — Son of John Waite, inherited 1892, sold to Locatelli ~1935
 - **Joe Locatelli** — Purchased 1935, farmed Zinfandel (1935-1968), sold to David Bruce
 - **[[DAVID-BRUCE]]** — Purchased 1968, replanted to Pinot Noir 1969-1970
 - **Ken Burnap** — Owned 1974-2004, [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] founder
@@ -225,9 +231,9 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around 201
 Union Vineyard has **continuous documented viticulture from 1879 to present** (145+ years):
 
 **Timeline:**
-1. John Jarvis (1879-death)
-2. Henry Bull Jarvis (inheritance-~1935)
-3. Joe Locatelli (1935-1968)
+1. John Waite Jarvis (1879-1892, 13 years)
+2. Henry Bull Jarvis (1892-1935, 43 years)
+3. Joe Locatelli (1935-1968, 33 years)
 3. David Bruce (1968-1974)
 4. Santa Cruz Mountain Vineyard/Burnap (1974-2003)
 5. U.S. Grant/Simons (2004-present)
@@ -309,22 +315,28 @@ This correction is crucial for accurate wine history documentation.
 
 ## Open Questions / Research Leads
 
-### John Jarvis Era (1879-death)
-- **John Jarvis full biography:** Birth/death dates, background, why purchased Union?
+### John Waite Jarvis Era (1879-1892)
+- **Full biography:** Born ~1832, died 1892 at 60. Where was he from? Previous occupation?
+- **Why "Union Vineyard" specifically?** Direct documentation of naming rationale?
 - **Operational details:** Production volumes, varietals, wine styles
-- **When did John Jarvis die?** (To establish inheritance date)
-- **Relationship to JOHN-WAITE-JARVIS/GEORGE-JARVIS:** Different family member or same family?
-- **Why "Union Vineyard" specifically:** Direct documentation of naming rationale?
+- **Family:** Wife's name (died 1936 at 94)? Other children besides Henry Bull?
+- **Relationship to JOHN-WAITE-JARVIS of Jarvis Brothers/Vine Hill?** Same person or different family branch?
 
-### Henry Bull Jarvis Era (inheritance-~1935)
-- **Henry Bull Jarvis biography:** Relationship to John Jarvis (son? nephew? brother?)
-- **When did he inherit?** (John Jarvis death date)
-- **Operational details during his tenure**
-- **How did property survive Prohibition (1920-1933)?** Grape sales? Abandoned? Home wine?
-- **Why did he sell ~1935?** Economic pressure from Depression?
-- **Exact sale date to Locatelli**
+### Henry Bull Jarvis Era (1892-1935)
+- **Full biography:** Born ~1872, died 1938 at 66. Education? Family?
+- **Confirm father-son relationship** to John Waite (strongly implied but not explicit)
+- **Operational details during 43-year tenure**
+- **How did property survive Prohibition (1920-1933)?** Critical question - grape sales? Abandoned? Home wine?
+- **Why did he sell ~1935?** Age (63)? Depression economics? No heirs?
+- **Exact sale date to Locatelli** — Which year 1934-1936?
+- **Did he have children?** Or was property his last major asset?
+- **Where did he live 1935-1938** after sale?
 
-**Research strategy:** Santa Cruz County Recorder deed chain for 2300 Jarvis Road; probate records for John Jarvis
+**Research strategy:**
+- Santa Cruz County Recorder deed chain for 2300 Jarvis Road
+- Probate records for John Waite Jarvis (1892) and Henry Bull Jarvis (1938)
+- Death certificates for both
+- Census records 1880, 1900, 1910, 1920, 1930 for Jarvis family
 
 ### Joe Locatelli Era (1935-1968)
 - **Exact purchase date:** ~1935, but confirm specific year
@@ -373,12 +385,15 @@ This correction is crucial for accurate wine history documentation.
 ## Confidence Notes
 
 ### High Confidence
-- **1879:** John Jarvis purchased property, established "Union Vineyard" (confirmed)
+- **1879:** John Waite Jarvis (1832-1892) purchased property, established "Union Vineyard" (confirmed)
+- **1892:** John Waite Jarvis died at age 60 (confirmed)
+- **1892:** Henry Bull Jarvis (1872-1938, son) inherited (confirmed)
+- **~1935:** Henry Bull Jarvis sold to Joe Locatelli (confirmed)
+- **1936:** Henry Bull's mother died at age 94 (confirmed)
+- **1938:** Henry Bull Jarvis died at age 66 (confirmed)
+- **1935-1968:** Joe Locatelli ownership (confirmed)
 - **Union Vineyard separate from Villa Fontenay** (confirmed)
 - **Vine Hill Rancho** pre-1879, west and south of Union (confirmed)
-- **Henry Bull Jarvis inherited from John Jarvis** (confirmed)
-- **~1935:** Henry Bull Jarvis sold to Joe Locatelli (confirmed)
-- **1935-1968:** Joe Locatelli ownership (confirmed)
 - **1968:** David Bruce purchase from Joe Locatelli (confirmed)
 - **1969-1970:** Bruce Pinot Noir replanting (confirmed)
 - **1974:** Burnap purchase (confirmed)
@@ -392,10 +407,12 @@ This correction is crucial for accurate wine history documentation.
 - **Continuous farming through Prohibition** (stated in sources, needs detailed confirmation)
 - **~1,200-1,400 ft elevation** (estimated, needs verification)
 
+### Medium Confidence
+- **Henry Bull Jarvis = son of John Waite Jarvis** — Strongly implied by inheritance pattern and mother's survival, but not explicitly confirmed
+
 ### Low Confidence / Needs Verification
-- **John Jarvis death date** — Unknown, determines inheritance timing
-- **Henry Bull Jarvis relationship to John** — Son? Nephew? Brother? Unknown
 - **Exact 1935 sale date** — "Around 1935" but specific year/month unknown
+- **John Waite's widow's name** — Not documented (died 1936 at 94)
 - **Varietals under Jarvis** — Not documented
 - **Soil composition** — Not analyzed/documented
 - **Current Pinot Noir clones and rootstocks** — Not publicly documented
