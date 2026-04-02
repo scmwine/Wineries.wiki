@@ -84,7 +84,7 @@ By the **early 1960s**, **Joe Locatelli** was actively farming the site. [[DAVID
 
 ### David Bruce Era (1968-1974)
 
-In **1968**, **[[DAVID-BRUCE]]** purchased Union Vineyard from **Joe Locatelli**.
+In **1968**, **[[DAVID-BRUCE]]** purchased around 23 acres of the property from **Joe Locatelli**. The remainder, primarily apple orchards, appears to have been eventually sold to developers, and houses were built on the land. One home owner subsequently planted a small Pinot Noir vineyard named Alberti Vineyard on their portion.
 
 **The Great Replanting (1969-1970):**
 
