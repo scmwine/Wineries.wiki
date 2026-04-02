@@ -7,7 +7,7 @@
 - **Elevation:** ~1,200-1,400 feet (estimated, Vine Hill ridge)
 - **Soils:** (To be documented — likely Franciscan formation, well-drained mountain soils)
 - **Exposure:** Ridge-top location, Vine Hill district
-- **First planted:** Pre-1879 (as part of Vine Hill Rancho)
+- **First planted:** Circa 1879, possibly earlier. Reported to be 63 acres.
 - **Union Vineyard established:** 1879 (John Jarvis purchase)
 - **Major replantings:** 1969-1970 (David Bruce), 2006-2008 (U.S. Grant)
 - **Current status:** Producing (~6 acres, Pinot Noir)
@@ -17,13 +17,11 @@
 
 ## Summary
 
-**Union Vineyard** is a historic vineyard site with **continuous documented viticulture from 1879 to present** (145+ years). Located on **Jarvis Road** in the Vine Hill district of Santa Cruz Mountains, the property was **purchased by John Jarvis in 1879** and named **"Union Vineyard"**—likely a patriotic reference to the Union cause during the post-Civil War era.
+**Union Vineyard** is a historic vineyard site with **continuous documented viticulture from 1879 to present** (145+ years). Located on **Jarvis Road** in the Vine Hill district of Santa Cruz Mountains, the property was **purchased by John Jarvis in 1879** and named **"Union Vineyard"** as a patriotic reference to the Union cause during the post-Civil War era. Note: Many local histories claim that the vineyard was first planted in 1863, but this date refers to the wider Vine Hill Rancho, established by the Jarvis brothers starting in 1863 and probably located South and West of Union. Sullivan and others state that the Union vineyard property was first purchased in 1879, and it has not been verified if there was any existing planting.
 
-**Important Clarification:** Union Vineyard is a **separate property** from [[VILLA-FONTENAY]] (the Mel family estate). While both were in the Vine Hill area, there is **no known connection** between the two properties. Prior to 1879, records refer to the wider **Vine Hill Rancho**, believed to have been west and south of the Union Vineyard site.
+The vineyard has passed through distinct ownership eras: **John Jarvis** (1879-~1933) → **Locatelli family** (~1933-1968) → **David Bruce** (1968-1974) → **Ken Burnap/Santa Cruz Mountain Vineyard** (1974-2003) → **Nat & Laura Simons (plus others) /U.S. Grant** (2004-present).
 
-The vineyard has passed through distinct ownership eras: **John Jarvis** (1879-~1933) → **Locatelli family** (1933-1968) → **David Bruce** (1968-1974) → **Ken Burnap/Santa Cruz Mountain Vineyard** (1974-2003) → **Nat & Laura Simons/U.S. Grant** (2004-present).
-
-Currently owned by **[[US-GRANT]]** winery, the vineyard was **completely replanted** (2006-2008) to approximately **6 acres** of Pinot Noir. The modern owners **explicitly revived the historic "Union Vineyard" name**, honoring the site's 1870s-era heritage.
+Currently owned by the Simons and **[[US-GRANT]]** winery, the vineyard was **completely replanted** (2006-2009) to approximately **6 acres** of Pinot Noir. The modern owners **explicitly revived the historic "Union Vineyard" name**, honoring the site's 1870s-era heritage. 
 
 ## Site History
 
@@ -119,42 +117,31 @@ When Burnap retired in 2003, the operation split:
 
 **Simons Purchase (2004):**
 
-**Nat Simons** and **Laura Baxter-Simons** purchased the property in 2004, planning a radically different approach.
+**Nat Simons** and **Laura Baxter-Simons** (initially with a consortium of up to 10 other couples) purchased the property in 2004, planning a radically different approach. Wines were made by the consortium under the Vine Hill/Gatos Locos name from 2005-2010. From 2007-2010 a "Vine Hill Vineyard" Pinot was made.
 
-**Complete Replanting (2006-2008):**
-
-The Simons removed the 30+ year old Pinot Noir and completely replanted to ~**6 acres** of Pinot Noir with modern rootstocks and clones.
-
-**Revival of "Union Vineyard" Name:**
-
-The Simons **explicitly revived the historic "Union Vineyard" name** from the 1879 Jarvis era, creating a direct connection across 140+ years.
-
-**Current Production (2012-Present):**
-
-After waiting for vine maturity, [[US-GRANT]] winery began production around 2012, producing few hundred cases annually from the estate Union Vineyard.
+The Simons removed the 30+ year old vines and completely replanted to ~**6 acres** of Pinot Noir with modern rootstocks and clones.
+They **explicitly revived the historic "Union Vineyard" name** from the 1879 Jarvis era, creating a direct connection across 140+ years.
+No wines were produced in 2011; [[US-GRANT]] winery's first commercial vintage was 2012, producing few hundred cases annually from the estate Union Vineyard.
 
 ## Chronology
 
-- **Pre-1879** — Land part of wider Vine Hill Rancho (west and south of current site)
-- **1879** — **John Waite Jarvis** (born ~1832) purchases property, establishes "Union Vineyard"
+- **1879** — **John Waite Jarvis** (born ~1832) purchases property from Albert Lay, establishes "Union Vineyard"
 - **1879-1892** — John Waite Jarvis operates Union Vineyard
-- **1892** — **John Waite Jarvis dies at age 60**
-- **1892** — **Henry Bull Jarvis** (son, born ~1872) inherits Union Vineyard
+- **1892** — **John Waite Jarvis dies at age 60** — **Henry Bull Jarvis** (son, born ~1872) inherits Union Vineyard
 - **1892-1935** — Henry Bull Jarvis operates through Prohibition and Depression
-- **~1935** — **Henry Bull Jarvis sells to Joe Locatelli**
+- **c.1935** — **Henry Bull Jarvis sells to Joe Locatelli**
 - **1936** — Henry Bull's mother (John Waite's widow) dies at age 94
 - **1938** — **Henry Bull Jarvis dies at age 66**
-- **1933-1968** — **Joe Locatelli** farms Zinfandel (Italian continuity era)
+- **1933-1968** — **Joe Locatelli** farms Zinfandel and apples
 - **Early 1960s** — [[DAVID-BRUCE]] buys Zinfandel from Joe Locatelli
 - **1968** — David Bruce purchases Union Vineyard from Joe Locatelli
 - **1969-1970** — **Bruce replants to Pinot Noir** (Wente selection)
-- **1974** — Ken Burnap purchases, founds [[SANTA-CRUZ-MOUNTAIN-VINEYARD]]
+- **1974** — Ken Burnap purchases the vineyard from Bruce, founds [[SANTA-CRUZ-MOUNTAIN-VINEYARD]]
 - **1974-2003** — Burnap/SCMV era; vineyard called "Jarvis Vineyard"
 - **2003** — Burnap retires, property sold
 - **2004** — **Nat Simons & Laura Baxter-Simons purchase property**
 - **2006-2008** — **Complete replanting** (~6 acres, Pinot Noir)
-- **2006-2008** — **"Union Vineyard" name officially revived**
-- **~2012** — [[US-GRANT]] first production from replanted vines
+- **2012** — **"Union Vineyard" name officially revived**. [[US-GRANT]] first production from replanted vines
 - **Present** — Active production, ultra-small scale
 
 ## Viticulture
@@ -209,11 +196,6 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around 201
 - **[[US-GRANT]]** — Current owner/producer (2004-present)
 - **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]]** — Estate vineyard 1974-2003; brand continues separately under Emery
 - **[[DAVID-BRUCE-WINERY]]** — Owned 1968-1974, replanted to Pinot Noir
-
-### Neighboring Properties
-- **Vine Hill Rancho** — Wider historic area (pre-1879) believed west and south of Union
-- **[[VILLA-FONTENAY]]** — Separate Mel family property in Vine Hill area (NO known connection to Union Vineyard)
-- Other Vine Hill-area vineyards (to be documented)
 
 ## Wines from This Vineyard
 
