@@ -101,9 +101,9 @@ Bruce made a bold decision: remove the old **Zinfandel** and replant to **Pinot 
 
 In **1974**, **Ken Burnap** purchased Union Vineyard and founded **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]]**. The Bruce Pinot Noir plantings became the estate vineyard for nearly 30 years.
 
-**The Jarvis Vineyard Designation:**
+**The "Jarvis Vineyard" Name:**
 
-During this era, the estate vineyard was often called **"Jarvis Vineyard"** (honoring Jarvis Road and historical connection), though the property address remained **2300 Jarvis Road**.
+Burnap called the estate vineyard **"Jarvis Vineyard"** in honor of [[JOHN-WAITE-JARVIS]] and the Jarvis family heritage (1879-1935). This name appeared on Santa Cruz Mountain Vineyard wine labels and marketing materials, explicitly connecting the modern winery to the site's 19th-century founders. The property address remained **2300 Jarvis Road**.
 
 **Quality Reputation:**
 

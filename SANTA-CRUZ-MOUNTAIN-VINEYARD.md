@@ -9,77 +9,68 @@
 - **Founder:** Ken Burnap
 - **Current Owners:** Jeff Emery
 - **Winemakers:** Ken Burnap (1975-2003), Jeff Emery (1981-present)
-- **Associated vineyards:** Jarvis Vineyard (estate), Bates Ranch, Harvest Moon, Bailey's, Matteson/Ciardella, Branciforte Creek, Meeker, Zayante, McDowell Valley
-- **Predecessor entities:** [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) (1850s-1879), [Villa Fontenay](VILLA-FONTENAY) (1879-1895), Locatelli family (1933/1935-1968), David Bruce vineyard (1968-1974)
-- **Historical significance:** Modern continuation of 170+ year Vine Hill site; pioneered Pinot Noir in Santa Cruz Mountains; demonstrates site continuity across centuries
+- **Associated vineyards:** Jarvis Vineyard (estate, 1974-2003; Ken Burnap's name for [[UNION-VINEYARD]]), Bates Ranch, Harvest Moon, Bailey's, Matteson/Ciardella, Branciforte Creek, Meeker, Zayante, McDowell Valley
+- **Estate vineyard (1974-2003):** [[UNION-VINEYARD]] (called "Jarvis Vineyard"); prior owners: [[JOHN-WAITE-JARVIS]] (1879-1892), Henry Bull Jarvis (1892-1935), [[JOE-LOCATELLI]] (1935-1968), [[DAVID-BRUCE]] (1968-1974)
+- **Historical significance:** 30-year stewardship of [[UNION-VINEYARD]] (1974-2003); proved site continuity from Jarvis era; pioneered estate Pinot Noir model; successful brand/property split succession
 
 ## Summary
 
-**Santa Cruz Mountain Vineyard** is an active winery founded by Ken Burnap in 1974-1975, representing the modern continuation of one of California's longest continuously-operated vineyard sites. Located at historic Vine Hill, the estate traces its lineage through [Villa Fontenay](VILLA-FONTENAY) (1879-1895), the Locatelli family (1933/1935-1968), and [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) (1850s-1879) back to the 1850s. After Burnap's retirement in 2003, winemaker Jeff Emery acquired the name, inventory, and equipment (while the property was sold to [Gatos Locos of Vine Hill](GATOS-LOCOS-OF-VINE-HILL)), continuing the focus on Pinot Noir and estate wines. The winery demonstrates that the site quality identified by the Jarvis brothers in the 1850s remains exceptional today.
+**Santa Cruz Mountain Vineyard** is an active winery founded by Ken Burnap in 1974-1975, representing the modern continuation of the historic [[UNION-VINEYARD]] site. Burnap called his estate vineyard **"Jarvis Vineyard"** in honor of [[JOHN-WAITE-JARVIS]] and the Jarvis family (1879-1935). After Burnap's retirement in 2003, winemaker Jeff Emery acquired the name, inventory, and equipment (while the [[UNION-VINEYARD]] property was sold to [[US-GRANT]]), continuing the focus on Pinot Noir from multiple Santa Cruz Mountains vineyard sources.
 
 ## Chronology
 
-- **1850s** — [John Waite Jarvis](JOHN-WAITE-JARVIS) and [George M. Jarvis](GEORGE-JARVIS) establish vineyard at Vine Hill
-- **1863** — Jarvis brothers own 300 acres; making 33,000 gallons annually by early 1870s
-- **1879** — [Henry and Nellie Mel](HENRY-MEL) purchase land, establish [Villa Fontenay](VILLA-FONTENAY)
-- **1895** — Villa Fontenay foreclosed
-- **~1933-1935** — Locatelli family acquires property
-- **1933-1968** — Joe Locatelli farms Zinfandel at Vine Hill
-- **1968** — [David Bruce](DAVID-BRUCE) purchases vineyard from Joe Locatelli
+- **1879** — [[JOHN-WAITE-JARVIS]] purchases [[UNION-VINEYARD]]
+- **1892** — John Waite Jarvis dies; son Henry Bull Jarvis inherits
+- **~1935** — Henry Bull Jarvis sells to Joe Locatelli
+- **1935-1968** — [[JOE-LOCATELLI]] farms Zinfandel at Union Vineyard
+- **1968** — [[DAVID-BRUCE]] purchases Union Vineyard from Joe Locatelli
 - **1969-1970** — David Bruce replants with Pinot Noir
-- **1974** — Ken Burnap purchases vineyard from David Bruce; founds Santa Cruz Mountain Vineyard
+- **1974** — Ken Burnap purchases [[UNION-VINEYARD]] from David Bruce; founds Santa Cruz Mountain Vineyard; calls estate "Jarvis Vineyard"
 - **1975** — First vintage (acclaimed)
 - **1979** — Jeff Emery begins helping part-time
 - **1981** — Jeff Emery joins full-time as winemaker
 - **2003** — Ken Burnap retires; Jeff Emery purchases name, inventory, equipment
-- **2003** — Jarvis vineyard and winery property sold to [Gatos Locos of Vine Hill](GATOS-LOCOS-OF-VINE-HILL)
+- **2004** — [[UNION-VINEYARD]] property (Burnap's "Jarvis Vineyard") sold to [[US-GRANT]]
+- **~2004-2010** — [[GATOS-LOCOS-OF-VINE-HILL]] operates as transitional tenant at Union Vineyard property
 - **2009** — Launched Quinta Cruz second label (Iberian varietals)
 - **Present** — Jeff Emery continues operations
 
 ## History
 
-### Site History (1850s-1974)
+### Site History (1879-1974)
 
-The Santa Cruz Mountain Vineyard site has **170+ years of viticultural history**:
+**Union Vineyard** has **145+ years of documented viticultural history**:
 
-**Pioneer Era (1850s-1879):**
-- **[Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD)** — John and George Jarvis established vineyard in 1850s
-- By **1863**, owned 300 acres
-- By early **1870s**, producing 33,000 gallons annually
-- **Vine Hill area** became wine district with 9 of county's 16 winemakers
+**John Waite Jarvis Era (1879-1892):**
+- **1879:** [[JOHN-WAITE-JARVIS]] purchases property, establishes **[[UNION-VINEYARD]]**
+- **1892:** John Waite Jarvis dies at age 60
 
-**Villa Fontenay Era (1879-1895):**
-- **1879:** [Henry and Nellie Mel](HENRY-MEL) purchased Jarvis land
-- Established **[Villa Fontenay](VILLA-FONTENAY)** estate
-- **1895:** Foreclosed during 1890s wine depression
+**Henry Bull Jarvis Era (1892-1935):**
+- **1892:** Henry Bull Jarvis (son) inherits Union Vineyard
+- Operated through Prohibition (1920-1933) and Great Depression
+- **~1935:** Sold to Joe Locatelli
 
-**Gap Period (1895-1933):**
-- Property passed through various owners
-- Viticultural status unclear (possibly resort/estate use)
-
-**Locatelli Era (1933/1935-1968):**
-- **~1933-1935:** Locatelli family acquired property
-- **1930s-1960s:** Italian-American family farming, Zinfandel vineyard
-- **Early 1960s:** Joe Locatelli actively farming the site
-- **Critical continuity layer:** kept vineyard in production through Depression, WWII, and post-war era
+**Locatelli Era (1935-1968):**
+- **1935-1968:** [[JOE-LOCATELLI]] farms Zinfandel
+- **Critical continuity layer:** preserved vineyard through Depression, WWII, and post-war era
+- **Early 1960s:** [[DAVID-BRUCE]] begins buying Zinfandel from Joe Locatelli
 
 **David Bruce Era (1968-1974):**
-- **Early 1960s:** [David Bruce](DAVID-BRUCE) began buying Zinfandel from Joe Locatelli
-- **1968:** David Bruce purchased vineyard from Joe Locatelli (previously dated as 1964 in some sources)
-- **1969-1970:** Bruce replanted old Zinfandel with Pinot Noir (Wente selection)
+- **1968:** David Bruce purchases [[UNION-VINEYARD]] from Joe Locatelli
+- **1969-1970:** Bruce replants old Zinfandel with Pinot Noir (Wente selection)
 - **1974:** Sold to Ken Burnap
 
 ### Ken Burnap Era (1974-2003)
 
-In **1974**, **Ken Burnap**—a businessman from Orange County with a passion for Pinot Noir—purchased the historic Vine Hill property from David Bruce.
+In **1974**, **Ken Burnap**—a businessman from Orange County with a passion for Pinot Noir—purchased [[UNION-VINEYARD]] from [[DAVID-BRUCE]].
 
-Burnap founded **Santa Cruz Mountain Vineyard** and produced his first vintage in **1975**, which was critically acclaimed.
+Burnap founded **Santa Cruz Mountain Vineyard** and called the estate vineyard **"Jarvis Vineyard"** in honor of [[JOHN-WAITE-JARVIS]] and the Jarvis family (1879-1935). He produced his first vintage in **1975**, which was critically acclaimed.
 
 **Burnap's philosophy:**
-- Focus on Pinot Noir from mountain sites
-- Estate-driven production
+- Focus on estate Pinot Noir from [[UNION-VINEYARD]] ("Jarvis Vineyard")
+- Mountain terroir expression
 - Quality over quantity
-- Respect for historic site
+- Historical consciousness and respect for site heritage
 
 **Key personnel:**
 - **1979:** Jeff Emery (UCSC graduate) began helping part-time
@@ -96,8 +87,9 @@ In **2003**, Ken Burnap decided to retire.
 
 **The transition:**
 - Jeff Emery purchased the **name, inventory, and equipment**
-- The **Jarvis vineyard and winery property** were sold to [Gatos Locos of Vine Hill](GATOS-LOCOS-OF-VINE-HILL)
-- Emery continues Santa Cruz Mountain Vineyard as a label/brand
+- The **[[UNION-VINEYARD]] property** (Burnap's "Jarvis Vineyard") was sold in **2004** to Nat Simons & Laura Baxter-Simons ([[US-GRANT]])
+- [[GATOS-LOCOS-OF-VINE-HILL]] operated as transitional tenant (~2004-2010) during vineyard replanting
+- Emery continues Santa Cruz Mountain Vineyard as a label/brand, sourcing fruit from other Santa Cruz Mountains vineyards
 
 **2009:** Launched **Quinta Cruz** second label focusing on Iberian varietals (Tempranillo, Grenache)
 
@@ -118,8 +110,8 @@ In **2003**, Ken Burnap decided to retire.
 
 ### Vineyard Sources
 
-**Estate (Historic):**
-- **Jarvis Vineyard** (Vine Hill) — Estate fruit until 2003; now owned by Gatos Locos but fruit still sourced
+**Estate (Historic 1974-2003):**
+- **Jarvis Vineyard** ([[UNION-VINEYARD]]) — Ken Burnap's estate fruit 1974-2003; property sold to [[US-GRANT]] 2004
 
 **Purchased Fruit:**
 - **Pinot Noir:** Bailey's Vineyard, Branciforte Creek Vineyard, Matteson/Ciardella Vineyard
@@ -164,25 +156,23 @@ In **2003**, Ken Burnap decided to retire.
 
 ### People
 
-- **Ken Burnap** — Founder (1974); winemaker (1975-2003)
-- **Jeff Emery** — Winemaker (1981-2003); current owner (2003-present)
-- **[David Bruce](DAVID-BRUCE)** — Previous owner (1964-1974); replanted Pinot Noir
-- **[John Waite Jarvis](JOHN-WAITE-JARVIS)** — Original site founder (1850s)
-- **[George M. Jarvis](GEORGE-JARVIS)** — Original site founder (1850s)
-- **[Henry Mel](HENRY-MEL)** — Villa Fontenay founder (1879)
-- **[Nellie Mel](NELLIE-MEL)** — Villa Fontenay co-founder (1879)
+- **Ken Burnap** — Founder (1974); winemaker (1975-2003); owner of [[UNION-VINEYARD]] 1974-2004
+- **Jeff Emery** — Winemaker (1981-2003); current owner of SCMV brand (2003-present)
+- **[[DAVID-BRUCE]]** — Previous [[UNION-VINEYARD]] owner (1968-1974); replanted Pinot Noir
+- **[[JOHN-WAITE-JARVIS]]** — Original [[UNION-VINEYARD]] purchaser (1879-1892)
+- **[[JOE-LOCATELLI]]** — Union Vineyard owner (1935-1968)
+- **Nat Simons & Laura Baxter-Simons** — Current [[UNION-VINEYARD]] owners ([[US-GRANT]], 2004-present)
 
 ### Vineyards
 
-- **Jarvis Vineyard (Vine Hill)** — Historic estate; now owned by Gatos Locos
+- **[[UNION-VINEYARD]]** (called "Jarvis Vineyard" by Burnap) — Estate 1974-2003; now owned by [[US-GRANT]]
 - Multiple purchased fruit sources (see Vineyard Sources above)
 
 ### Related Wineries
 
-- **[Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD)** — Site predecessor (1850s-1879)
-- **[Villa Fontenay](VILLA-FONTENAY)** — Site predecessor (1879-1895)
-- **[David Bruce Winery](DAVID-BRUCE-WINERY)** — Previous owner's winery (1964-1974)
-- **[Gatos Locos of Vine Hill](GATOS-LOCOS-OF-VINE-HILL)** — Current vineyard/property owner (2003-present)
+- **[[DAVID-BRUCE-WINERY]]** — Previous [[UNION-VINEYARD]] owner's winery (1968-1974)
+- **[[US-GRANT]]** — Current [[UNION-VINEYARD]] owner (2004-present)
+- **[[GATOS-LOCOS-OF-VINE-HILL]]** — Transitional tenant at Union Vineyard (~2004-2010)
 
 ### Institutions / Associations
 
@@ -192,14 +182,16 @@ In **2003**, Ken Burnap decided to retire.
 
 ### 1. Site Continuity Demonstration
 
-Santa Cruz Mountain Vineyard demonstrates **170+ year site continuity** at Vine Hill:
+Santa Cruz Mountain Vineyard (1974-2003) demonstrated **[[UNION-VINEYARD]] site continuity** from the Jarvis era:
 
-- **1850s:** Jarvis brothers identify site quality
-- **1870s:** Producing 33,000 gallons annually
-- **1879-1895:** Villa Fontenay continues viticulture
-- **1964-present:** David Bruce → Burnap → Emery maintain site
+- **1879:** [[JOHN-WAITE-JARVIS]] purchases and establishes Union Vineyard
+- **1892-1935:** Son Henry Bull Jarvis continues (56 years Jarvis ownership)
+- **1935-1968:** [[JOE-LOCATELLI]] preserves site (33 years)
+- **1968-1974:** [[DAVID-BRUCE]] replants to Pinot Noir
+- **1974-2003:** Ken Burnap / SCMV proves site quality (29 years)
+- **2004-present:** [[US-GRANT]] continues with micro-artisanal approach
 
-This **unbroken site identity** across multiple owners and eras validates the original Jarvis site selection.
+This **145+ year documented continuity** validates the Jarvis family's original site selection.
 
 ### 2. Pinot Noir Pioneer
 
@@ -220,30 +212,28 @@ The **2003 transition** demonstrates successful winery succession:
 
 ### 4. Historic Site Recognition
 
-Modern success validates **historic site quality**:
+Modern success validates **historic [[UNION-VINEYARD]] site quality**:
 
-- Site identified by Jarvis brothers in 1850s remains exceptional today
-- Quality transcends ownership changes
+- Site established by [[JOHN-WAITE-JARVIS]] in 1879 remains exceptional today
+- Quality transcends ownership changes across 145+ years
 - Site continuity more important than individual proprietors
 
 ## Current Status
 
-- **Operations:** Active winery
-- **Production:** Multiple vineyard-designated wines
-- **Ownership:** Jeff Emery (brand); Gatos Locos of Vine Hill (historic property)
+- **Operations:** Active winery (brand only, no estate vineyard)
+- **Production:** Multiple vineyard-designated wines from purchased fruit
+- **Ownership:** Jeff Emery (SCMV brand); [[US-GRANT]] owns former estate [[UNION-VINEYARD]]
 - **Philosophy:** Continuation of Ken Burnap's mountain Pinot Noir focus
 
 ## Open Questions / Research Leads
 
-- Exact acreage of current vs. historic Jarvis Vineyard
+- Exact acreage of Union Vineyard during Burnap era (1974-2003)
 - Production volumes under Burnap vs. Emery
 - Why property and brand were separated in 2003 (financial? practical?)
-- Relationship between Emery and Gatos Locos (fruit purchase agreement?)
 - Quinta Cruz label performance and future
-- Whether any Jarvis-era vines survive
-- Connection between David Bruce's 1969 Pinot planting and current Jarvis Vineyard plantings
-- What happened to site between 1895-1964
-- Complete ownership chain 1895-1964
+- Connection between David Bruce's 1969 Pinot planting and Burnap's "Jarvis Vineyard" plantings
+- Whether Burnap made any changes to Bruce's 1970 Pinot plantings
+- Exact details of "Jarvis Vineyard" designation on labels
 
 ## Sources
 
@@ -269,14 +259,15 @@ Modern success validates **historic site quality**:
 
 ### High Confidence
 - Ken Burnap founded 1974-1975
+- Burnap purchased [[UNION-VINEYARD]] from [[DAVID-BRUCE]] 1974
+- Called estate "Jarvis Vineyard" honoring [[JOHN-WAITE-JARVIS]]
 - First vintage 1975
 - Jeff Emery joined 1981
 - Burnap retired 2003
-- Emery purchased brand 2003
-- Gatos Locos purchased property 2003
-- David Bruce previous owner 1964-1974
-- Site continuity back to Jarvis 1850s
-- Pinot Noir focus
+- Emery purchased SCMV brand 2003
+- [[US-GRANT]] purchased Union Vineyard property 2004
+- [[GATOS-LOCOS-OF-VINE-HILL]] transitional tenant ~2004-2010
+- Pinot Noir focus from estate (1974-2003), then purchased fruit (2003-present)
 
 ### Medium Confidence
 - Exact details of 2003 transition
@@ -284,20 +275,20 @@ Modern success validates **historic site quality**:
 - Relationship between Emery and Gatos Locos
 
 ### Low Confidence / Needs Verification
-- Site history 1895-1964 (gap in documentation)
-- Whether any original Jarvis plantings survive
-- Exact relationship between current Jarvis Vineyard and historic configuration
+- Whether Burnap made any changes to Bruce's 1970 Pinot plantings during 1974-2003
+- Details of "Jarvis Vineyard" label designation and first use
+- Relationship between Burnap and Jarvis family (if any) when choosing name
 
 ---
 
 **See Also:**
-- [Jarvis Brothers Vineyard](JARVIS-BROTHERS-VINEYARD) — Site predecessor (1850s-1879)
-- [Villa Fontenay](VILLA-FONTENAY) — Site predecessor (1879-1895)
-- [John Waite Jarvis](JOHN-WAITE-JARVIS) — Original founder
-- [George M. Jarvis](GEORGE-JARVIS) — Original founder
-- [Henry Mel](HENRY-MEL) — Villa Fontenay founder
-- [David Bruce](DAVID-BRUCE) — Previous owner
-- [Gatos Locos of Vine Hill](GATOS-LOCOS-OF-VINE-HILL) — Current property owner
-- [Vine Hill District](Vine-Hill-District) — Geographic context
-- [Site Continuity in California Wine](Site-Continuity) — Topic page
-- [Santa Cruz Mountains AVA](Santa-Cruz-Mountains-AVA) — Regional designation
+- [[UNION-VINEYARD]] — Historic estate vineyard (Burnap's "Jarvis Vineyard" 1974-2003)
+- [[JOHN-WAITE-JARVIS]] — Original Union Vineyard purchaser (1879)
+- [[JOE-LOCATELLI]] — Union Vineyard owner (1935-1968)
+- [[DAVID-BRUCE]] — Previous Union Vineyard owner (1968-1974)
+- [[US-GRANT]] — Current Union Vineyard owner (2004-present)
+- [[GATOS-LOCOS-OF-VINE-HILL]] — Transitional tenant at Union Vineyard (~2004-2010)
+- [[KEN-BURNAP]] — Founder person page
+- [[Vine Hill District]] — Geographic context
+- [[Site Continuity in California Wine]] — Topic page
+- [[Santa Cruz Mountains AVA]] — Regional designation

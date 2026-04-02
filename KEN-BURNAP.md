@@ -6,14 +6,16 @@
 - **Died:** (Unknown, still living as of 2020s)
 - **Primary role:** Winemaker, vineyard owner, estate-builder
 - **Region:** Santa Cruz Mountains
-- **Active years:** 1974-2003 (Union Vineyard ownership)
+- **Active years:** 1974-2003 (Union Vineyard / Jarvis Vineyard ownership)
 - **Associated wineries:** [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (founder, 1974-2003)
-- **Associated vineyards:** [[UNION-VINEYARD]] (owner 1974-2004)
+- **Associated vineyards:** [[UNION-VINEYARD]] (owner 1974-2004; called it "Jarvis Vineyard")
 - **Historical significance:** Nearly 30-year stewardship of Union Vineyard; established reputation for Santa Cruz Mountains Pinot Noir; bridge between David Bruce experimental era and modern artisanal revival
 
 ## Summary
 
 **Ken Burnap** (dates unknown) was the founder and proprietor of **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]]** and owner of **[[UNION-VINEYARD]]** from **1974 to 2004**, representing a critical **30-year era of stability and reputation-building** at one of California's most historic vineyard sites. Burnap purchased the property from **[[DAVID-BRUCE]]** in **1974**, inheriting the **Pinot Noir vines** Bruce had planted (1969-1970) and dedicating nearly three decades to proving that Santa Cruz Mountains could produce **world-class estate Pinot Noir**.
+
+**Naming Note:** Burnap referred to the property as **"Jarvis Vineyard"** in honor of the [[JOHN-WAITE-JARVIS|Jarvis family]] who originally purchased and developed the site in **1879**. This name appears on his wine labels and in historical references to Santa Cruz Mountain Vineyard's estate fruit.
 
 In **2003**, Burnap decided to retire, leading to a **complex succession** that split the business: **Jeff Emery** purchased the **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]] brand** and continues winemaking separately (sourcing from other vineyards), while **Nat Simons & Laura Baxter-Simons** purchased the **Union Vineyard property** in **2004**, founding **[[US-GRANT]]** winery.
 
@@ -41,10 +43,14 @@ In **1974**, Ken Burnap purchased **[[UNION-VINEYARD]]** from **[[DAVID-BRUCE]]*
 **What Burnap Acquired:**
 
 When Burnap purchased the property, he inherited:
-- The **historic Union Vineyard site** at 2300 Jarvis Road, Vine Hill
+- The **historic [[UNION-VINEYARD]]** site at 2300 Jarvis Road, Vine Hill
 - **Pinot Noir vines** planted by David Bruce (1969-1970, Wente selection)
 - Vines were only **4-5 years old** — just reaching maturity
 - A site with **long history** but relatively **recent quality focus**
+
+**The "Jarvis Vineyard" Name:**
+
+Burnap honored the site's heritage by calling it **"Jarvis Vineyard"** after [[JOHN-WAITE-JARVIS]], who purchased the property in **1879** and whose family owned it until **1935**. This name appeared on Santa Cruz Mountain Vineyard labels and in marketing materials, explicitly connecting the modern winery to its 19th-century roots.
 
 **Why This Mattered:**
 
@@ -91,7 +97,7 @@ Burnap represented **consolidation and refinement** after Bruce's **pioneering e
 Over nearly **three decades**, Burnap established Santa Cruz Mountain Vineyard as a **benchmark producer** of mountain Pinot Noir:
 
 **Winemaking Approach:**
-- **Estate focus** — Primarily Union Vineyard fruit
+- **Estate focus** — Primarily [[UNION-VINEYARD]] fruit (labeled as "Jarvis Vineyard")
 - **Pinot Noir specialty** — Site's signature varietal
 - **Mountain character** — Expressing elevation, climate, soil
 - **Consistency** — Building vintage-to-vintage track record
@@ -122,7 +128,7 @@ In **2003**, after nearly **30 years**, Ken Burnap decided to **retire from wine
 Rather than a simple sale, the transition split into **three separate paths**:
 
 **1. Property Sale (2004):**
-- Burnap sold the **Union Vineyard land and facilities** to **Nat Simons & Laura Baxter-Simons**
+- Burnap sold the **[[UNION-VINEYARD]] land and facilities** (his "Jarvis Vineyard") to **Nat Simons & Laura Baxter-Simons**
 - Simons would later found **[[US-GRANT]]** winery (after replanting vineyard 2006-2008)
 
 **2. Brand Sale (2003):**
@@ -204,7 +210,7 @@ What Ken Burnap has done since retiring in 2003-2004 is not currently documented
 - **Patient approach** — 30-year commitment vs. quick success
 
 ### Notable Wines
-- **Estate Pinot Noir** — Flagship wine from Union Vineyard
+- **Pinot Noir Jarvis Vineyard** — Flagship estate wine from [[UNION-VINEYARD]]
 - Multiple vintages establishing track record through 1970s-1990s
 - (Specific notable vintages to be documented)
 
@@ -215,7 +221,7 @@ What Ken Burnap has done since retiring in 2003-2004 is not currently documented
 - **Terroir-focused** — Expressing site rather than winemaker manipulation
 
 ### Varietals
-- **Pinot Noir** — Primary focus (estate Union Vineyard)
+- **Pinot Noir** — Primary focus (estate [[UNION-VINEYARD]], labeled as "Jarvis Vineyard")
 - (Other varietals, if any, to be documented)
 
 ## Historical Significance
