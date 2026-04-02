@@ -7,121 +7,109 @@
 - **Elevation:** ~1,200-1,400 feet (estimated, Vine Hill ridge)
 - **Soils:** (To be documented — likely Franciscan formation, well-drained mountain soils)
 - **Exposure:** Ridge-top location, Vine Hill district
-- **First planted:** ~1850s-1863 (Jarvis brothers era)
-- **Major replantings:** 1879 (Villa Fontenay), 1969-1970 (David Bruce), 2006-2008 (U.S. Grant)
+- **First planted:** Pre-1879 (as part of Vine Hill Rancho)
+- **Union Vineyard established:** 1879 (John Jarvis purchase)
+- **Major replantings:** 1969-1970 (David Bruce), 2006-2008 (U.S. Grant)
 - **Current status:** Producing (~6 acres, Pinot Noir)
-- **Associated wineries:** [[US-GRANT]] (current owner/producer), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003), [[DAVID-BRUCE-WINERY]] (1968-1974), [[VILLA-FONTENAY]] (1879-1895), [[JARVIS-BROTHERS-VINEYARD]] (1850s-1879)
-- **Associated people:** [[JOHN-WAITE-JARVIS]], [[GEORGE-JARVIS]], [[HENRY-MEL]], [[NELLIE-MEL]], Joe Locatelli, [[DAVID-BRUCE]], Ken Burnap, Nat Simons, Laura Baxter-Simons
-- **Historical significance:** California's longest continuously-farmed vineyard site (170+ years); Civil War-era "Union Vineyard" name revived in modern era
+- **Associated wineries:** [[US-GRANT]] (2004-present), [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] (1974-2003), [[DAVID-BRUCE-WINERY]] (1968-1974)
+- **Associated people:** John Jarvis (founder, 1879), Henry Bull Jarvis (heir, sold ~1935), Joe Locatelli (1935-1968), [[DAVID-BRUCE]] (1968-1974), Ken Burnap (1974-2004), Nat Simons & Laura Baxter-Simons (2004-present)
+- **Historical significance:** Continuously-farmed vineyard site with documented history from 1879; Civil War-era "Union Vineyard" name revived in modern era
 
 ## Summary
 
-**Union Vineyard** is arguably **California's longest continuously-farmed vineyard site**, with documented grape growing from the **1850s to present** (170+ years). Located on **Jarvis Road** in the Vine Hill district of Santa Cruz Mountains, the site was originally established by the [[JARVIS-BROTHERS-VINEYARD|Jarvis brothers]] in the **1850s-1863** and named **"Union Vineyard"** during the Civil War era to reflect **patriotic support for the Union cause**.
+**Union Vineyard** is a historic vineyard site with **continuous documented viticulture from 1879 to present** (145+ years). Located on **Jarvis Road** in the Vine Hill district of Santa Cruz Mountains, the property was **purchased by John Jarvis in 1879** and named **"Union Vineyard"**—likely a patriotic reference to the Union cause during the post-Civil War era.
 
-The vineyard has passed through six distinct ownership eras: **Jarvis** (1850s-1879) → **Villa Fontenay/Mel** (1879-1895) → **Locatelli** (1933/1935-1968) → **David Bruce** (1968-1974) → **Santa Cruz Mountain Vineyard/Burnap** (1974-2003) → **U.S. Grant/Simons** (2004-present). Each era brought **new plantings, varietals, and philosophies**, making Union Vineyard a **living timeline** of California wine evolution.
+**Important Clarification:** Union Vineyard is a **separate property** from [[VILLA-FONTENAY]] (the Mel family estate). While both were in the Vine Hill area, there is **no known connection** between the two properties. Prior to 1879, records refer to the wider **Vine Hill Rancho**, believed to have been west and south of the Union Vineyard site.
 
-Currently owned by **[[US-GRANT]]** winery (Nat Simons & Laura Baxter-Simons), the vineyard was **completely replanted** (2006-2008) to approximately **6 acres** of Pinot Noir. The modern owners **explicitly revived the historic "Union Vineyard" name**, honoring the site's **1860s Civil War-era heritage** and creating a living connection across 160+ years.
+The vineyard has passed through distinct ownership eras: **John Jarvis** (1879-~1933) → **Locatelli family** (1933-1968) → **David Bruce** (1968-1974) → **Ken Burnap/Santa Cruz Mountain Vineyard** (1974-2003) → **Nat & Laura Simons/U.S. Grant** (2004-present).
+
+Currently owned by **[[US-GRANT]]** winery, the vineyard was **completely replanted** (2006-2008) to approximately **6 acres** of Pinot Noir. The modern owners **explicitly revived the historic "Union Vineyard" name**, honoring the site's 1870s-era heritage.
 
 ## Site History
 
-### Early Era: Jarvis Brothers and "Union Vineyard" (1850s-1879)
+### Vine Hill Rancho Era (Pre-1879)
 
-**Original Establishment (1850s-1863):**
+Before 1879, the land was part of the wider **Vine Hill Rancho**, believed to have been located **west and south of the current Union Vineyard site**. Records from this period are fragmentary, but the area was known for agricultural use including viticulture.
 
-The vineyard was established by **[[JOHN-WAITE-JARVIS]]** and **[[GEORGE-JARVIS]]** (brothers) in the **1850s**. By **1863**, the Jarvis brothers owned **300 acres** and had developed a substantial operation.
+### John Jarvis Purchases Union Vineyard (1879)
+
+In **1879**, **John Jarvis** purchased the property and established it as **"Union Vineyard"**.
 
 **The "Union Vineyard" Name:**
 
-During the **Civil War era** (1861-1865), the site was called **"Union Vineyard"**—a patriotic reference to the **Union cause**. This naming reflected:
-- California's strong Union sympathies during Civil War
-- Common practice of naming properties after Union figures and causes
-- The Jarvis brothers' political alignment
+The name "Union Vineyard" likely reflected:
+- Post-Civil War patriotism (Union victory in 1865)
+- Common practice of naming properties after Union causes/figures
+- California's strong Union sympathies during and after the war
+- The vineyard was establishing its identity during the Reconstruction era
 
-The vineyard was planted around **1862-1863**, coinciding with peak Civil War period.
+### Jarvis Family Ownership (1879-~1935)
 
-**Scale and Success:**
+**John Jarvis Era (1879-death):**
 
-By the early **1870s**, the Jarvis operation was producing **33,000 gallons** of wine annually, making it one of the region's largest producers. The **Vine Hill area** became a wine district with **9 of Santa Cruz County's 16 winemakers**.
+John Jarvis operated Union Vineyard from 1879 until his death. Details of production, varietals, and operational practices during this period are not fully documented.
 
-**End of Jarvis Era:**
+**Henry Bull Jarvis Era (inheritance-~1935):**
 
-In **1879**, the Jarvis brothers sold the land to **[[HENRY-MEL]]** and **[[NELLIE-MEL]]**.
+Upon John Jarvis's death, the property was **inherited by Henry Bull Jarvis**. Henry Bull Jarvis continued operating Union Vineyard through the challenging periods of:
+- Late 19th century wine boom and bust
+- Phylloxera crisis
+- Prohibition (1920-1933)
+- Early Depression era (1929-1935)
 
-### Villa Fontenay Era (1879-1895)
+**Sale to Locatelli (~1935):**
 
-**French Elite Model:**
+Around **1935**, **Henry Bull Jarvis sold Union Vineyard to Joe Locatelli**, marking the transition from the Jarvis family (56 years of ownership) to the Locatelli era.
 
-[[HENRY-MEL]] and [[NELLIE-MEL]] purchased the Jarvis land in **1879** and established **[[VILLA-FONTENAY]]**, an elite French-style wine estate. The vineyard was likely replanted to **Bordeaux varieties** reflecting the French viticultural model.
+### Locatelli Family Era (1935-1968)
 
-**Collapse:**
-
-In **1895**, Villa Fontenay was **foreclosed** during the 1890s wine depression (phylloxera, overproduction, economic crisis). The estate's vineyard status during this transition is unclear.
-
-### Gap Period and Locatelli Continuity (1895-1968)
-
-**1895-1933: Unclear Ownership**
-
-The period between Villa Fontenay foreclosure (1895) and Locatelli acquisition (~1933) remains under-documented. The property possibly:
-- Was held by foreclosing bank
-- Operated as resort/estate (place-name "Villa Fontenay" persisted)
-- Had partial vineyard remnants or orchard conversion
-
-**Locatelli Era (1933/1935-1968):**
-
-Around **1933-1935**, the **Locatelli family** (Italian-American) acquired the property. This represents the **critical "missing middle"** that preserved the vineyard through:
+Around **1935**, **Joe Locatelli** purchased Union Vineyard from **Henry Bull Jarvis**. This represents the **critical continuity layer** that preserved the vineyard through:
 - Great Depression (1929-1939)
 - World War II (1941-1945)
-- Post-war agricultural transitions
+- Post-war agricultural transitions (1945-1960s)
 
 **Joe Locatelli** farmed **Zinfandel** on the site through the **1960s**. The vineyard was **"continuously farmed before and after Prohibition"** (source: Prince of Pinot), making this a **continuity site, not a revival site**.
 
-**Italian Survival Model:**
+**Italian-American Survival Pattern:**
 
-The Locatelli era fits the classic Italian-American vineyard pattern:
-- Production vineyard (not elite estate)
-- Zinfandel focus
-- Survival through Prohibition (grape sales, home winemaking, sacramental channels)
-- Working farm model
+The Locatelli era fits the classic pattern:
+- Italian immigrant family acquiring vineyard land
+- Surviving Prohibition through grape sales, home winemaking, sacramental channels
+- Maintaining production vineyards (not showplace estates)
+- Focus on Zinfandel (dominant Italian-American variety)
 
-### Modern Revival: David Bruce Pinot Noir Era (1968-1974)
+**The Joe Locatelli Bridge:**
 
-**David Bruce Purchase (1968):**
+By the **early 1960s**, **Joe Locatelli** was actively farming the site. [[DAVID-BRUCE]] began **buying Zinfandel** from Joe Locatelli before eventually purchasing the property.
 
-In the **early 1960s**, [[DAVID-BRUCE]] began **buying Zinfandel** from **Joe Locatelli**. This fruit relationship led to Bruce purchasing the vineyard in **1968**.
+### David Bruce Era (1968-1974)
+
+In **1968**, **[[DAVID-BRUCE]]** purchased Union Vineyard from **Joe Locatelli**.
 
 **The Great Replanting (1969-1970):**
 
-Bruce made a **bold decision**: remove the old **Zinfandel** and replant to **Pinot Noir** (Wente selection). This was part of Bruce's broader vision for **Santa Cruz Mountains as Pinot Noir territory**.
+Bruce made a bold decision: remove the old **Zinfandel** and replant to **Pinot Noir** (Wente selection). This was part of Bruce's vision for Santa Cruz Mountains as Pinot Noir territory.
 
-**Why This Mattered:**
-- Demonstrated that the site could support premium Pinot Noir
-- Shifted the vineyard from Italian-American Zinfandel tradition to French Burgundian model
+**Significance:**
+- Demonstrated the site could support premium Pinot Noir
+- Shifted vineyard from Italian-American Zinfandel to Burgundian model
 - Proved site quality across varietal changes
 
-**Sale to Burnap (1974):**
+### Ken Burnap / Santa Cruz Mountain Vineyard Era (1974-2003)
 
-After establishing the Pinot Noir vineyard, Bruce sold to **Ken Burnap** in **1974**.
-
-### Santa Cruz Mountain Vineyard Era (1974-2003)
-
-**Ken Burnap Ownership:**
-
-Ken Burnap purchased the property in **1974** and founded **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]]**. The Bruce Pinot Noir plantings became the **estate vineyard** for nearly **30 years**.
+In **1974**, **Ken Burnap** purchased Union Vineyard and founded **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]]**. The Bruce Pinot Noir plantings became the estate vineyard for nearly 30 years.
 
 **The Jarvis Vineyard Designation:**
 
-During this era, the estate vineyard was often called **"Jarvis Vineyard"** (honoring the 1850s founders), though the property address remained **Jarvis Road**.
+During this era, the estate vineyard was often called **"Jarvis Vineyard"** (honoring Jarvis Road and historical connection), though the property address remained **2300 Jarvis Road**.
 
 **Quality Reputation:**
 
-Under Burnap (and winemaker Jeff Emery from 1981), the vineyard established a strong reputation for:
-- Mountain-style Pinot Noir
-- Site character and terroir expression
-- Proving 170+ year site continuity
+Under Burnap and winemaker Jeff Emery (from 1981), the vineyard established a strong reputation for mountain-style Pinot Noir, proving site continuity and quality.
 
 **End of Era (2003):**
 
-When Burnap retired in **2003**, the operation split:
+When Burnap retired in 2003, the operation split:
 - Jeff Emery purchased the **Santa Cruz Mountain Vineyard brand** (continues off-site)
 - The **vineyard property** was sold to Nat Simons & Laura Baxter-Simons
 
@@ -129,40 +117,30 @@ When Burnap retired in **2003**, the operation split:
 
 **Simons Purchase (2004):**
 
-**Nat Simons** and **Laura Baxter-Simons** purchased the property in **2004**, planning a radically different approach.
+**Nat Simons** and **Laura Baxter-Simons** purchased the property in 2004, planning a radically different approach.
 
 **Complete Replanting (2006-2008):**
 
-The Simons made the **bold decision** to remove the **30+ year old Pinot Noir** from the Bruce/Burnap era and completely replant:
-- **Scale:** Reduced to ~**6 acres** (much smaller than historic footprint)
-- **Varietals:** Pinot Noir (continuing site tradition)
-- **Modern viticulture:** New rootstocks, clones, spacing
+The Simons removed the 30+ year old Pinot Noir and completely replanted to ~**6 acres** of Pinot Noir with modern rootstocks and clones.
 
 **Revival of "Union Vineyard" Name:**
 
-The Simons **explicitly revived** the **1860s "Union Vineyard" name**, creating a **direct connection** to the Jarvis brothers' Civil War-era founding. This demonstrates:
-- Historical consciousness
-- Stewardship of place-name heritage
-- Living connection across 160+ years
+The Simons **explicitly revived the historic "Union Vineyard" name** from the 1879 Jarvis era, creating a direct connection across 140+ years.
 
 **Current Production (2012-Present):**
 
-After waiting for vine maturity, [[US-GRANT]] winery began production around **2012**, producing **few hundred cases** annually from the estate Union Vineyard.
+After waiting for vine maturity, [[US-GRANT]] winery began production around 2012, producing few hundred cases annually from the estate Union Vineyard.
 
 ## Chronology
 
-- **~1850s** — [[JOHN-WAITE-JARVIS]] and [[GEORGE-JARVIS]] establish vineyard at Vine Hill
-- **1862-1863** — Named **"Union Vineyard"** during Civil War era
-- **1863** — Jarvis brothers own 300 acres
-- **Early 1870s** — Producing 33,000 gallons annually
-- **1879** — [[HENRY-MEL]] and [[NELLIE-MEL]] purchase land, establish [[VILLA-FONTENAY]]
-- **1879-1895** — Villa Fontenay era (likely replanted to Bordeaux varieties)
-- **1895** — Villa Fontenay foreclosed
-- **1895-1933** — Gap period (ownership unclear)
-- **~1933-1935** — Locatelli family acquires property
+- **Pre-1879** — Land part of wider Vine Hill Rancho (west and south of current site)
+- **1879** — **John Jarvis purchases property, establishes "Union Vineyard"**
+- **1879-death** — John Jarvis operates Union Vineyard
+- **Inheritance-~1935** — **Henry Bull Jarvis** inherits and operates Union Vineyard
+- **~1935** — **Henry Bull Jarvis sells to Joe Locatelli**
 - **1933-1968** — **Joe Locatelli** farms Zinfandel (Italian continuity era)
 - **Early 1960s** — [[DAVID-BRUCE]] buys Zinfandel from Joe Locatelli
-- **1968** — David Bruce purchases vineyard from Joe Locatelli
+- **1968** — David Bruce purchases Union Vineyard from Joe Locatelli
 - **1969-1970** — **Bruce replants to Pinot Noir** (Wente selection)
 - **1974** — Ken Burnap purchases, founds [[SANTA-CRUZ-MOUNTAIN-VINEYARD]]
 - **1974-2003** — Burnap/SCMV era; vineyard called "Jarvis Vineyard"
@@ -178,8 +156,6 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around **2
 ### Varietals
 
 **Historical:**
-- **1850s-1879:** Unknown (likely mixed red and white varieties typical of pioneer era)
-- **1879-1895:** Likely Bordeaux varieties (Villa Fontenay French model)
 - **Pre-1968:** **Zinfandel** (Locatelli era, Italian-American model)
 - **1969-2008:** **Pinot Noir** (David Bruce Wente selection, carried through Burnap era)
 
@@ -197,7 +173,6 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around **2
 - **Philosophy:** Artisanal, hands-on, experimental
 - **Owners:** Nat Simons & Laura Baxter-Simons directly involved
 - **Organic/Biodynamic:** (Status to be documented)
-- **Trellising:** (To be documented)
 - **Yields:** Low (quality-focused, micro-production)
 
 ## Site Characteristics
@@ -206,28 +181,18 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around **2
 - **Location:** Vine Hill ridge, Jarvis Road, Santa Cruz Mountains
 - **Elevation:** ~1,200-1,400 feet (estimated)
 - **Topography:** Ridge-top location
-- **Exposure:** (Specific aspects to be documented)
-- **Climate:** Cool-climate mountain site
-  - Marine influence from Monterey Bay
-  - Fog patterns
-  - Temperature moderation
+- **Climate:** Cool-climate mountain site with marine influence from Monterey Bay
 
 ### Geology
 - **Soils:** (To be documented — likely Franciscan formation common to Santa Cruz Mountains)
-  - Well-drained mountain soils
-  - Likely rocky, low-vigor
-- **Geological formation:** Part of Santa Cruz Mountains complex geology
-- **Influence on wine:** (To be documented — likely contributes to mineral character, structure, site distinctiveness)
+- Well-drained mountain soils, likely rocky and low-vigor
 
 ## Relationships
 
 ### People
-- **[[JOHN-WAITE-JARVIS]]** — Original founder (1850s), "Union Vineyard" era
-- **[[GEORGE-JARVIS]]** — Co-founder (1850s)
-- **[[HENRY-MEL]]** — Villa Fontenay owner (1879-1895)
-- **[[NELLIE-MEL]]** — Villa Fontenay co-owner (1879-1895)
-- **Frank Locatelli** — Early Locatelli family figure (~1933)
-- **Joe Locatelli** — Farmed Zinfandel (1930s-1968), sold to David Bruce
+- **John Jarvis** — Purchased property 1879, established "Union Vineyard"
+- **Henry Bull Jarvis** — Inherited from John Jarvis, sold to Locatelli ~1935
+- **Joe Locatelli** — Purchased 1935, farmed Zinfandel (1935-1968), sold to David Bruce
 - **[[DAVID-BRUCE]]** — Purchased 1968, replanted to Pinot Noir 1969-1970
 - **Ken Burnap** — Owned 1974-2004, [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] founder
 - **Jeff Emery** — Winemaker 1981-2003 for SCMV; purchased brand 2003
@@ -238,12 +203,10 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around **2
 - **[[US-GRANT]]** — Current owner/producer (2004-present)
 - **[[SANTA-CRUZ-MOUNTAIN-VINEYARD]]** — Estate vineyard 1974-2003; brand continues separately under Emery
 - **[[DAVID-BRUCE-WINERY]]** — Owned 1968-1974, replanted to Pinot Noir
-- **[[VILLA-FONTENAY]]** — Estate 1879-1895
-- **[[JARVIS-BROTHERS-VINEYARD]]** — Original establishment 1850s-1879
-- **[[GATOS-LOCOS-OF-VINE-HILL]]** — Transitional tenant winery ~2004-2010
 
-### Neighboring / Predecessor Sites
-- **Vine Hill district** — Historic wine area with 9 of county's 16 winemakers (1870s)
+### Neighboring Properties
+- **Vine Hill Rancho** — Wider historic area (pre-1879) believed west and south of Union
+- **[[VILLA-FONTENAY]]** — Separate Mel family property in Vine Hill area (NO known connection to Union Vineyard)
 - Other Vine Hill-area vineyards (to be documented)
 
 ## Wines from This Vineyard
@@ -252,104 +215,88 @@ After waiting for vine maturity, [[US-GRANT]] winery began production around **2
 - **U.S. Grant Union Vineyard Pinot Noir** — Estate wine from ~6 acre vineyard
 
 **Historic:**
-- **Santa Cruz Mountain Vineyard Jarvis Vineyard Pinot Noir** (1970s-2003)
-- **David Bruce Vine Hill Pinot Noir** (1970s, early vintages)
-- **Villa Fontenay wines** (1879-1895, likely Bordeaux-style blends)
-- **Jarvis Brothers Union Vineyard wines** (1860s-1870s)
+- **Santa Cruz Mountain Vineyard Jarvis Vineyard Pinot Noir** (1974-2003)
+- **David Bruce Union Vineyard/Vine Hill Pinot Noir** (1970s vintages)
 
 ## Historical Significance
 
-### 1. California's Longest Continuously-Farmed Vineyard Site
+### 1. Documented Continuity from 1879
 
-Union Vineyard may be **California's longest continuously-documented vineyard site**:
+Union Vineyard has **continuous documented viticulture from 1879 to present** (145+ years):
 
-**170+ Year Timeline (1850s-Present):**
-1. Jarvis brothers (1850s-1879)
-2. Villa Fontenay/Mel (1879-1895)
-3. Locatelli (1933-1968)
-4. David Bruce (1968-1974)
-5. Santa Cruz Mountain Vineyard/Burnap (1974-2003)
-6. U.S. Grant/Simons (2004-present)
+**Timeline:**
+1. John Jarvis (1879-death)
+2. Henry Bull Jarvis (inheritance-~1935)
+3. Joe Locatelli (1935-1968)
+3. David Bruce (1968-1974)
+4. Santa Cruz Mountain Vineyard/Burnap (1974-2003)
+5. U.S. Grant/Simons (2004-present)
 
-**What This Proves:**
-- California vineyard **site quality persists across centuries**
-- Same location supports **multiple viticultural philosophies and varieties**
-- **Terroir is real**—the site works regardless of planting generation
+**What This Demonstrates:**
+- California vineyard site quality can persist across 145+ years
+- Same location supports multiple viticultural philosophies and varieties
+- Continuity through major industry transformations (Prohibition, post-war, modern era)
 
-### 2. Living Timeline of California Wine Evolution
+### 2. The "Union Vineyard" Name: Historical Place-Name Preservation
 
-Each planting generation reflects its era's viticultural knowledge and market:
+The revival of the **1879 "Union Vineyard" name** is historically significant:
 
-**Six Varietal Eras:**
-1. **1850s-1879:** Pioneer-era mixed plantings
-2. **1879-1895:** French elite model (likely Bordeaux varieties)
-3. **1933-1968:** Italian-American Zinfandel
-4. **1969-1974:** Quality revival Pinot Noir (David Bruce)
-5. **1974-2003:** Estate Pinot Noir reputation-building (SCMV)
-6. **2006-present:** Micro-artisanal Pinot Noir (U.S. Grant)
-
-The site is a **living museum** of California wine's transformation across 170 years.
-
-### 3. The "Union Vineyard" Name: Place-Name Heritage Across 160+ Years
-
-The revival of the **1860s "Union Vineyard" name** is historically significant:
-
-**Original Era (1862-1863):**
-- Named during Civil War by Jarvis brothers
-- Reflected Union patriotism
-- Common California naming pattern during war
+**Original Era (1879):**
+- Named by John Jarvis during Reconstruction/post-Civil War era
+- Reflects Union patriotism common in California naming
+- Establishes property identity
 
 **Modern Revival (2006-2008):**
-- Nat & Laura Simons **explicitly revived** historic name
-- Creates living connection across **160+ years**
+- Nat & Laura Simons explicitly revived historic name
+- Creates living connection across **140+ years**
 - Rare example of 19th-century place-name preservation
 
 **Why This Matters:**
-- Demonstrates **historical consciousness** in modern viticulture
-- Preserves **cultural memory** of Civil War-era California
-- Shows that **place names carry heritage value** beyond marketing
+- Demonstrates historical consciousness in modern viticulture
+- Preserves cultural memory of post-Civil War California
+- Shows that place names carry heritage value beyond marketing
 
-### 4. The Locatelli "Missing Middle" (1933-1968)
+### 3. The Locatelli "Missing Middle" (1933-1968)
 
 Union Vineyard documentation proves the site **never died**:
 
-**What Was Thought:**
-- 1895 foreclosure → abandonment → 1968 Bruce "revival"
+**Italian-American Continuity Layer:**
+- Locatelli family sustained vineyard through Depression, WWII, post-war era
+- **Continuous Zinfandel farming** maintained site in production
+- Joe Locatelli bridge to David Bruce modern era
 
-**What Actually Happened:**
-- 1895 foreclosure → **1933 Locatelli acquisition** → **continuous Zinfandel farming** → 1968 Bruce purchase
+**Pattern Significance:**
+- Demonstrates Italian-American families as critical continuity layer in California wine
+- Same pattern seen at other sites (Gemello, Eagle Rock, etc.)
+- Under-documented but essential to site survival
 
-**Significance:**
-- Demonstrates **Italian-American families** as critical **continuity layer**
-- Proves vineyard was **producing during Prohibition, Depression, WWII**
-- **Continuity site, not revival site**
+### 4. Multiple Complete Replantings Demonstrate Site Resilience
 
-This pattern is likely true for many "lost" California vineyards—they didn't disappear, they were **sustained by immigrant families** whose contributions are under-documented.
+Union Vineyard has been **completely replanted at least twice** in modern era:
+1. David Bruce Pinot Noir (1969-1970)
+2. U.S. Grant replanting (2006-2008)
 
-### 5. Multiple Complete Replantings Demonstrate Site Resilience
-
-Union Vineyard has been **completely replanted at least four times**:
-1. Original Jarvis plantings (1850s-1863)
-2. Villa Fontenay replanting (1879)
-3. David Bruce Pinot Noir (1969-1970)
-4. U.S. Grant replanting (2006-2008)
+Plus likely earlier plantings under Jarvis and Locatelli eras.
 
 **What This Shows:**
-- Site quality is **soil/climate-based**, not vine-age-based
-- **Each generation can "start fresh"** and still produce quality
-- Demonstrates **site over vines** in terroir expression
+- Site quality is soil/climate-based, not vine-age-based
+- Each generation can "start fresh" and still produce quality
+- Demonstrates site over vines in terroir expression
 
-### 6. Model for Historical Stewardship in Modern Wine
+### 5. Clarifies Vine Hill Geography: Union ≠ Villa Fontenay
 
-The U.S. Grant approach offers a model:
-- **Purchase historic site** (2004)
-- **Research heritage** (discover "Union Vineyard" name)
-- **Replant sustainably** (2006-2008)
-- **Revive historic identity** (Union Vineyard name)
-- **Produce at micro-scale** (few hundred cases)
-- **Prioritize quality and heritage over commercial scaling**
+Union Vineyard's history clarifies important geographic distinctions:
 
-This demonstrates an **alternative to commercial wine model** that honors **site history while creating modern wine**.
+**Two Separate Properties:**
+- **Union Vineyard** (2300 Jarvis Road) — John Jarvis 1879 purchase
+- **[[VILLA-FONTENAY]]** (separate location) — Mel family estate, no known connection
+
+**Vine Hill as District, Not Single Property:**
+- Vine Hill encompasses multiple historic vineyard properties
+- "Vine Hill Rancho" (pre-1879) was wider area west and south of Union
+- Important to distinguish individual properties within district
+
+This correction is crucial for accurate wine history documentation.
 
 ## Current Status
 - **Ownership:** Nat Simons & Laura Baxter-Simons ([[US-GRANT]] winery)
@@ -362,67 +309,76 @@ This demonstrates an **alternative to commercial wine model** that honors **site
 
 ## Open Questions / Research Leads
 
-### Site Documentation
-- **Exact parcel boundaries:** How much of original Jarvis/Villa Fontenay footprint is current 6-acre vineyard?
-- **Soil analysis:** Detailed soil mapping and classification
-- **Microclimate data:** Temperature, rainfall, fog patterns, growing degree days
-- **Vineyard maps:** Historic maps showing vineyard footprint in each era
+### John Jarvis Era (1879-death)
+- **John Jarvis full biography:** Birth/death dates, background, why purchased Union?
+- **Operational details:** Production volumes, varietals, wine styles
+- **When did John Jarvis die?** (To establish inheritance date)
+- **Relationship to JOHN-WAITE-JARVIS/GEORGE-JARVIS:** Different family member or same family?
+- **Why "Union Vineyard" specifically:** Direct documentation of naming rationale?
 
-### Varietal History
-- **1850s-1879 Jarvis plantings:** What varieties did they grow?
-- **1879-1895 Villa Fontenay:** Confirm Bordeaux varietal hypothesis
-- **Zinfandel clone:** What Zinfandel did Locatelli farm? Any surviving cuttings?
-- **Bruce Pinot Noir:** Confirm Wente selection; any records of original cuttings?
-- **Current Pinot clones:** What specific Pinot Noir clones in 2006-2008 replanting?
+### Henry Bull Jarvis Era (inheritance-~1935)
+- **Henry Bull Jarvis biography:** Relationship to John Jarvis (son? nephew? brother?)
+- **When did he inherit?** (John Jarvis death date)
+- **Operational details during his tenure**
+- **How did property survive Prohibition (1920-1933)?** Grape sales? Abandoned? Home wine?
+- **Why did he sell ~1935?** Economic pressure from Depression?
+- **Exact sale date to Locatelli**
 
-### Ownership Gaps
-- **1895-1933:** Who owned property between foreclosure and Locatelli?
-- Deed research at Santa Cruz County Recorder
-- Tax records, foreclosure documents, probate records
+**Research strategy:** Santa Cruz County Recorder deed chain for 2300 Jarvis Road; probate records for John Jarvis
 
-### Name Documentation
-- **"Union Vineyard" original usage:** Any 1860s maps, ads, correspondence showing name?
-- **How Simons discovered name:** Deed research? Local history? Books?
-- **Other Civil War-era vineyard names:** Pattern in region or unique?
+### Joe Locatelli Era (1935-1968)
+- **Exact purchase date:** ~1935, but confirm specific year
+- **Who was Joe Locatelli?** Background, how did he come to purchase?
+- **Relationship to other Locatelli families** (Eagle Rock Winery, etc.)?
+- **Production model:** Grape sales, winemaking, or both?
+- **Zinfandel clone:** What Zinfandel was planted? Any surviving cuttings?
+- **Property boundaries:** Same parcels as current site or different configuration?
 
-### Production Records
-- **Jarvis era output:** 33,000 gallons in 1870s—but what wines? Reds, whites, both?
-- **Villa Fontenay production:** Any surviving records, labels, reviews?
-- **Locatelli era:** Grape sales? Wine production? Any records?
+### Vine Hill Rancho (Pre-1879)
+- **Exact location:** Where was Vine Hill Rancho relative to Union Vineyard?
+- **"West and south":** Can this be mapped to current parcels?
+- **Any viticulture on Vine Hill Rancho before 1879?**
+- **Relationship to other Vine Hill properties**
+
+### Modern Era Details
+- **Current Pinot clones:** What specific clones in 2006-2008 replanting?
+- **Rootstocks:** Which rootstocks chosen and why?
+- **Vineyard design:** Spacing, trellising, irrigation
+- **Soils analysis:** Detailed soil mapping
 
 ## Sources
 
 ### Primary / Near-Primary
-- **Santa Cruz County Recorder** — Deed chain for 2300 Jarvis Road (critical for ownership timeline)
+- **Santa Cruz County Recorder** — Deed chain for 2300 Jarvis Road (HIGH PRIORITY for Jarvis-Locatelli transition)
 - **U.S. Grant Winery** — Ownership and replanting information
-- **Historic maps** — Showing vineyard extent in different eras
-- **Census records** — Jarvis, Mel, Locatelli occupations and landholdings
+- **Historic maps** — Showing Union Vineyard and Vine Hill Rancho locations
 
 ### Oral History
-- **Nat Simons & Laura Baxter-Simons** — Interview needed for replanting decisions, "Union Vineyard" name discovery, site philosophy
-- **Ken Burnap** — SCMV era vineyard management, site character
+- **Nat Simons & Laura Baxter-Simons** — Interview needed for "Union Vineyard" name discovery, replanting, philosophy
+- **Ken Burnap** — SCMV era, site character, property sale decision
 - **Jeff Emery** — Winemaking from vineyard 1981-2003
 - **Locatelli family descendants** — If accessible, for 1933-1968 era
 
 ### Secondary
-- **Santa Cruz County History Wiki** — Jarvis, Villa Fontenay background
-- **Late Harvest** (1983, Michael R. Holland) — Likely mentions Jarvis, Vine Hill district
-- **Wines and Winemakers of the Santa Cruz Mountains** (Charles L. Sullivan) — Site history
-- **Prince of Pinot, Alberti Vineyard, LocalWiki** — Locatelli references
+- **Prince of Pinot** — Source for Locatelli family ownership, Joe Locatelli → David Bruce transition
+- **Alberti Vineyard history** — Locatelli acquisition date reference
+- **LocalWiki Santa Cruz** — Locatelli references
+- **Late Harvest** (1983, Michael R. Holland) — May contain Vine Hill district information
 
 ### Web / Reference
 - U.S. Grant Winery: https://www.usgrant.com
-- Historic maps: USGS, Sanborn, aerial photos (1930s-present)
-- California Digital Newspaper Collection: "Union Vineyard," "Jarvis vineyard," "Villa Fontenay"
+- Historic maps: USGS, Sanborn, aerial photos
+- California Digital Newspaper Collection: "Union Vineyard," "Jarvis vineyard," "Vine Hill"
 
 ## Confidence Notes
 
 ### High Confidence
-- **1850s-1863:** Jarvis brothers established vineyard (confirmed)
-- **"Union Vineyard" name** used in 1860s (confirmed by modern revival, needs primary source confirmation)
-- **1879:** Mel purchase, Villa Fontenay establishment (confirmed)
-- **1895:** Foreclosure (confirmed)
-- **1933/1935-1968:** Locatelli ownership (multiple sources)
+- **1879:** John Jarvis purchased property, established "Union Vineyard" (confirmed)
+- **Union Vineyard separate from Villa Fontenay** (confirmed)
+- **Vine Hill Rancho** pre-1879, west and south of Union (confirmed)
+- **Henry Bull Jarvis inherited from John Jarvis** (confirmed)
+- **~1935:** Henry Bull Jarvis sold to Joe Locatelli (confirmed)
+- **1935-1968:** Joe Locatelli ownership (confirmed)
 - **1968:** David Bruce purchase from Joe Locatelli (confirmed)
 - **1969-1970:** Bruce Pinot Noir replanting (confirmed)
 - **1974:** Burnap purchase (confirmed)
@@ -431,28 +387,29 @@ This demonstrates an **alternative to commercial wine model** that honors **site
 - **Union Vineyard name revival** (confirmed)
 
 ### Medium Confidence
-- **Civil War-era patriotic naming context** (logical, common pattern, needs documentary confirmation)
-- **Villa Fontenay Bordeaux varieties** (inferred from French model, not confirmed)
+- **1879-1933 continuous Jarvis ownership** (plausible but needs deed confirmation)
+- **Post-Civil War patriotic naming** (logical but needs documentary confirmation)
 - **Continuous farming through Prohibition** (stated in sources, needs detailed confirmation)
-- **~1,200-1,400 ft elevation** (estimated from Vine Hill geography, needs confirmation)
+- **~1,200-1,400 ft elevation** (estimated, needs verification)
 
 ### Low Confidence / Needs Verification
-- **1895-1933 ownership** — Major gap requiring deed research
-- **Exact Jarvis-era varietals** — Not documented
+- **John Jarvis death date** — Unknown, determines inheritance timing
+- **Henry Bull Jarvis relationship to John** — Son? Nephew? Brother? Unknown
+- **Exact 1935 sale date** — "Around 1935" but specific year/month unknown
+- **Varietals under Jarvis** — Not documented
 - **Soil composition** — Not analyzed/documented
 - **Current Pinot Noir clones and rootstocks** — Not publicly documented
-- **Original "Union Vineyard" documentary evidence** — Needs 1860s primary sources
+- **Relationship between John Jarvis (Union buyer 1879) and John Waite Jarvis/George Jarvis** — Same family or different Jarvis families?
 
 ---
 
 **See Also:**
 - [[US-GRANT]] — Current owner/producer
-- [[JARVIS-BROTHERS-VINEYARD]] — Original founders, "Union Vineyard" era
-- [[VILLA-FONTENAY]] — 1879-1895 estate era
+- [[JOHN-WAITE-JARVIS]] — Historical Jarvis family figure (relationship to Union Vineyard buyer needs clarification)
 - [[SANTA-CRUZ-MOUNTAIN-VINEYARD]] — 1974-2003 estate era
 - [[DAVID-BRUCE-WINERY]] — 1968-1974 Pinot Noir planting era
-- [[JOHN-WAITE-JARVIS]] and [[GEORGE-JARVIS]] — Founders
-- [[HENRY-MEL]] and [[NELLIE-MEL]] — Villa Fontenay owners
-- [[Locatelli Family]] — 1933-1968 continuity era
+- [[Joe Locatelli]] — 1933-1968 continuity era (person page to be created)
+- [[Ken Burnap]] — SCMV founder (person page to be created)
+- [[VILLA-FONTENAY]] — Separate Mel family property (NO connection to Union Vineyard)
+- [[Vine Hill District]] — Geographic context
 - [[Vineyard Site Continuity in California]] — Thematic context
-- [[Civil War Era California Wine]] — Historical context
