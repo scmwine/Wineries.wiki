@@ -1,23 +1,24 @@
-# Miramar Vineyards
+# MIRAMAR VINEYARDS
 
 | Field | Details |
 | --- | --- |
-| Address | 12255 New Ave, San Martin, CA |
-| Web Site | https://www.miramarvineyards.com/ |
-| Tasting Hours | Weekends 12-5pm (Sat-Sun) |
-| AVA | Santa Clara Valley |
-| Location | San Martin (30 miles south of Silicon Valley) |
+| Owners | Ed Castro family |
+| Location | 12255 New Ave, San Martin, CA |
+| Web Site | [https://miramarvineyards.com/](https://miramarvineyards.com/) |
+| Established | 2005 |
+| Vineyard Size | 10 acres (3.5 planted) |
+| Production | 200 cases per wine |
+| Awards | Santa Clara Valley Best Of Award 2020-2021 |
+| Federal TTB Permit | CA-W-20167 (Active) |
 
-## Overview
+## History
 
-Family-owned winery in San Martin with tasting room offering panoramic views. Part of the Santa Clara Valley wine region.
+**Status: Active**
 
-## Hours
+Miramar Vineyards was established in 2005 by Ed Castro and family in San Martin. The family-owned winery operates on a 10-acre property with 3.5 acres currently under vine.
 
-Open weekends (Saturday and Sunday) from 12:00 pm to 5:00 pm. Weekdays closed.
+The winery maintains small-lot production at approximately 200 cases per wine, focusing on quality over quantity. This approach earned recognition with the Santa Clara Valley "Best Of" Award in 2020-2021.
 
-## Sources
-- [Miramar Vineyards](https://www.miramarvineyards.com/)
-- [Miramar Vineyards - Visit Us](https://www.miramarvineyards.com/page?pageid=39B59CCC-203C-4D77-A0D3-1772A23C812B)
-- [Miramar Vineyards - Yelp](https://www.yelp.com/biz/miramar-vineyards-san-martin)
-- [Miramar Vineyards - Visit Gilroy](https://visitgilroy.com/listing/miramar-vineyards/51/)
+## Wines
+
+Small-lot production (200 cases per wine). Won Santa Clara Valley Best Of Award 2020-2021.

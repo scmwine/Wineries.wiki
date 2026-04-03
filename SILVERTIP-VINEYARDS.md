@@ -1,46 +1,25 @@
-# Silvertip Vineyards
-
-![external image Silvertip.jpg](http://3.bp.blogspot.com/-nkH0CMh_5IE/T3uL_i8YPvI/AAAAAAAAA04/Jow3qD_Tu0Y/s320/Silvertip.jpg)
+# SILVERTIP VINEYARDS
 
 | Field | Details |
 | --- | --- |
-| Owners | Paul Stroth, Philip Nelson |
-| Address | 16644 Upper Zayante Road, Los Gatos |
-| Phone | (408) 395-4200 |
-| Website | http://silvertipvineyards.com |
-| Email | zayantedad@aol.com |
-| First Vintage | 2008 |
-| Closed | December 31, 2023 |
-| Status | Permanently closed |
-| AVA | Santa Cruz Mountains |
+| Owners | Nelson family |
+| Location | Los Gatos, Santa Cruz Mountains |
+| Web Site | [https://silvertipvineyards.com/](https://silvertipvineyards.com/) |
+| Elevation | 1700 feet |
+| Property Since | 1967 (former Christmas tree farm) |
+| Vineyard Established | 1999 |
+| Vineyard Size | 9 acres |
+| Varietals | Pinot Noir (4 clones), Chardonnay (2 clones), Syrah |
+| Federal TTB Permit | CA-W-20222 (Active) |
 
 ## History
 
-Small family-operated premium winery in the Santa Cruz Mountains founded by Paul Stroth and Philip Nelson.
+**Status: Active**
 
-**2008:** First vintage, made at [Stroth-Hall Cellars](STROTH-HALL-CELLARS) in Campbell.
+Silvertip Vineyards is located on property owned by the Nelson family since 1967 in Los Gatos at 1700 feet elevation in the Santa Cruz Mountains. The site was originally operated as a Christmas tree farm before conversion to vineyards.
 
-Later moved production to vineyard location in Los Gatos.
-
-**December 31, 2023:** Permanently closed.
-
-## Philosophy
-
-Minimalist winemaking approach: "Great fruit never needs to be 'made' into wine, merely guided."
-
-**Winemaking practices:**
-- Maximum one-third new oak
-- Combination of cultured and wild yeast fermentations
-- All French oak aging
-- No fixed recipe - each wine followed its own path to bottling
+The vineyard was established in 1999 with 9 acres planted to multiple clones of Pinot Noir (4 clones) and Chardonnay (2 clones), plus Syrah. This clonal diversity allows for complexity in blending and site-specific expression.
 
 ## Wines
 
-Focus on expressing the uniqueness of Santa Cruz Mountains terroir:
-- Chardonnay
-- Pinot Noir
-- Syrah
-
-## Related Entries
-
-- [Stroth-Hall Cellars](STROTH-HALL-CELLARS) - where first vintages were made
+Pinot Noir (4 clones), Chardonnay (2 clones), Syrah. 9 acres at 1700 feet elevation.

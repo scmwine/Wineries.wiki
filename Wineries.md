@@ -3,12 +3,14 @@
 This list includes all known wineries registered in the San Benito, San Francisco, San Mateo, Santa Cruz and Santa Clara counties.
 
 **Legend:**
-- ✅ Active ABC License found (as of 2026 per https://www.abc.ca.gov/licensing/licensing-reports/licenses-by-county/)
-- 🟢 Confirmed Active (Active ABC License not found)
+- ✅ Active California ABC License found (as of 2026 per https://www.abc.ca.gov/licensing/licensing-reports/licenses-by-county/) - ABC licenses are required for retail sales and tasting rooms in California
+- 🟢 Confirmed Active (Active ABC License not found - may have federal bonding only)
 - 🟡 Believed Active (Active ABC License not found)
 - ⚫ Closed
 - 🔴 Historic (closed pre-2000)
 - ❓ Status Uncertain
+
+**Note:** Wineries with federal TTB bonding permits but no California ABC license typically produce wine for wholesale/distribution only, without retail sales or tasting rooms in California.
 
 For detailed status information, see the [Winery Status Research](https://github.com/scmwine/Wineries/blob/main/winery_status_research.md).
 
