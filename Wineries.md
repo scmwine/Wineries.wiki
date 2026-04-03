@@ -277,7 +277,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 - [MARTIN RAY](MARTIN-RAY) ✅
 - [MCHENRY](MCHENRY) ✅
 - [MESA](MESA)
-- [MILAGRO VINEYARDS](MILAGRO-VINEYARDS) ❓
+- [MILAGRO VINEYARDS](MILAGRO-VINEYARDS) ❓ (vineyard planted; winery status uncertain)
 - [MINDEGO RIDGE VINEYARD](MINDEGO-RIDGE-VINEYARD) ✅
 - [MIRAMAR VINEYARDS](MIRAMAR-VINEYARDS) 🟢
 - [MIRASSOU WINERY](MIRASSOU-WINERY)
@@ -421,7 +421,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 - [TRAVIESO](TRAVIESO) ✅
 - [TREASURE ISLAND WINES](TREASURE-ISLAND-WINES) ✅
 - [TROJAK KNIER WINERY](TROJAK-KNIER-WINERY) ✅
-- [TROUT GULCH](TROUT-GULCH) ⚫
+- [TROUT GULCH](TROUT-GULCH) ⚫ (winery closed; vineyard active)
 - [TRUE NORTH WINERY](TRUE-NORTH-WINERY) ✅
 - [TUSCAN HOUSE](TUSCAN-HOUSE) ✅
 - [TWIN OAKS CELLARS](TWIN-OAKS-CELLARS)
@@ -465,7 +465,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 ### Z
 
 - [ZANGER VINEYARDS](ZANGER-VINEYARDS)
-- [ZAYANTE VINEYARDS](ZAYANTE-VINEYARDS) 🟢
+- [ZAYANTE VINEYARDS](ZAYANTE-VINEYARDS) 🟢 (vineyard only; grapes sold to other wineries)
 
 ---
 
