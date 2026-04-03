@@ -268,6 +268,7 @@ Locatelli's Zinfandel era (1935-1968) and Bruce's Pinot Noir replanting (1969-19
 
 ### Web / Reference
 - FamilySearch, Ancestry — Census, immigration records for Locatelli families in Santa Cruz County
+  - FamilySearch family tree: https://www.familysearch.org/en/tree/pedigree/portrait/LJP4-HX8
 - California Digital Newspaper Collection — "Locatelli," "Vine Hill," "Union Vineyard"
 - Find a Grave — May have death record if grave located
 

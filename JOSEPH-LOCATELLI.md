@@ -132,7 +132,7 @@ Joseph Locatelli matters to the regional wine story for several reasons:
 
 ### Web / Reference
 - Santa Cruz Public Library local-history index
-- FamilySearch — Locatelli family genealogy (to be researched)
+- FamilySearch family tree: https://www.familysearch.org/en/tree/pedigree/portrait/93ND-9SW
 - Land records databases
 
 ## Confidence Notes

@@ -140,6 +140,7 @@ Further research needed on:
 
 ### Web / Reference
 - Santa Cruz Public Library local-history index — Locatelli family entries
+- FamilySearch family tree: https://www.familysearch.org/en/tree/pedigree/portrait/G7HS-WXQ
 
 ## See Also
 
