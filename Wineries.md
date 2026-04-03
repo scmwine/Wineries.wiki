@@ -224,7 +224,7 @@ Any errors, omissions or updates: Please email [scmwine@me.com](mailto:scmwine@m
 - [JASON STEPHENS](JASON-STEPHENS)
 - [JASON STEVENS](JASON-STEVENS)
 - [JOCELYN](JOCELYN)
-- [JONES WINERY](JONES-WINERY) ❓ (no evidence in region; may be error for Sones Cellars or Jones wineries exist elsewhere)
+- [JONES WINERY](JONES-WINERY) ⚫ (winery closed; vineyard remains at 6470 Vineyard Estates Drive, Hollister)
 - [JORY WINERY](JORY-WINERY)
 - [JUST ENOUGH WINES](JUST-ENOUGH-WINES) ✅
 
